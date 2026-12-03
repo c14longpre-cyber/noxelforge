@@ -1,0 +1,333 @@
+// NOXEL Brand 1.0 — Profil de marque commun aux modules NOXEL (SEO, FORGE, SPECTRA, MARKETING).
+// Fichier copié À L'IDENTIQUE dans chaque backend (seo src/shared/, forge src/lib/, spectra src/account/,
+// marketing src/lib/), comme noxelSso.ts : toute modification se fait partout, version incrémentée ici.
+//
+// Une entreprise (noxel_companies) + son kit de marque (noxel_brand_kits) + qui y a accès
+// (noxel_company_members) + un journal commun (noxel_events). Tables du projet Supabase partagé
+// (migration noxelseo backend/supabase/migration_2026-12-03_noxel_brand.sql, lancée à la main) : tant
+// qu'elles n'existent pas, les routes répondent 503 `brand_disabled` et les modules font comme avant.
+// Rien de financier dans le profil (budget, revenus, prix internes).
+import { Router, raw, type Request, type Response, type NextFunction } from "express";
+import type { SupabaseClient } from "@supabase/supabase-js";
+
+export const NOXEL_BRAND_VERSION = "1.0";
+export type ModuleNoxel = "seo" | "forge" | "spectra" | "marketing" | "360";
+export const MODULES_NOXEL: ModuleNoxel[] = ["seo", "forge", "spectra", "marketing", "360"];
+export type Role = "owner" | "editor" | "viewer";
+type Tier = "bronze" | "silver" | "gold" | "platinum" | "diamond";
+const TIERS: Tier[] = ["bronze", "silver", "gold", "platinum", "diamond"];
+
+/** Entreprises par compte selon le meilleur forfait du compte dans les modules (mêmes chiffres que les sites FORGE et les badges SEO). */
+export const ENTREPRISES_PAR_FORFAIT: Record<Tier, number> = { bronze: 1, silver: 1, gold: 3, platinum: 10, diamond: 25 };
+export const ROLES_COULEUR = ["primary", "secondary", "accent", "text", "background", "other"] as const;
+export const ROLES_POLICE = ["heading", "body", "other"] as const;
+export const VARIANTES_LOGO = ["color", "white", "black", "icon"] as const;
+export const LOGO_MAX_OCTETS = 2 * 1024 * 1024;
+export const BUCKET_LOGOS = "noxel-brand";
+
+export type Couleur = { role: (typeof ROLES_COULEUR)[number]; hex: string; name?: string };
+export type Police = { role: (typeof ROLES_POLICE)[number]; family: string };
+export type Logo = { url: string; type: string };
+export type Kit = { colors: Couleur[]; fonts: Police[]; logos: Partial<Record<(typeof VARIANTES_LOGO)[number], Logo>>; tagline: string; mission: string; swatches: { name: string; hex: string }[] };
+export type Entreprise = {
+  name: string; legal_name: string; domains: string[]; sector: string; region: string; address: string; languages: string[];
+  offer: string; audience: string; tone: { use: string[]; avoid: string[] }; socials: string[]; contact_email: string;
+  sharing: Record<ModuleNoxel, boolean>;
+};
+
+// ── Validation (pure, testée) ────────────────────────────────────────────────────────────────────
+const txt = (v: unknown, max: number) => (typeof v === "string" ? v.replace(/[\u0000-\u001f\u007f]/g, " ").replace(/\s+/g, " ").trim().slice(0, max) : "");
+export function hexValide(v: unknown): string | null {
+  let x = typeof v === "string" ? v.trim().replace(/^#/, "") : "";
+  if (/^[0-9a-f]{3}$/i.test(x)) x = x.split("").map((c) => c + c).join("");
+  return /^[0-9a-f]{6}$/i.test(x) ? "#" + x.toLowerCase() : null;
+}
+/** Domaine nu (sans www, sans chemin), ou null. Refuse les adresses IP et localhost. */
+export function domaineDe(v: unknown): string | null {
+  let s = typeof v === "string" ? v.trim().toLowerCase() : "";
+  if (!s) return null;
+  if (!/^[a-z][a-z0-9+.-]*:\/\//.test(s)) s = "https://" + s;
+  try {
+    const h = new URL(s).hostname.replace(/^www\./, "").replace(/\.$/, "");
+    if (!/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(h) || /^\d+(\.\d+)+$/.test(h) || !/[a-z]/.test(h.split(".").pop()!)) return null;
+    return h;
+  } catch { return null; }
+}
+function urlHttps(v: unknown): string | null {
+  const s = txt(v, 300);
+  if (!s) return null;
+  try { const u = new URL(/^https?:\/\//i.test(s) ? s : "https://" + s); return u.protocol === "https:" || u.protocol === "http:" ? u.toString() : null; } catch { return null; }
+}
+const liste = (v: unknown, max: number, len: number) => (Array.isArray(v) ? v.map((x) => txt(x, len)).filter(Boolean) : []).slice(0, max);
+const uniques = <T>(a: T[]) => [...new Set(a)];
+
+export function nettoyerEntreprise(v: unknown): Entreprise {
+  const o = (v && typeof v === "object" ? v : {}) as Record<string, unknown>;
+  const tone = (o.tone && typeof o.tone === "object" ? o.tone : {}) as Record<string, unknown>;
+  const sh = (o.sharing && typeof o.sharing === "object" ? o.sharing : {}) as Record<string, unknown>;
+  const courriel = txt(o.contact_email, 200);
+  return {
+    name: txt(o.name, 120),
+    legal_name: txt(o.legal_name, 160),
+    domains: uniques((Array.isArray(o.domains) ? o.domains : []).map(domaineDe).filter((d): d is string => !!d)).slice(0, 10),
+    sector: txt(o.sector, 120),
+    region: txt(o.region, 160),
+    address: txt(o.address, 240),
+    languages: uniques(liste(o.languages, 12, 40)),
+    offer: txt(o.offer, 600),
+    audience: txt(o.audience, 600),
+    tone: { use: uniques(liste(tone.use, 20, 40)), avoid: uniques(liste(tone.avoid, 20, 40)) },
+    socials: uniques((Array.isArray(o.socials) ? o.socials : []).map(urlHttps).filter((u): u is string => !!u)).slice(0, 12),
+    contact_email: /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(courriel) ? courriel.toLowerCase() : "",
+    sharing: Object.fromEntries(MODULES_NOXEL.map((m) => [m, sh[m] !== false])) as Record<ModuleNoxel, boolean>,
+  };
+}
+
+export function nettoyerKit(v: unknown, logosActuels: Kit["logos"] = {}): Kit {
+  const o = (v && typeof v === "object" ? v : {}) as Record<string, unknown>;
+  const colors = (Array.isArray(o.colors) ? o.colors : []).flatMap((c) => {
+    const x = (c ?? {}) as Record<string, unknown>, hex = hexValide(x.hex);
+    const role = (ROLES_COULEUR as readonly string[]).includes(String(x.role)) ? (x.role as Couleur["role"]) : "other";
+    return hex ? [{ role, hex, ...(txt(x.name, 60) ? { name: txt(x.name, 60) } : {}) }] : [];
+  }).slice(0, 16);
+  const fonts = (Array.isArray(o.fonts) ? o.fonts : []).flatMap((f) => {
+    const x = (f ?? {}) as Record<string, unknown>, family = txt(typeof x.family === "string" ? x.family.replace(/["';{}<>]/g, "") : "", 80);
+    const role = (ROLES_POLICE as readonly string[]).includes(String(x.role)) ? (x.role as Police["role"]) : "other";
+    return family ? [{ role, family }] : [];
+  }).slice(0, 6);
+  const swatches = (Array.isArray(o.swatches) ? o.swatches : []).flatMap((s) => {
+    const x = (s ?? {}) as Record<string, unknown>, hex = hexValide(x.hex);
+    return hex ? [{ name: txt(x.name, 60) || hex, hex }] : [];
+  }).slice(0, 500);
+  // Les logos ne s'écrivent que par la route d'envoi : un PUT ne peut que garder ou retirer une variante existante
+  const demandes = (o.logos && typeof o.logos === "object" ? o.logos : {}) as Record<string, unknown>;
+  const logos: Kit["logos"] = {};
+  for (const k of VARIANTES_LOGO) if (logosActuels[k] && demandes[k] !== null) logos[k] = logosActuels[k];
+  return { colors, fonts, logos, tagline: txt(o.tagline, 160), mission: txt(o.mission, 400), swatches };
+}
+
+export function meilleurForfait(tiers: unknown[]): Tier {
+  let best = 0;
+  for (const t of tiers) { const i = TIERS.indexOf(String(t ?? "").toLowerCase() as Tier); if (i > best) best = i; }
+  return TIERS[best];
+}
+
+/** Type d'image d'après ses premiers octets (jamais d'après l'en-tête envoyé). */
+export function typeImage(b: Uint8Array): "image/png" | "image/jpeg" | "image/webp" | null {
+  if (b.length > 8 && b[0] === 0x89 && b[1] === 0x50 && b[2] === 0x4e && b[3] === 0x47) return "image/png";
+  if (b.length > 3 && b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff) return "image/jpeg";
+  if (b.length > 12 && String.fromCharCode(...b.slice(0, 4)) === "RIFF" && String.fromCharCode(...b.slice(8, 12)) === "WEBP") return "image/webp";
+  return null;
+}
+
+/** Dernier événement de chaque (module, type) : ce que les autres modules savent de l'entreprise. */
+export function resumeActivite<T extends { module: string; type: string; created_at: string }>(evts: T[]): T[] {
+  const vus = new Set<string>(), out: T[] = [];
+  for (const e of [...evts].sort((a, b) => b.created_at.localeCompare(a.created_at))) {
+    const k = `${e.module}:${e.type}`;
+    if (vus.has(k)) continue;
+    vus.add(k); out.push(e);
+  }
+  return out;
+}
+
+// ── Accès aux données ─────────────────────────────────────────────────────────────────────────────
+class ErreurMarque extends Error {
+  status: number; code: string;
+  constructor(status: number, code: string, message: string) { super(message); this.status = status; this.code = code; }
+}
+const tableAbsente = (e: { message?: string; code?: string } | null) => !!e && (e.code === "42P01" || e.code === "PGRST205" || /does not exist|schema cache/i.test(e.message ?? ""));
+function verifier<T>(r: { data: T; error: { message?: string; code?: string } | null }): T {
+  if (r.error) {
+    if (tableAbsente(r.error)) throw new ErreurMarque(503, "brand_disabled", "Le profil de marque n'est pas encore activé.");
+    throw new Error(r.error.message ?? "supabase");
+  }
+  return r.data;
+}
+
+async function forfaitDuCompte(sb: SupabaseClient, userId: string): Promise<Tier> {
+  const lire = async (table: string, col: string, cle: string) => {
+    try { const r = await sb.from(table).select(col).eq(cle, userId).maybeSingle(); return r.error ? null : (r.data as Record<string, unknown> | null)?.[col]; } catch { return null; }
+  };
+  return meilleurForfait(await Promise.all([lire("users", "tier", "id"), lire("spectra_members", "tier", "user_id"), lire("forge_members", "tier_abonnement", "user_id")]));
+}
+
+/** Domaines prouvés par NOXEL FORGE pour ce compte (balise, fichier ou DNS) : prouvés pour tous les modules. */
+async function domainesProuves(sb: SupabaseClient, userId: string): Promise<string[]> {
+  const out: string[] = [];
+  try { const r = await sb.from("forge_members").select("domaine, domaine_verifie_at").eq("user_id", userId).maybeSingle(); const d = r.data as { domaine?: string; domaine_verifie_at?: string } | null; if (d?.domaine && d.domaine_verifie_at) out.push(d.domaine); } catch { /* FORGE absent */ }
+  try { const r = await sb.from("forge_sites").select("domaine, domaine_verifie_at").eq("user_id", userId).not("domaine_verifie_at", "is", null); for (const s of (r.data ?? []) as { domaine: string }[]) out.push(s.domaine); } catch { /* table absente */ }
+  return uniques(out.map(domaineDe).filter((d): d is string => !!d));
+}
+
+async function roleDe(sb: SupabaseClient, companyId: string, userId: string): Promise<Role | null> {
+  const r = verifier(await sb.from("noxel_company_members").select("role").eq("company_id", companyId).eq("user_id", userId).maybeSingle());
+  return ((r as { role?: Role } | null)?.role) ?? null;
+}
+
+/** Entreprises du compte avec leur kit et son rôle. */
+export async function lireProfils(sb: SupabaseClient, userId: string) {
+  const liens = verifier(await sb.from("noxel_company_members").select("company_id, role").eq("user_id", userId)) as { company_id: string; role: Role }[];
+  if (!liens.length) return [];
+  const ids = liens.map((l) => l.company_id);
+  const [cos, kits] = await Promise.all([
+    sb.from("noxel_companies").select("*").in("id", ids).order("created_at", { ascending: true }),
+    sb.from("noxel_brand_kits").select("*").in("company_id", ids),
+  ]);
+  const kitDe = new Map(((verifier(kits) ?? []) as { company_id: string }[]).map((k) => [k.company_id, k]));
+  return ((verifier(cos) ?? []) as { id: string }[]).map((c) => ({ ...c, role: liens.find((l) => l.company_id === c.id)!.role, kit: kitDe.get(c.id) ?? null }));
+}
+
+/** Journal commun : ne bloque jamais le module qui l'appelle (erreur ignorée, table absente comprise). */
+export async function noterEvenement(sb: SupabaseClient | (() => SupabaseClient), e: { userId: string; module: ModuleNoxel; type: string; domain?: string | null; data?: Record<string, unknown> }): Promise<void> {
+  try {
+    const client = typeof sb === "function" ? sb() : sb; // client créé ici : une configuration absente ne casse jamais la route
+    await client.from("noxel_events").insert({ user_id: e.userId, module: e.module, type: txt(e.type, 60), domain: domaineDe(e.domain ?? "") ?? null, data: e.data ?? {} });
+  } catch { /* journal facultatif */ }
+}
+
+// ── Routes (/api/brand), montées par chaque backend avec sa propre session ────────────────────────
+export function routeurMarque(opts: { module: ModuleNoxel; getSupabase: () => SupabaseClient; requireAuth: (req: Request, res: Response, next: NextFunction) => unknown; userIdOf: (req: Request) => string | null | undefined }) {
+  const r = Router();
+  const moi = (req: Request) => { const id = opts.userIdOf(req); if (!id) throw new ErreurMarque(401, "auth", "Connexion requise."); return id; };
+  const route = (fn: (req: Request, res: Response) => Promise<unknown>) => (req: Request, res: Response) => {
+    fn(req, res).catch((e: unknown) => {
+      if (e instanceof ErreurMarque) return res.status(e.status).json({ ok: false, code: e.code, error: e.message });
+      console.error(`[noxel-brand/${opts.module}]`, (e as Error)?.message ?? e);
+      res.status(500).json({ ok: false, code: "server_error", error: "Le profil de marque est indisponible pour le moment." });
+    });
+  };
+  const exiger = async (sb: SupabaseClient, companyId: string, userId: string, roles: Role[]) => {
+    const role = await roleDe(sb, companyId, userId);
+    if (!role || !roles.includes(role)) throw new ErreurMarque(role ? 403 : 404, role ? "forbidden" : "not_found", role ? "Votre rôle ne permet pas cette modification." : "Entreprise introuvable.");
+    return role;
+  };
+
+  r.get("/", opts.requireAuth as never, route(async (req, res) => {
+    const sb = opts.getSupabase(), userId = moi(req);
+    const [profils, tier, prouves] = await Promise.all([lireProfils(sb, userId), forfaitDuCompte(sb, userId), domainesProuves(sb, userId)]);
+    // Journal gardé 12 mois (promis dans les politiques) : les plus vieux événements du compte partent ici
+    void Promise.resolve(sb.from("noxel_events").delete().eq("user_id", userId).lt("created_at", new Date(Date.now() - 365 * 864e5).toISOString())).catch(() => undefined);
+    res.json({ ok: true, version: NOXEL_BRAND_VERSION, module: opts.module, companies: profils, tier, limit: ENTREPRISES_PAR_FORFAIT[tier], verifiedDomains: prouves });
+  }));
+
+  r.post("/companies", opts.requireAuth as never, route(async (req, res) => {
+    const sb = opts.getSupabase(), userId = moi(req), e = nettoyerEntreprise(req.body);
+    if (!e.name) throw new ErreurMarque(400, "name_required", "Donnez un nom à l'entreprise.");
+    const tier = await forfaitDuCompte(sb, userId);
+    const possedees = verifier(await sb.from("noxel_company_members").select("company_id").eq("user_id", userId).eq("role", "owner")) as unknown[];
+    if (possedees.length >= ENTREPRISES_PAR_FORFAIT[tier]) throw new ErreurMarque(403, "company_limit", `Votre forfait permet ${ENTREPRISES_PAR_FORFAIT[tier]} entreprise(s).`);
+    const co = verifier(await sb.from("noxel_companies").insert({ ...e, owner_id: userId }).select().single()) as { id: string };
+    verifier(await sb.from("noxel_company_members").insert({ company_id: co.id, user_id: userId, role: "owner" }));
+    const kit = nettoyerKit(req.body?.kit);
+    verifier(await sb.from("noxel_brand_kits").insert({ company_id: co.id, ...kit, updated_by: userId }));
+    await noterEvenement(sb, { userId, module: opts.module, type: "brand.created", domain: e.domains[0] });
+    res.json({ ok: true, companies: await lireProfils(sb, userId) });
+  }));
+
+  r.put("/companies/:id", opts.requireAuth as never, route(async (req, res) => {
+    const sb = opts.getSupabase(), userId = moi(req), id = String(req.params.id);
+    await exiger(sb, id, userId, ["owner", "editor"]);
+    const e = nettoyerEntreprise(req.body);
+    if (!e.name) throw new ErreurMarque(400, "name_required", "Donnez un nom à l'entreprise.");
+    verifier(await sb.from("noxel_companies").update({ ...e, updated_at: new Date().toISOString() }).eq("id", id));
+    if (req.body?.kit) {
+      const actuel = verifier(await sb.from("noxel_brand_kits").select("logos, version").eq("company_id", id).maybeSingle()) as { logos?: Kit["logos"]; version?: number } | null;
+      const kit = nettoyerKit(req.body.kit, actuel?.logos ?? {});
+      verifier(await sb.from("noxel_brand_kits").upsert({ company_id: id, ...kit, version: (actuel?.version ?? 0) + 1, updated_by: userId, updated_at: new Date().toISOString() }));
+    }
+    res.json({ ok: true, companies: await lireProfils(sb, userId) });
+  }));
+
+  /** Ajouts venus d'un module (« Enregistrer dans mon profil ») : complète sans rien effacer. */
+  r.post("/companies/:id/merge", opts.requireAuth as never, route(async (req, res) => {
+    const sb = opts.getSupabase(), userId = moi(req), id = String(req.params.id);
+    await exiger(sb, id, userId, ["owner", "editor"]);
+    const [coR, kitR] = await Promise.all([sb.from("noxel_companies").select("*").eq("id", id).single(), sb.from("noxel_brand_kits").select("*").eq("company_id", id).maybeSingle()]);
+    const co = nettoyerEntreprise(verifier(coR)), kit = nettoyerKit(verifier(kitR) ?? {}, ((verifier(kitR) ?? {}) as { logos?: Kit["logos"] }).logos ?? {});
+    const ajout = nettoyerEntreprise({ ...(req.body?.company ?? {}), name: "x" }), ajoutKit = nettoyerKit(req.body?.kit ?? {});
+    const vide = (s: string) => !s;
+    for (const k of ["legal_name", "sector", "region", "address", "offer", "audience", "contact_email"] as const) if (vide(co[k]) && ajout[k]) co[k] = ajout[k];
+    co.domains = uniques([...co.domains, ...ajout.domains]).slice(0, 10);
+    co.socials = uniques([...co.socials, ...ajout.socials]).slice(0, 12);
+    co.languages = uniques([...co.languages, ...ajout.languages]).slice(0, 12);
+    for (const c of ajoutKit.colors) if (!kit.colors.some((x) => x.hex === c.hex)) kit.colors.push(c);
+    kit.colors = kit.colors.slice(0, 16);
+    for (const f of ajoutKit.fonts) if (!kit.fonts.some((x) => x.family.toLowerCase() === f.family.toLowerCase())) kit.fonts.push(f);
+    kit.fonts = kit.fonts.slice(0, 6);
+    if (!kit.tagline && ajoutKit.tagline) kit.tagline = ajoutKit.tagline;
+    if (!kit.mission && ajoutKit.mission) kit.mission = ajoutKit.mission;
+    for (const s of ajoutKit.swatches) if (!kit.swatches.some((x) => x.hex === s.hex)) kit.swatches.push(s);
+    verifier(await sb.from("noxel_companies").update({ ...co, sharing: co.sharing, updated_at: new Date().toISOString() }).eq("id", id));
+    verifier(await sb.from("noxel_brand_kits").upsert({ company_id: id, ...kit, updated_by: userId, updated_at: new Date().toISOString() }));
+    res.json({ ok: true, companies: await lireProfils(sb, userId) });
+  }));
+
+  r.delete("/companies/:id", opts.requireAuth as never, route(async (req, res) => {
+    const sb = opts.getSupabase(), userId = moi(req), id = String(req.params.id);
+    await exiger(sb, id, userId, ["owner"]);
+    try { const l = await sb.storage.from(BUCKET_LOGOS).list(id); if (l.data?.length) await sb.storage.from(BUCKET_LOGOS).remove(l.data.map((f) => `${id}/${f.name}`)); } catch { /* aucun logo */ }
+    verifier(await sb.from("noxel_companies").delete().eq("id", id)); // kit et membres suivent (ON DELETE CASCADE)
+    res.json({ ok: true, companies: await lireProfils(sb, userId) });
+  }));
+
+  r.put("/companies/:id/logo/:variant", opts.requireAuth as never, raw({ type: ["image/png", "image/jpeg", "image/webp"], limit: LOGO_MAX_OCTETS }), route(async (req, res) => {
+    const sb = opts.getSupabase(), userId = moi(req), id = String(req.params.id), v = String(req.params.variant) as (typeof VARIANTES_LOGO)[number];
+    if (!(VARIANTES_LOGO as readonly string[]).includes(v)) throw new ErreurMarque(400, "bad_variant", "Variante de logo inconnue.");
+    await exiger(sb, id, userId, ["owner", "editor"]);
+    const buf = Buffer.isBuffer(req.body) ? req.body : Buffer.alloc(0);
+    const type = typeImage(buf);
+    if (!type) throw new ErreurMarque(400, "bad_image", "Logo en PNG, JPG ou WebP, 2 Mo au plus.");
+    const chemin = `${id}/${v}-${Date.now()}.${type.split("/")[1].replace("jpeg", "jpg")}`;
+    const up = await sb.storage.from(BUCKET_LOGOS).upload(chemin, buf, { contentType: type, upsert: false, cacheControl: "31536000" });
+    if (up.error) throw new ErreurMarque(503, "brand_disabled", "Le dépôt des logos n'est pas encore activé.");
+    const url = sb.storage.from(BUCKET_LOGOS).getPublicUrl(chemin).data.publicUrl;
+    const actuel = verifier(await sb.from("noxel_brand_kits").select("logos").eq("company_id", id).maybeSingle()) as { logos?: Kit["logos"] } | null;
+    const ancien = actuel?.logos?.[v]?.url;
+    verifier(await sb.from("noxel_brand_kits").update({ logos: { ...(actuel?.logos ?? {}), [v]: { url, type } }, updated_by: userId, updated_at: new Date().toISOString() }).eq("company_id", id));
+    if (ancien) { const p = ancien.split(`/${BUCKET_LOGOS}/`)[1]; if (p) await sb.storage.from(BUCKET_LOGOS).remove([p]).catch(() => undefined); }
+    res.json({ ok: true, companies: await lireProfils(sb, userId) });
+  }));
+
+  r.post("/companies/:id/members", opts.requireAuth as never, route(async (req, res) => {
+    const sb = opts.getSupabase(), userId = moi(req), id = String(req.params.id);
+    await exiger(sb, id, userId, ["owner"]);
+    const courriel = txt(req.body?.email, 200).toLowerCase(), role: Role = req.body?.role === "viewer" ? "viewer" : "editor";
+    const u = verifier(await sb.from("users").select("id").eq("email", courriel).maybeSingle()) as { id: string } | null;
+    if (!u) throw new ErreurMarque(404, "no_account", "Aucun compte NOXEL avec ce courriel : la personne doit d'abord créer son compte.");
+    if (u.id === userId) throw new ErreurMarque(400, "self", "Vous êtes déjà propriétaire.");
+    verifier(await sb.from("noxel_company_members").upsert({ company_id: id, user_id: u.id, role }));
+    res.json({ ok: true, members: await membres(sb, id) });
+  }));
+  r.get("/companies/:id/members", opts.requireAuth as never, route(async (req, res) => {
+    const sb = opts.getSupabase(), userId = moi(req), id = String(req.params.id);
+    await exiger(sb, id, userId, ["owner", "editor", "viewer"]);
+    res.json({ ok: true, members: await membres(sb, id) });
+  }));
+  r.delete("/companies/:id/members/:userId", opts.requireAuth as never, route(async (req, res) => {
+    const sb = opts.getSupabase(), userId = moi(req), id = String(req.params.id), cible = String(req.params.userId);
+    if (cible !== userId) await exiger(sb, id, userId, ["owner"]); // quitter soi-même est toujours permis
+    const role = await roleDe(sb, id, cible);
+    if (role === "owner") throw new ErreurMarque(400, "owner", "Le propriétaire ne peut pas être retiré : supprimez l'entreprise.");
+    verifier(await sb.from("noxel_company_members").delete().eq("company_id", id).eq("user_id", cible));
+    res.json({ ok: true });
+  }));
+
+  r.get("/companies/:id/activity", opts.requireAuth as never, route(async (req, res) => {
+    const sb = opts.getSupabase(), userId = moi(req), id = String(req.params.id);
+    await exiger(sb, id, userId, ["owner", "editor", "viewer"]);
+    const co = verifier(await sb.from("noxel_companies").select("domains").eq("id", id).single()) as { domains: string[] };
+    const evts = co.domains.length
+      ? (verifier(await sb.from("noxel_events").select("module, type, domain, data, created_at").eq("user_id", userId).in("domain", co.domains).order("created_at", { ascending: false }).limit(200)) as { module: string; type: string; created_at: string }[])
+      : [];
+    res.json({ ok: true, activity: resumeActivite(evts).slice(0, 20) });
+  }));
+
+  return r;
+}
+
+async function membres(sb: SupabaseClient, companyId: string) {
+  const l = verifier(await sb.from("noxel_company_members").select("user_id, role, created_at").eq("company_id", companyId)) as { user_id: string; role: Role }[];
+  const us = l.length ? ((verifier(await sb.from("users").select("id, email, name").in("id", l.map((x) => x.user_id))) ?? []) as { id: string; email: string; name?: string }[]) : [];
+  return l.map((m) => ({ ...m, email: us.find((u) => u.id === m.user_id)?.email ?? "", name: us.find((u) => u.id === m.user_id)?.name ?? "" }));
+}

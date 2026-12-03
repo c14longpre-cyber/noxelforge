@@ -13,6 +13,7 @@ import { collecterFrequence } from './signals/frequence';
 import { collecterContenu, EvaluateurContenu } from './signals/contenu';
 import { collecterTechniqueNse } from './signals/nse';
 import type { FetchFn, NomSignal, SignalCollecte, SourcesSignaux } from './signals/types';
+import { noterEvenement } from '../../lib/noxelBrand';
 
 export const CACHE_JOURS = 30;
 const JOUR_MS = 24 * 60 * 60 * 1000;
@@ -114,6 +115,7 @@ export async function recalculerTrustScoreServeur(userId: string, deps: DepsServ
 
   const resultat = calculerDepuisSources(sources);
   await sauvegarder(userId, resultat, now);
+  if (resultat.statut === 'calcule') void noterEvenement(getSupabase, { userId, module: 'forge', type: 'trust.updated', domain: domaine, data: { score: resultat.score } });
   return resultat;
 }
 

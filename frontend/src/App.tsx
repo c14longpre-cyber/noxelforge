@@ -3,6 +3,7 @@ import { lazy, Suspense, useEffect } from "react";
 import { AuthProvider } from "./auth/AuthStore";
 import ForgeLanding from "./pages/forge/ForgeLanding";
 import ForgeNivo from './components/ForgeNivo';
+const NoxelBrandHost = lazy(() => import('./components/brand/NoxelBrandProfile').then((m) => ({ default: m.NoxelBrandHost })));
 
 const ForgeDashboard = lazy(() => import("./pages/forge/ForgeDashboard"));
 const ForgeSubmit = lazy(() => import("./pages/forge/ForgeSubmit"));
@@ -70,6 +71,7 @@ export default function App() {
           </Routes>
         </Suspense>
         <ForgeNivo />
+        <Suspense fallback={null}><NoxelBrandHost api={import.meta.env.VITE_API_URL || 'http://localhost:3001'} module="forge" /></Suspense>
       </BrowserRouter>
     </AuthProvider>
   );
