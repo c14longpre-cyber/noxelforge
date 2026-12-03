@@ -1,4 +1,4 @@
-// NOXEL Brand 1.1 — Profil de marque commun aux modules NOXEL (SEO, FORGE, SPECTRA, MARKETING).
+// NOXEL Brand 1.2 — Profil de marque commun aux modules NOXEL (SEO, FORGE, SPECTRA, MARKETING).
 // Fichier copié À L'IDENTIQUE dans chaque backend (seo src/shared/, forge src/lib/, spectra src/account/,
 // marketing src/lib/), comme noxelSso.ts : toute modification se fait partout, version incrémentée ici.
 //
@@ -10,7 +10,7 @@
 import { Router, raw, type Request, type Response, type NextFunction } from "express";
 import type { SupabaseClient } from "@supabase/supabase-js";
 
-export const NOXEL_BRAND_VERSION = "1.1"; // 1.0.1 : forfait NOXEL MARKETING compté ; 1.1 : rapport « État de la visibilité »
+export const NOXEL_BRAND_VERSION = "1.2"; // 1.0.1 : forfait NOXEL MARKETING compté ; 1.1 : rapport « État de la visibilité » ; 1.2 : images NOXEL SPECTRA
 export type ModuleNoxel = "seo" | "forge" | "spectra" | "marketing" | "360";
 export const MODULES_NOXEL: ModuleNoxel[] = ["seo", "forge", "spectra", "marketing", "360"];
 export type Role = "owner" | "editor" | "viewer";
@@ -137,6 +137,7 @@ export type DonneesRapport = {
   seo: { domain: string; date: string; global: number | null; seo: number | null; performance: number | null; content: number | null; tech: number | null; critical: number; warning: number; top: { title: string; severity: string }[] } | null;
   forge: { domain: string; date: string | null; score: number | null; statut: string } | null;
   marketing: { domain: string | null; date: string; goal: string | null; done: number; total: number; channels: string[] } | null;
+  spectra?: { count: number; saved: number; date: string } | null;  // images allégées pour ces domaines, 90 derniers jours
   genereLe: string;
 };
 
@@ -144,7 +145,8 @@ const esc = (v: unknown) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "
 const TXT_RAPPORT = {
   fr: {
     title: "État de la visibilité", kicker: "Rapport NOXEL", made: "Produit le", noDomain: "Aucun site inscrit dans le profil",
-    seo: "Audit NOXEL SEO", forge: "Confiance NOXEL FORGE", mk: "Plan NOXEL MARKETING", brand: "Identité de marque",
+    seo: "Audit NOXEL SEO", forge: "Confiance NOXEL FORGE", mk: "Plan NOXEL MARKETING", brand: "Identité de marque", sp: "Images NOXEL SPECTRA",
+    spLine: "{n} image(s) allégée(s) en 90 jours, {k} économisés", spLast: "dernière le", noneSp: "Aucune image allégée dans NOXEL SPECTRA pour ce site (depuis le lien « Optimiser dans NOXEL SPECTRA » d'un audit NOXEL SEO).",
     global: "Global", seoS: "SEO", perf: "Vitesse", content: "Contenu", tech: "Technique", crit: "problème(s) critique(s)", warn: "avertissement(s)", top: "Problèmes les plus importants",
     trust: "Trust Score", pending: "en attente de vérification", tasks: "tâches faites", channels: "Canaux", goal: "Objectif",
     none: "Pas encore de données.", noneSeo: "Aucun audit NOXEL SEO de ce site sous votre compte.", noneForge: "Ce site n'est pas encore membre de NOXEL FORGE.", noneMk: "Aucun plan NOXEL MARKETING pour ce site.",
@@ -158,7 +160,8 @@ const TXT_RAPPORT = {
   },
   en: {
     title: "Visibility status", kicker: "NOXEL report", made: "Generated on", noDomain: "No website in the profile",
-    seo: "NOXEL SEO audit", forge: "NOXEL FORGE trust", mk: "NOXEL MARKETING plan", brand: "Brand identity",
+    seo: "NOXEL SEO audit", forge: "NOXEL FORGE trust", mk: "NOXEL MARKETING plan", brand: "Brand identity", sp: "NOXEL SPECTRA images",
+    spLine: "{n} image(s) lightened in 90 days, {k} saved", spLast: "last on", noneSp: "No image lightened in NOXEL SPECTRA for this website (from the \"Optimize in NOXEL SPECTRA\" link of a NOXEL SEO audit).",
     global: "Global", seoS: "SEO", perf: "Speed", content: "Content", tech: "Technical", crit: "critical problem(s)", warn: "warning(s)", top: "Main problems",
     trust: "Trust Score", pending: "awaiting verification", tasks: "tasks done", channels: "Channels", goal: "Goal",
     none: "No data yet.", noneSeo: "No NOXEL SEO audit of this website under your account.", noneForge: "This website is not a NOXEL FORGE member yet.", noneMk: "No NOXEL MARKETING plan for this website.",
@@ -199,6 +202,10 @@ export function rapportVisibilite(d: DonneesRapport, lang: "fr" | "en"): string 
     ? `<p class="m">${d.marketing.domain ? `${esc(d.marketing.domain)} · ` : ""}${esc(date(d.marketing.date))}</p>${d.marketing.goal ? `<p>${esc(t.goal)} : ${esc(t.goals[d.marketing.goal] ?? d.marketing.goal)}</p>` : ""}
        <p>${esc(d.marketing.done)} / ${esc(d.marketing.total)} ${esc(t.tasks)}</p>${d.marketing.channels.length ? `<p>${esc(t.channels)} : ${d.marketing.channels.map(esc).join(", ")}</p>` : ""}`
     : `<p class="m">${esc(t.noneMk)}</p>`;
+  const ko = (o: number) => (o >= 1048576 ? `${(o / 1048576).toFixed(1)} ${lang === "fr" ? "Mo" : "MB"}` : `${Math.round(o / 1024)} ${lang === "fr" ? "Ko" : "KB"}`).replace(".", lang === "fr" ? "," : ".");
+  const sp = d.spectra && d.spectra.count > 0
+    ? `<p>${esc(t.spLine.replace("{n}", String(d.spectra.count)).replace("{k}", ko(d.spectra.saved)))} · ${esc(t.spLast)} ${esc(date(d.spectra.date))}</p>`
+    : `<p class="m">${esc(t.noneSp)}</p>`;
   const couleurs = e.colors.length ? `<div class="sw">${e.colors.map((c) => `<span><i style="background:${esc(hexValide(c.hex) ?? "#000000")}"></i>${esc(c.name || t.roles[c.role] || c.role)} ${esc(c.hex)}</span>`).join("")}</div>` : "";
   return `<!DOCTYPE html><html lang="${lang}"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>${esc(t.title)} — ${esc(e.name)}</title>
 <style>@page{size:A4;margin:16mm}*{box-sizing:border-box}body{font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1a1a1a;margin:0 auto;max-width:800px;padding:24px}
@@ -212,6 +219,7 @@ section{break-inside:avoid}footer{margin-top:24px;color:#666;font-size:12px;bord
 <section><h2>${esc(t.seo)}</h2>${seo}</section>
 <section><h2>${esc(t.forge)}</h2>${forge}</section>
 <section><h2>${esc(t.mk)}</h2>${mk}</section>
+<section><h2>${esc(t.sp)}</h2>${sp}</section>
 <section><h2>${esc(t.next)}</h2><ol>${prochainesEtapes(d, lang).map((s) => `<li>${esc(s)}</li>`).join("")}</ol></section>
 <footer>${esc(t.note)}</footer><button onclick="window.print()">${esc(t.print)}</button></body></html>`;
 }
@@ -469,13 +477,22 @@ async function donneesRapport(sb: SupabaseClient, companyId: string, userId: str
     return null;
   });
 
+  // NOXEL SPECTRA : images allégées notées au journal (lien venu d'un audit NOXEL SEO), 90 derniers jours
+  const spectra = !domaines.length ? null : await essai(async () => {
+    const r = await sb.from("noxel_events").select("data, created_at").eq("user_id", userId).eq("module", "spectra").eq("type", "images.optimized")
+      .in("domain", domaines).gte("created_at", new Date(Date.now() - 90 * 864e5).toISOString()).order("created_at", { ascending: false }).limit(500);
+    const rows = (r.data ?? []) as { data?: { saved?: number }; created_at: string }[];
+    if (!rows.length) return null;
+    return { count: rows.length, saved: rows.reduce((n, x) => n + (num(x.data?.saved) ?? 0), 0), date: rows[0].created_at };
+  });
+
   return {
     entreprise: {
       name: String(co.name ?? ""), domains: domaines, sector: String(co.sector ?? ""), region: String(co.region ?? ""), offer: String(co.offer ?? ""),
       tagline: String(kit?.tagline ?? ""), colors: Array.isArray(kit?.colors) ? kit!.colors.slice(0, 8) : [],
       logo: urlHttps(kit?.logos?.color?.url) ?? urlHttps(kit?.logos?.icon?.url),
     },
-    seo, forge, marketing, genereLe: new Date().toISOString(),
+    seo, forge, marketing, spectra, genereLe: new Date().toISOString(),
   };
 }
 
