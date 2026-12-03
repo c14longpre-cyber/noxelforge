@@ -1,0 +1,47 @@
+/* NOXEL Brand 1.0 — fenêtre Profil de marque (copie identique dans les sites NOXEL). Charte NOXEL :
+   fond #1a1a1a, textes #f5f5f5 / #9e9e9e (contraste 4,5:1), vert #3ddc84, violet #A855F7. */
+.nxb-overlay { position: fixed; inset: 0; z-index: 10050; background: rgba(0, 0, 0, .62); display: flex; align-items: flex-start; justify-content: center; padding: 4vh 12px; overflow-y: auto; }
+.nxb-modal { width: min(820px, 100%); background: #1a1a1a; color: #f5f5f5; border: 1px solid #2c2c2c; border-radius: 14px; box-shadow: 0 20px 60px rgba(0, 0, 0, .5); font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; outline: none; }
+.nxb-head { display: flex; gap: 16px; justify-content: space-between; padding: 20px 22px 8px; border-bottom: 1px solid #2c2c2c; }
+.nxb-head h2 { margin: 0 0 4px; font-size: 20px; color: #3ddc84; }
+.nxb-head p { margin: 0 0 12px; color: #9e9e9e; font-size: 13px; }
+.nxb-x { background: none; border: none; color: #f5f5f5; font-size: 26px; line-height: 1; cursor: pointer; padding: 0 4px; height: 32px; }
+.nxb-body { padding: 8px 22px 12px; display: grid; gap: 6px; }
+.nxb-body section { border-top: 1px solid #262626; padding-top: 12px; margin-top: 6px; display: grid; gap: 8px; }
+.nxb-body h3 { margin: 0; font-size: 14px; font-weight: 600; color: #f5f5f5; }
+.nxb-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 12px; }
+.nxb-field { display: grid; gap: 4px; font-size: 12px; color: #9e9e9e; min-width: 0; }
+.nxb-modal input:not([type=checkbox]):not([type=color]), .nxb-modal select, .nxb-modal textarea { width: 100%; box-sizing: border-box; background: #111; color: #f5f5f5; border: 1px solid #333; border-radius: 8px; padding: 8px 10px; font: inherit; font-size: 14px; min-height: 40px; }
+.nxb-modal textarea { resize: vertical; }
+.nxb-modal input:focus-visible, .nxb-modal select:focus-visible, .nxb-modal textarea:focus-visible, .nxb-modal button:focus-visible { outline: 2px solid #3ddc84; outline-offset: 2px; }
+.nxb-modal input[type=color] { width: 40px; height: 40px; border: none; background: none; padding: 0; cursor: pointer; flex: none; }
+.nxb-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.nxb-row > select { width: auto; flex: 0 0 auto; }
+.nxb-hex { width: 104px !important; flex: none; font-family: ui-monospace, Menlo, monospace !important; }
+.nxb-grow { flex: 1 1 160px; min-width: 0; }
+.nxb-btn { background: #222; color: #f5f5f5; border: 1px solid #3a3a3a; border-radius: 10px; padding: 8px 14px; cursor: pointer; font: inherit; min-height: 40px; }
+.nxb-btn:hover { border-color: #3ddc84; }
+.nxb-btn:disabled { opacity: .5; cursor: not-allowed; }
+.nxb-primary { background: #3ddc84; color: #06210f; border-color: #3ddc84; font-weight: 600; }
+.nxb-danger { background: #3a1416; border-color: #e5484d; }
+.nxb-link { background: none; border: none; color: #c9a3fb; text-decoration: underline; cursor: pointer; font: inherit; font-size: 13px; padding: 4px; }
+.nxb-danger-txt { color: #ff8a8f; margin-right: auto; }
+.nxb-note { margin: 0; color: #9e9e9e; font-size: 12.5px; }
+.nxb-muted { color: #9e9e9e; }
+.nxb-err { color: #ff8a8f; }
+.nxb-ok { color: #3ddc84; }
+.nxb-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.nxb-chip { font-size: 12px; padding: 3px 8px; border-radius: 999px; border: 1px solid #333; }
+.nxb-chip.nxb-ok { border-color: rgba(61, 220, 132, .5); }
+.nxb-check { display: inline-flex; gap: 6px; align-items: center; font-size: 13px; padding: 6px 10px; border: 1px solid #333; border-radius: 999px; cursor: pointer; }
+.nxb-check input { accent-color: #A855F7; }
+.nxb-logos { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
+.nxb-logo { display: grid; gap: 6px; justify-items: center; padding: 10px; border: 1px solid #333; border-radius: 10px; font-size: 12px; color: #9e9e9e; text-align: center; }
+.nxb-logo img { max-width: 100%; height: 56px; object-fit: contain; }
+.nxb-logo--white { background: #0b0b0b; }
+.nxb-logo--black, .nxb-logo--color { background: #f5f5f5; color: #333; }
+.nxb-logo--black .nxb-link, .nxb-logo--color .nxb-link { color: #6b21a8; }
+.nxb-logo-empty { height: 56px; display: grid; place-items: center; font-size: 20px; }
+.nxb-list { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: 13px; }
+.nxb-foot { display: flex; gap: 10px; align-items: center; justify-content: flex-end; flex-wrap: wrap; padding: 12px 22px 18px; border-top: 1px solid #2c2c2c; position: sticky; bottom: 0; background: #1a1a1a; border-radius: 0 0 14px 14px; }
+@media (max-width: 600px) { .nxb-overlay { padding: 0; } .nxb-modal { border-radius: 0; min-height: 100vh; } .nxb-head, .nxb-body, .nxb-foot { padding-left: 14px; padding-right: 14px; } }

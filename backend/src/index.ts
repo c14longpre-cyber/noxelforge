@@ -17,6 +17,9 @@ import { initForgeBadgeCron } from "./cron/forgeBadgeCron";
 import { initAuthCleanupCron } from "./cron/authCleanupCron";
 import { initForgeOffresCron } from "./cron/forgeOffresCron";
 import { initForgeExchangeCron } from "./cron/forgeExchangeCron";
+import { routeurMarque } from "./lib/noxelBrand";
+import { requireAuth as requireAuthBrand } from "./middleware/requireAuth";
+import { getSupabase as getSupabaseBrand } from "./lib/supabaseClient";
 
 const app = express();
 const PORT = process.env.PORT || 3001;
@@ -45,6 +48,8 @@ app.use("/api/forge", forgeRoutes);
 app.use("/api/forge/stripe", stripeForgeRoutes);
 
 app.use("/api/auth", ssoRoutes);
+// NOXEL Brand 1.0 : profil de marque commun aux modules (lib/noxelBrand.ts, identique dans les 4 backends)
+app.use("/api/brand", routeurMarque({ module: "forge", getSupabase: getSupabaseBrand, requireAuth: requireAuthBrand, userIdOf: (req) => (req as any).userId }));
 app.use("/api/auth", authRoutes);
 app.use("/api/auth/magic", authMagicRoutes);
 app.use("/api/auth", authMicrosoftRoutes);

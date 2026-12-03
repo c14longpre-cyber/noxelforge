@@ -9,6 +9,7 @@ import type { MemberStatus, Soumission } from '../../types/forge';
 
 import AccessCodeRedeem from '../../components/AccessCodeRedeem';
 import ForgeTopbar from '../../components/ForgeTopbar';
+import { entrepriseActive, useNoxelBrand, brandLang } from '../../components/brand/noxelBrandClient';
 const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:3001';
 const TIER_COLORS: Record<string, string> = { bronze: '#CD7F32', silver: '#A8A9AD', gold: '#FFD700', platinum: '#E5E4E2', diamond: '#B9F2FF' };
 const TIER_IMAGES: Record<string, string> = { bronze: '/tiers/Bronze_tier.png', silver: '/tiers/Silver_tier.png', gold: '/tiers/Gold_tier.png', platinum: '/tiers/Platinum_tier.png', diamond: '/tiers/Diamond_tier.png' };
@@ -21,6 +22,10 @@ export default function ForgeDashboard() {
   const [badgeMsg, setBadgeMsg] = useState('');
   const [joining, setJoining] = useState(false);
   const [joinForm, setJoinForm] = useState({ url_site: '', niche: '' });
+  // Profil de marque NOXEL : le site de l'entreprise proposé à l'adhésion (un clic, jamais automatique)
+  const marque = useNoxelBrand(API_BASE);
+  const profil = marque.status === 'ready' ? entrepriseActive(marque.companies) : null;
+  const siteProfil = profil && profil.sharing?.forge !== false && profil.domains[0] ? `https://${profil.domains[0]}` : '';
   const [nicheAutre, setNicheAutre] = useState('');
   const estFr = (navigator.language || 'en').toLowerCase().startsWith('fr');
   const [joinError, setJoinError] = useState('');
@@ -106,6 +111,12 @@ export default function ForgeDashboard() {
           <input type="url" placeholder="https://yoursite.com" value={joinForm.url_site}
             onChange={(e) => setJoinForm({ ...joinForm, url_site: e.target.value })}
             style={{ width: '100%', background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 'var(--r)', padding: '11px 14px', color: 'var(--text)', fontSize: 14, outline: 'none', boxSizing: 'border-box' }} />
+          {siteProfil && !joinForm.url_site && (
+            <button type="button" onClick={() => setJoinForm({ ...joinForm, url_site: siteProfil })}
+              style={{ marginTop: 6, background: 'none', border: 'none', color: '#c9a3fb', textDecoration: 'underline', cursor: 'pointer', fontSize: 12, padding: 0 }}>
+              {brandLang() === 'fr' ? `Utiliser ${siteProfil.replace('https://', '')} (profil de marque NOXEL)` : `Use ${siteProfil.replace('https://', '')} (NOXEL brand profile)`}
+            </button>
+          )}
         </div>
         <div>
           <label style={{ display: 'block', fontSize: 12, fontWeight: 800, marginBottom: 6, color: 'var(--muted)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Niche</label>
