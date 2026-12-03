@@ -1,4 +1,4 @@
-// NOXEL Brand 1.0 — Profil de marque commun aux modules NOXEL (SEO, FORGE, SPECTRA, MARKETING).
+// NOXEL Brand 1.1 — Profil de marque commun aux modules NOXEL (SEO, FORGE, SPECTRA, MARKETING).
 // Fichier copié À L'IDENTIQUE dans chaque backend (seo src/shared/, forge src/lib/, spectra src/account/,
 // marketing src/lib/), comme noxelSso.ts : toute modification se fait partout, version incrémentée ici.
 //
@@ -10,7 +10,7 @@
 import { Router, raw, type Request, type Response, type NextFunction } from "express";
 import type { SupabaseClient } from "@supabase/supabase-js";
 
-export const NOXEL_BRAND_VERSION = "1.0";
+export const NOXEL_BRAND_VERSION = "1.1"; // 1.0.1 : forfait NOXEL MARKETING compté ; 1.1 : rapport « État de la visibilité »
 export type ModuleNoxel = "seo" | "forge" | "spectra" | "marketing" | "360";
 export const MODULES_NOXEL: ModuleNoxel[] = ["seo", "forge", "spectra", "marketing", "360"];
 export type Role = "owner" | "editor" | "viewer";
@@ -131,6 +131,91 @@ export function resumeActivite<T extends { module: string; type: string; created
   return out;
 }
 
+// ── Rapport « État de la visibilité » (1.1) : page A4 imprimable, faite seulement de données mesurées ──────
+export type DonneesRapport = {
+  entreprise: { name: string; domains: string[]; sector: string; region: string; offer: string; tagline: string; colors: { hex: string; role: string; name?: string }[]; logo: string | null };
+  seo: { domain: string; date: string; global: number | null; seo: number | null; performance: number | null; content: number | null; tech: number | null; critical: number; warning: number; top: { title: string; severity: string }[] } | null;
+  forge: { domain: string; date: string | null; score: number | null; statut: string } | null;
+  marketing: { domain: string | null; date: string; goal: string | null; done: number; total: number; channels: string[] } | null;
+  genereLe: string;
+};
+
+const esc = (v: unknown) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]!));
+const TXT_RAPPORT = {
+  fr: {
+    title: "État de la visibilité", kicker: "Rapport NOXEL", made: "Produit le", noDomain: "Aucun site inscrit dans le profil",
+    seo: "Audit NOXEL SEO", forge: "Confiance NOXEL FORGE", mk: "Plan NOXEL MARKETING", brand: "Identité de marque",
+    global: "Global", seoS: "SEO", perf: "Vitesse", content: "Contenu", tech: "Technique", crit: "problème(s) critique(s)", warn: "avertissement(s)", top: "Problèmes les plus importants",
+    trust: "Trust Score", pending: "en attente de vérification", tasks: "tâches faites", channels: "Canaux", goal: "Objectif",
+    none: "Pas encore de données.", noneSeo: "Aucun audit NOXEL SEO de ce site sous votre compte.", noneForge: "Ce site n'est pas encore membre de NOXEL FORGE.", noneMk: "Aucun plan NOXEL MARKETING pour ce site.",
+    next: "Prochaines étapes", nSeo: "Lancer un audit complet dans NOXEL SEO (noxelseo.com/app).", nCrit: "Corriger les {n} problème(s) critique(s) de l'audit NOXEL SEO, puis relancer l'audit.",
+    nForge: "Rejoindre NOXEL FORGE et prouver le domaine pour obtenir un Trust Score (noxelforge.com).", nMk: "Bâtir un plan marketing de 30 jours dans NOXEL MARKETING (noxelmarketing.com/app).",
+    nMkGo: "Continuer le plan NOXEL MARKETING : {d} tâche(s) sur {t} faites.", nOk: "Tout est à jour : relancez un audit dans un mois pour mesurer les progrès.",
+    note: "Chiffres mesurés par les modules NOXEL à la date indiquée ; aucune estimation. Un score peut varier d'un audit à l'autre.",
+    goals: { calls: "Plus d'appels", sales: "Plus de ventes", appointments: "Plus de rendez-vous", awareness: "Se faire connaître", repeat: "Clients qui reviennent", reviews: "Plus d'avis", readers: "Plus de lecteurs" } as Record<string, string>,
+    print: "Imprimer ou enregistrer en PDF",
+    roles: { primary: "Principale", secondary: "Secondaire", accent: "Accent", text: "Texte", background: "Fond", other: "Autre" } as Record<string, string>,
+  },
+  en: {
+    title: "Visibility status", kicker: "NOXEL report", made: "Generated on", noDomain: "No website in the profile",
+    seo: "NOXEL SEO audit", forge: "NOXEL FORGE trust", mk: "NOXEL MARKETING plan", brand: "Brand identity",
+    global: "Global", seoS: "SEO", perf: "Speed", content: "Content", tech: "Technical", crit: "critical problem(s)", warn: "warning(s)", top: "Main problems",
+    trust: "Trust Score", pending: "awaiting verification", tasks: "tasks done", channels: "Channels", goal: "Goal",
+    none: "No data yet.", noneSeo: "No NOXEL SEO audit of this website under your account.", noneForge: "This website is not a NOXEL FORGE member yet.", noneMk: "No NOXEL MARKETING plan for this website.",
+    next: "Next steps", nSeo: "Run a full audit in NOXEL SEO (noxelseo.com/app).", nCrit: "Fix the {n} critical problem(s) of the NOXEL SEO audit, then run the audit again.",
+    nForge: "Join NOXEL FORGE and prove the domain to get a Trust Score (noxelforge.com).", nMk: "Build a 30-day marketing plan in NOXEL MARKETING (noxelmarketing.com/app).",
+    nMkGo: "Keep going with the NOXEL MARKETING plan: {d} of {t} tasks done.", nOk: "Everything is up to date: run an audit again in a month to measure progress.",
+    note: "Figures measured by the NOXEL modules on the date shown; no estimates. A score can vary from one audit to the next.",
+    goals: { calls: "More calls", sales: "More sales", appointments: "More appointments", awareness: "Get known", repeat: "Returning customers", reviews: "More reviews", readers: "More readers" } as Record<string, string>,
+    print: "Print or save as PDF",
+    roles: { primary: "Primary", secondary: "Secondary", accent: "Accent", text: "Text", background: "Background", other: "Other" } as Record<string, string>,
+  },
+};
+
+/** Prochaines étapes, déduites seulement de ce qui manque ou de ce qui est mesuré */
+export function prochainesEtapes(d: DonneesRapport, lang: "fr" | "en"): string[] {
+  const t = TXT_RAPPORT[lang], out: string[] = [];
+  if (!d.seo) out.push(t.nSeo);
+  else if (d.seo.critical > 0) out.push(t.nCrit.replace("{n}", String(d.seo.critical)));
+  if (!d.marketing) out.push(t.nMk);
+  else if (d.marketing.total > 0 && d.marketing.done < d.marketing.total) out.push(t.nMkGo.replace("{d}", String(d.marketing.done)).replace("{t}", String(d.marketing.total)));
+  if (!d.forge) out.push(t.nForge);
+  return out.length ? out : [t.nOk];
+}
+
+export function rapportVisibilite(d: DonneesRapport, lang: "fr" | "en"): string {
+  const t = TXT_RAPPORT[lang], e = d.entreprise;
+  const date = (s: string | null) => (s ? new Date(s).toLocaleDateString(lang === "fr" ? "fr-CA" : "en-CA", { day: "numeric", month: "long", year: "numeric", timeZone: "America/Toronto" }) : "");
+  const score = (label: string, v: number | null) => `<div class="sc"><b>${v === null || v === undefined ? "—" : esc(v)}</b><span>${esc(label)}</span></div>`;
+  const vert = (e.colors.find((c) => c.role === "primary")?.hex) ?? "#3ddc84";
+  const seo = d.seo
+    ? `<p class="m">${esc(d.seo.domain)} · ${esc(date(d.seo.date))}</p><div class="row">${score(t.global, d.seo.global)}${score(t.seoS, d.seo.seo)}${score(t.perf, d.seo.performance)}${score(t.content, d.seo.content)}${score(t.tech, d.seo.tech)}</div>
+       <p>${esc(d.seo.critical)} ${esc(t.crit)} · ${esc(d.seo.warning)} ${esc(t.warn)}</p>${d.seo.top.length ? `<p class="m">${esc(t.top)}</p><ul>${d.seo.top.map((i) => `<li>${esc(i.title)}</li>`).join("")}</ul>` : ""}`
+    : `<p class="m">${esc(t.noneSeo)}</p>`;
+  const forge = d.forge
+    ? `<p class="m">${esc(d.forge.domain)}${d.forge.date ? ` · ${esc(date(d.forge.date))}` : ""}</p><div class="row">${d.forge.score !== null && d.forge.statut === "calcule" ? score(t.trust, d.forge.score) : `<p>${esc(t.trust)} : ${esc(t.pending)}</p>`}</div>`
+    : `<p class="m">${esc(t.noneForge)}</p>`;
+  const mk = d.marketing
+    ? `<p class="m">${d.marketing.domain ? `${esc(d.marketing.domain)} · ` : ""}${esc(date(d.marketing.date))}</p>${d.marketing.goal ? `<p>${esc(t.goal)} : ${esc(t.goals[d.marketing.goal] ?? d.marketing.goal)}</p>` : ""}
+       <p>${esc(d.marketing.done)} / ${esc(d.marketing.total)} ${esc(t.tasks)}</p>${d.marketing.channels.length ? `<p>${esc(t.channels)} : ${d.marketing.channels.map(esc).join(", ")}</p>` : ""}`
+    : `<p class="m">${esc(t.noneMk)}</p>`;
+  const couleurs = e.colors.length ? `<div class="sw">${e.colors.map((c) => `<span><i style="background:${esc(hexValide(c.hex) ?? "#000000")}"></i>${esc(c.name || t.roles[c.role] || c.role)} ${esc(c.hex)}</span>`).join("")}</div>` : "";
+  return `<!DOCTYPE html><html lang="${lang}"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>${esc(t.title)} — ${esc(e.name)}</title>
+<style>@page{size:A4;margin:16mm}*{box-sizing:border-box}body{font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1a1a1a;margin:0 auto;max-width:800px;padding:24px}
+header{display:flex;gap:16px;align-items:center;border-bottom:3px solid ${esc(hexValide(vert) ?? "#3ddc84")};padding-bottom:12px}header img{max-height:56px;max-width:160px}
+.k{color:#A855F7;font-weight:700;text-transform:uppercase;font-size:12px;letter-spacing:.06em}h1{margin:2px 0;font-size:24px}h2{font-size:16px;margin:22px 0 6px}.m{color:#555;margin:2px 0}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}.sc{border:1px solid #ddd;border-radius:10px;padding:8px 12px;min-width:90px;text-align:center}.sc b{display:block;font-size:22px}.sc span{color:#555;font-size:12px}
+.sw{display:flex;flex-wrap:wrap;gap:10px}.sw span{display:flex;align-items:center;gap:6px;font-size:12px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid #ccc;display:inline-block}
+section{break-inside:avoid}footer{margin-top:24px;color:#666;font-size:12px;border-top:1px solid #ddd;padding-top:8px}button{margin-top:12px;padding:8px 14px;border-radius:8px;border:0;background:#3ddc84;font-weight:700;cursor:pointer}@media print{button{display:none}}</style></head><body>
+<header>${e.logo ? `<img src="${esc(e.logo)}" alt="">` : ""}<div><div class="k">${esc(t.kicker)}</div><h1>${esc(t.title)} — ${esc(e.name)}</h1><p class="m">${e.domains.length ? e.domains.map(esc).join(", ") : esc(t.noDomain)} · ${esc(t.made)} ${esc(date(d.genereLe))}</p></div></header>
+<section><h2>${esc(t.brand)}</h2>${[e.sector, e.region].filter(Boolean).length ? `<p>${[e.sector, e.region].filter(Boolean).map(esc).join(" · ")}</p>` : ""}${e.tagline ? `<p><em>${esc(e.tagline)}</em></p>` : ""}${e.offer ? `<p>${esc(e.offer)}</p>` : ""}${couleurs}</section>
+<section><h2>${esc(t.seo)}</h2>${seo}</section>
+<section><h2>${esc(t.forge)}</h2>${forge}</section>
+<section><h2>${esc(t.mk)}</h2>${mk}</section>
+<section><h2>${esc(t.next)}</h2><ol>${prochainesEtapes(d, lang).map((s) => `<li>${esc(s)}</li>`).join("")}</ol></section>
+<footer>${esc(t.note)}</footer><button onclick="window.print()">${esc(t.print)}</button></body></html>`;
+}
+
 // ── Accès aux données ─────────────────────────────────────────────────────────────────────────────
 class ErreurMarque extends Error {
   status: number; code: string;
@@ -149,7 +234,7 @@ async function forfaitDuCompte(sb: SupabaseClient, userId: string): Promise<Tier
   const lire = async (table: string, col: string, cle: string) => {
     try { const r = await sb.from(table).select(col).eq(cle, userId).maybeSingle(); return r.error ? null : (r.data as Record<string, unknown> | null)?.[col]; } catch { return null; }
   };
-  return meilleurForfait(await Promise.all([lire("users", "tier", "id"), lire("spectra_members", "tier", "user_id"), lire("forge_members", "tier_abonnement", "user_id")]));
+  return meilleurForfait(await Promise.all([lire("users", "tier", "id"), lire("spectra_members", "tier", "user_id"), lire("forge_members", "tier_abonnement", "user_id"), lire("marketing_members", "tier", "user_id")]));
 }
 
 /** Domaines prouvés par NOXEL FORGE pour ce compte (balise, fichier ou DNS) : prouvés pour tous les modules. */
@@ -323,7 +408,75 @@ export function routeurMarque(opts: { module: ModuleNoxel; getSupabase: () => Su
     res.json({ ok: true, activity: resumeActivite(evts).slice(0, 20) });
   }));
 
+  // Rapport « État de la visibilité » : page A4 imprimable (texte/html), données mesurées du compte qui la demande
+  r.get("/companies/:id/report", opts.requireAuth as never, route(async (req, res) => {
+    const sb = opts.getSupabase(), userId = moi(req), id = String(req.params.id);
+    await exiger(sb, id, userId, ["owner", "editor", "viewer"]);
+    const lang = req.query.lang === "en" ? "en" : "fr";
+    const d = await donneesRapport(sb, id, userId);
+    res.setHeader("Content-Type", "text/html; charset=utf-8");
+    res.setHeader("Cache-Control", "no-store");
+    res.setHeader("X-Robots-Tag", "noindex");
+    res.send(rapportVisibilite(d, lang));
+  }));
+
   return r;
+}
+
+/** Données du rapport : chaque module lu à part ; une table absente ou une erreur laisse sa section vide, jamais un faux chiffre. */
+async function donneesRapport(sb: SupabaseClient, companyId: string, userId: string): Promise<DonneesRapport> {
+  const co = verifier(await sb.from("noxel_companies").select("*").eq("id", companyId).single()) as Record<string, unknown>;
+  const kit = ((await sb.from("noxel_brand_kits").select("colors, logos, tagline").eq("company_id", companyId).maybeSingle()).data ?? null) as { colors?: Couleur[]; logos?: Kit["logos"]; tagline?: string } | null;
+  const domaines = (Array.isArray(co.domains) ? co.domains : []).map(String);
+  const avecWww = domaines.flatMap((d) => [d, `www.${d}`]);
+  const nu = (h: unknown) => String(h ?? "").toLowerCase().replace(/^www\./, "");
+  const num = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? Math.round(v) : null);
+  const essai = async <T>(fn: () => Promise<T | null>): Promise<T | null> => { try { return await fn(); } catch { return null; } };
+
+  // NOXEL SEO : dernier audit complet du compte (son courriel), sinon un audit public sans courriel ; jamais celui d'un autre compte
+  const seo = !domaines.length ? null : await essai(async () => {
+    const u = ((await sb.from("users").select("email").eq("id", userId).maybeSingle()).data ?? null) as { email?: string } | null;
+    const base = () => sb.from("scan_runs").select("*").in("domain", avecWww).eq("status", "done").order("finished_at", { ascending: false }).limit(1);
+    let r = u?.email ? await base().eq("user_email", u.email) : { data: [] as unknown[], error: null };
+    if (!r.data?.length) r = await base().is("user_email", null);
+    const s = (r.data?.[0] ?? null) as Record<string, any> | null;
+    if (!s) return null;
+    const sc = (s.scores ?? {}) as Record<string, unknown>, ic = (s.issues_count ?? {}) as Record<string, unknown>;
+    const top = Array.isArray(s.top_issues) ? (s.top_issues as { title?: string; severity?: string }[]).filter((i) => i?.title).slice(0, 3).map((i) => ({ title: String(i.title), severity: String(i.severity ?? "") })) : [];
+    return { domain: nu(s.domain), date: String(s.finished_at), global: num(s.global_score), seo: num(sc.seo), performance: num(sc.performance), content: num(sc.content), tech: num(sc.tech), critical: num(ic.critical) ?? 0, warning: num(ic.warning) ?? 0, top };
+  });
+
+  // NOXEL FORGE : Trust Score du compte, si son site membre est un des domaines de l'entreprise
+  const forge = !domaines.length ? null : await essai(async () => {
+    const m = ((await sb.from("forge_members").select("domaine").eq("user_id", userId).maybeSingle()).data ?? null) as { domaine?: string } | null;
+    if (!m?.domaine || !domaines.includes(nu(m.domaine))) return null;
+    const t = ((await sb.from("forge_trust_scores").select("score, statut, calcule_at").eq("user_id", userId).maybeSingle()).data ?? null) as { score?: number; statut?: string; calcule_at?: string } | null;
+    return { domain: nu(m.domaine), date: t?.calcule_at ?? null, score: num(t?.score), statut: String(t?.statut ?? "en_attente") };
+  });
+
+  // NOXEL MARKETING : dernier plan du compte pour un des domaines (ou sans site, si l'entreprise n'en a pas)
+  const marketing = await essai(async () => {
+    const r = await sb.from("marketing_plans").select("answers, site, plan, done, created_at").eq("user_id", userId).order("created_at", { ascending: false }).limit(20);
+    for (const p of (r.data ?? []) as Record<string, any>[]) {
+      const url = p.site?.url || p.answers?.url || "";
+      const dom = url ? domaineDe(url) : null;
+      if (domaines.length ? !(dom && domaines.includes(dom)) : !!dom) continue;
+      const tasks = Array.isArray(p.plan?.tasks) ? p.plan.tasks : [];
+      const done = Array.isArray(p.done) ? p.done.filter(Boolean).length : 0;
+      const channels = Array.isArray(p.plan?.channels) ? p.plan.channels.map((c: { name?: string }) => String(c?.name ?? "")).filter(Boolean).slice(0, 4) : [];
+      return { domain: dom, date: String(p.created_at), goal: p.answers?.goal ? String(p.answers.goal) : null, done, total: tasks.length, channels };
+    }
+    return null;
+  });
+
+  return {
+    entreprise: {
+      name: String(co.name ?? ""), domains: domaines, sector: String(co.sector ?? ""), region: String(co.region ?? ""), offer: String(co.offer ?? ""),
+      tagline: String(kit?.tagline ?? ""), colors: Array.isArray(kit?.colors) ? kit!.colors.slice(0, 8) : [],
+      logo: urlHttps(kit?.logos?.color?.url) ?? urlHttps(kit?.logos?.icon?.url),
+    },
+    seo, forge, marketing, genereLe: new Date().toISOString(),
+  };
 }
 
 async function membres(sb: SupabaseClient, companyId: string) {

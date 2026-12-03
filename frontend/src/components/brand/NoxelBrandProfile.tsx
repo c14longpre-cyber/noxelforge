@@ -1,7 +1,7 @@
 // NOXEL Brand 1.0 — fenêtre « Profil de marque » commune aux sites NOXEL. Copiée À L'IDENTIQUE dans les
 // 4 sites (src/components/brand/) avec noxelBrandClient.ts et noxel-brand.css. Textes fr/en intégrés
 // (langue de NOXEL : localStorage noxel-lang). Monter <NoxelBrandHost api=… module=… /> une fois dans l'app ;
-// openBrandProfile() l'ouvre depuis le menu du compte ou depuis un outil ; 1.0.1 : ?profil=marque dans l'adresse aussi.
+// openBrandProfile() l'ouvre depuis le menu du compte ou depuis un outil ; 1.0.1 : ?profil=marque dans l'adresse aussi ; 1.1 : rapport « État de la visibilité ».
 import { useEffect, useRef, useState } from "react";
 import "./noxel-brand.css";
 import {
@@ -26,7 +26,7 @@ const T = {
     upload: "Choisir", logoHint: "PNG, JPG ou WebP, 2 Mo au plus. Les logos sont publics (ils servent sur vos sites et visuels).",
     socials: "Réseaux sociaux (une adresse par ligne)", swatches: "Nuancier du client (une couleur par ligne : « nom ; #hex »)",
     sharing: "Modules qui peuvent utiliser ce profil", members: "Personnes ayant accès", memberHint: "Courriel d'un compte NOXEL existant",
-    editor: "Peut modifier", viewer: "Lecture seule", owner: "Propriétaire", add: "Ajouter", activity: "Ce que les modules NOXEL ont fait pour cette entreprise",
+    editor: "Peut modifier", viewer: "Lecture seule", owner: "Propriétaire", add: "Ajouter", activity: "Ce que les modules NOXEL ont fait pour cette entreprise", report: "Rapport « État de la visibilité » (PDF)", reportHint: "Une page à imprimer ou à enregistrer en PDF : marque, dernier audit NOXEL SEO, Trust Score NOXEL FORGE, plan NOXEL MARKETING et prochaines étapes.", reportErr: "Le rapport n'a pas pu être produit. Réessayez dans un moment.",
     noActivity: "Rien encore : lancez un audit NOXEL SEO, un Trust Score NOXEL FORGE ou un plan NOXEL MARKETING sur l'un de vos sites.",
     save: "Enregistrer", saved: "Profil enregistré.", del: "Supprimer cette entreprise", confirmDel: "Supprimer définitivement le profil et ses logos ?", yes: "Oui, supprimer", no: "Annuler",
     readonly: "Vous avez un accès en lecture seule.", nameRequired: "Donnez un nom à l'entreprise.",
@@ -48,7 +48,7 @@ const T = {
     upload: "Choose", logoHint: "PNG, JPG or WebP, 2 MB max. Logos are public (they are used on your sites and visuals).",
     socials: "Social accounts (one address per line)", swatches: "Client swatch library (one color per line: “name ; #hex”)",
     sharing: "Modules allowed to use this profile", members: "People with access", memberHint: "E-mail of an existing NOXEL account",
-    editor: "Can edit", viewer: "Read only", owner: "Owner", add: "Add", activity: "What NOXEL modules did for this company",
+    editor: "Can edit", viewer: "Read only", owner: "Owner", add: "Add", activity: "What NOXEL modules did for this company", report: "\"Visibility status\" report (PDF)", reportHint: "A page to print or save as PDF: brand, latest NOXEL SEO audit, NOXEL FORGE Trust Score, NOXEL MARKETING plan and next steps.", reportErr: "The report could not be produced. Please try again shortly.",
     noActivity: "Nothing yet: run a NOXEL SEO audit, a NOXEL FORGE Trust Score or a NOXEL MARKETING plan on one of your sites.",
     save: "Save", saved: "Profile saved.", del: "Delete this company", confirmDel: "Permanently delete the profile and its logos?", yes: "Yes, delete", no: "Cancel",
     readonly: "You have read-only access.", nameRequired: "Give the company a name.",
@@ -117,6 +117,17 @@ export function NoxelBrandProfile({ api, module, onClose }: { api: string; modul
   const [membres, setMembres] = useState<{ user_id: string; role: string; email: string }[]>([]);
   const [invite, setInvite] = useState({ email: "", role: "editor" });
   const [activite, setActivite] = useState<{ module: string; type: string; domain: string | null; data: Record<string, unknown>; created_at: string }[]>([]);
+  // Rapport « État de la visibilité » (1.1) : la fenêtre s'ouvre avant l'appel (sinon le navigateur la bloque)
+  const ouvrirRapport = async (id: string) => {
+    const w = window.open("", "_blank");
+    try {
+      const r = await brandFetch(api, `/companies/${encodeURIComponent(id)}/report?lang=${lang}`);
+      if (!r.ok) throw new Error(String(r.status));
+      const url = URL.createObjectURL(new Blob([await r.text()], { type: "text/html" }));
+      if (w) w.location.href = url; else window.location.href = url;
+      setTimeout(() => URL.revokeObjectURL(url), 60_000);
+    } catch { w?.close(); setMsg({ txt: t.reportErr, err: true }); }
+  };
   const boite = useRef<HTMLDivElement>(null);
 
   async function charger(choisir?: string) {
@@ -387,6 +398,10 @@ export function NoxelBrandProfile({ api, module, onClose }: { api: string; modul
                     })}
                   </ul>
                 ) : <p className="nxb-note">{t.noActivity}</p>}
+                <div className="nxb-row" style={{ marginTop: 8 }}>
+                  <button type="button" className="nxb-btn" onClick={() => void ouvrirRapport(b.id!)}>{t.report}</button>
+                  <span className="nxb-note">{t.reportHint}</span>
+                </div>
               </section>
             )}
 
