@@ -12,6 +12,15 @@
     "@anthropic-ai/sdk": "latest",
     "@simplewebauthn/server": "^13.3.2",
     "@supabase/supabase-js": "latest",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "latest",
+    "@types/express": "latest",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "latest",
+    "@types/node-cron": "latest",
+    "@types/stripe": "^8.0.416",
+    "@types/ws": "^8.18.1",
     "bcryptjs": "^3.0.3",
     "cookie-parser": "^1.4.7",
     "cors": "latest",
@@ -27,15 +36,6 @@
     "ws": "^8.21.1"
   },
   "devDependencies": {
-    "@types/bcryptjs": "^2.4.6",
-    "@types/cookie-parser": "^1.4.10",
-    "@types/cors": "latest",
-    "@types/express": "latest",
-    "@types/jsonwebtoken": "^9.0.10",
-    "@types/node": "latest",
-    "@types/node-cron": "latest",
-    "@types/stripe": "^8.0.416",
-    "@types/ws": "^8.18.1",
     "ts-node-dev": "latest"
   },
   "engines": {

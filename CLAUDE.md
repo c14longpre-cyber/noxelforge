@@ -110,6 +110,7 @@ noxelforge/
 - **WebAuthn domains**: Changing domain breaks all existing passkeys (security requirement)
 - **Spam gate**: spamGate.service.ts runs asynchronously; may not catch all spam before publication
 - **CORS origin**: Mismatch between .env CORS_ORIGIN and actual deploy URL breaks browser requests
+- **Build types in dependencies** (Dec 3, 2026): TypeScript and every `@types/*` the build needs are in `dependencies`, not `devDependencies`, so `npm install` with `NODE_ENV=production` (Railway) still compiles. NOXEL MARKETING failed on Dec 3 with TS7016 for that reason; keep new build-time packages there too
 
 - **Network guidelines** (`/forge/guidelines`, `pages/forge/ForgeGuidelines.tsx` fr/en + static text in `scripts/route-pages.mjs`): sites refused whatever their niche (sexual content/nudity, violence, weapons sales, drugs, gambling, hate, scams, illegal activities, dangerous misinformation, link manipulation); legal regulated activities that inform without promoting stay accepted (e.g. sport shooting club). The same list is in the Alfred prompt (`alfred.forge.service.ts`): change both together. Choosing the niche "Other" (submit form and join form) asks for the niche in a text field (sent as `Other: <text>`, 60 chars, server cap 80) and shows the guidelines notice
 
