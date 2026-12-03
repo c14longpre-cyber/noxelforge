@@ -10,7 +10,7 @@
 import { Router, raw, type Request, type Response, type NextFunction } from "express";
 import type { SupabaseClient } from "@supabase/supabase-js";
 
-export const NOXEL_BRAND_VERSION = "1.0";
+export const NOXEL_BRAND_VERSION = "1.0.1"; // 1.0.1 : forfait NOXEL MARKETING (marketing_members) compté
 export type ModuleNoxel = "seo" | "forge" | "spectra" | "marketing" | "360";
 export const MODULES_NOXEL: ModuleNoxel[] = ["seo", "forge", "spectra", "marketing", "360"];
 export type Role = "owner" | "editor" | "viewer";
@@ -149,7 +149,7 @@ async function forfaitDuCompte(sb: SupabaseClient, userId: string): Promise<Tier
   const lire = async (table: string, col: string, cle: string) => {
     try { const r = await sb.from(table).select(col).eq(cle, userId).maybeSingle(); return r.error ? null : (r.data as Record<string, unknown> | null)?.[col]; } catch { return null; }
   };
-  return meilleurForfait(await Promise.all([lire("users", "tier", "id"), lire("spectra_members", "tier", "user_id"), lire("forge_members", "tier_abonnement", "user_id")]));
+  return meilleurForfait(await Promise.all([lire("users", "tier", "id"), lire("spectra_members", "tier", "user_id"), lire("forge_members", "tier_abonnement", "user_id"), lire("marketing_members", "tier", "user_id")]));
 }
 
 /** Domaines prouvés par NOXEL FORGE pour ce compte (balise, fichier ou DNS) : prouvés pour tous les modules. */
