@@ -1,7 +1,7 @@
 // NOXEL Brand 1.0 — fenêtre « Profil de marque » commune aux sites NOXEL. Copiée À L'IDENTIQUE dans les
 // 4 sites (src/components/brand/) avec noxelBrandClient.ts et noxel-brand.css. Textes fr/en intégrés
 // (langue de NOXEL : localStorage noxel-lang). Monter <NoxelBrandHost api=… module=… /> une fois dans l'app ;
-// openBrandProfile() l'ouvre depuis le menu du compte ou depuis un outil ; 1.0.1 : ?profil=marque dans l'adresse aussi ; 1.1 : rapport « État de la visibilité ».
+// openBrandProfile() l'ouvre depuis le menu du compte ou depuis un outil ; 1.0.1 : ?profil=marque dans l'adresse aussi ; 1.1 : rapport « État de la visibilité » ; 1.2 : images NOXEL SPECTRA.
 import { useEffect, useRef, useState } from "react";
 import "./noxel-brand.css";
 import {
@@ -63,6 +63,7 @@ const ACT: Record<string, { fr: string; en: string }> = {
   "marketing:plan.created": { fr: "Plan marketing de 30 jours créé", en: "30-day marketing plan created" },
   "spectra:ai.recolor": { fr: "Recoloration IA", en: "AI recoloring" },
   "spectra:ai.draw": { fr: "Dessin IA", en: "AI drawing" },
+  "spectra:images.optimized": { fr: "Image allégée", en: "Image lightened" },
 };
 const KIT_VIDE: BrandKit = { colors: [], fonts: [], logos: {}, tagline: "", mission: "", swatches: [] };
 const vide = (): Omit<BrandCompany, "id" | "role"> => ({
