@@ -1,7 +1,7 @@
 // NOXEL Brand 1.0 — fenêtre « Profil de marque » commune aux sites NOXEL. Copiée À L'IDENTIQUE dans les
 // 4 sites (src/components/brand/) avec noxelBrandClient.ts et noxel-brand.css. Textes fr/en intégrés
 // (langue de NOXEL : localStorage noxel-lang). Monter <NoxelBrandHost api=… module=… /> une fois dans l'app ;
-// openBrandProfile() l'ouvre depuis le menu du compte ou depuis un outil.
+// openBrandProfile() l'ouvre depuis le menu du compte ou depuis un outil ; 1.0.1 : ?profil=marque dans l'adresse aussi.
 import { useEffect, useRef, useState } from "react";
 import "./noxel-brand.css";
 import {
@@ -80,8 +80,25 @@ const versBrouillon = (c: Omit<BrandCompany, "id" | "role"> & { id?: string; rol
   languagesTxt: c.languages.join(", "), toneUseTxt: c.tone.use.join(", "), toneAvoidTxt: c.tone.avoid.join(", "),
 });
 
+// Lien direct : ?profil=marque (ou ?brand=profile) dans l'adresse ouvre la fenêtre, puis le paramètre est retiré.
+function lienDirect(): boolean {
+  try {
+    const p = new URLSearchParams(window.location.search);
+    return p.get("profil") === "marque" || p.get("brand") === "profile";
+  } catch { return false; }
+}
+function retirerLienDirect() {
+  try {
+    const url = new URL(window.location.href);
+    if (!url.searchParams.has("profil") && !url.searchParams.has("brand")) return;
+    url.searchParams.delete("profil"); url.searchParams.delete("brand");
+    window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
+  } catch { /* adresse inchangée */ }
+}
+
 export function NoxelBrandHost({ api, module }: { api: string; module: BrandModule }) {
-  const [ouvert, setOuvert] = useState(false);
+  const [ouvert, setOuvert] = useState(lienDirect);
+  useEffect(() => { retirerLienDirect(); }, []);
   useEffect(() => {
     const ouvrir = () => setOuvert(true);
     window.addEventListener(BRAND_OPEN_EVENT, ouvrir);
