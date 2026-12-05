@@ -8,7 +8,7 @@ import { getSupabase } from '../../lib/supabaseClient';
 import { must } from '../../lib/supabaseCheck';
 import { calculerTrustScore, TierForge } from './trustScore.service';
 import { normaliserDomaine } from './trustScorePublic';
-import { collecterAgeDomaine } from './signals/rdap';
+import { collecterAgeDomaine, plateformeDe } from './signals/rdap';
 import { collecterFrequence } from './signals/frequence';
 import { collecterContenu, EvaluateurContenu } from './signals/contenu';
 import { collecterTechniqueNse } from './signals/nse';
@@ -94,6 +94,8 @@ export async function recalculerTrustScoreServeur(userId: string, deps: DepsServ
 
   const precedentes = await lireSources(userId);
   const domaine = normaliserDomaine(membre.url_site);
+  // An age read from the platform's registry (before Dec 5, 2026) is wrong for a site on a hosting platform: collect it again
+  if (domaine && plateformeDe(domaine) && precedentes.anciennete?.source === 'rdap') delete precedentes.anciennete;
   const at = now.toISOString();
   const echec = (source: SignalCollecte['source'], raison: string): SignalCollecte => ({ valeur: null, source, collecte_at: at, raison });
 

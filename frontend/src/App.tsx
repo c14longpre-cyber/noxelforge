@@ -3,6 +3,7 @@ import { lazy, Suspense, useEffect } from "react";
 import { AuthProvider } from "./auth/AuthStore";
 import ForgeLanding from "./pages/forge/ForgeLanding";
 import ForgeNivo from './components/ForgeNivo';
+import ForgeNotFound from './pages/forge/ForgeNotFound';
 const NoxelBrandHost = lazy(() => import('./components/brand/NoxelBrandProfile').then((m) => ({ default: m.NoxelBrandHost })));
 
 const ForgeDashboard = lazy(() => import("./pages/forge/ForgeDashboard"));
@@ -68,6 +69,11 @@ export default function App() {
             <Route path="/fr/forge/badge" element={<ForgeBadge />} />
             <Route path="/fr/forge/pricing" element={<ForgePricing />} />
             <Route path="/fr/forge/guidelines" element={<ForgeGuidelines />} />
+            {/* Adresses courantes sans /forge, puis toute adresse inconnue : message « Page introuvable » au lieu d'une page noire (5 déc. 2026) */}
+            <Route path="/admin" element={<Navigate to="/forge/admin" replace />} />
+            <Route path="/dashboard" element={<Navigate to="/forge/dashboard" replace />} />
+            <Route path="/pricing" element={<Navigate to="/forge/pricing" replace />} />
+            <Route path="*" element={<ForgeNotFound />} />
           </Routes>
         </Suspense>
         <ForgeNivo />

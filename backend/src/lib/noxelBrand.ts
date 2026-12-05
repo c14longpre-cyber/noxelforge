@@ -1,4 +1,4 @@
-// NOXEL Brand 1.2 — Profil de marque commun aux modules NOXEL (SEO, FORGE, SPECTRA, MARKETING).
+// NOXEL Brand 1.2.1 — Profil de marque commun aux modules NOXEL (SEO, FORGE, SPECTRA, MARKETING).
 // Fichier copié À L'IDENTIQUE dans chaque backend (seo src/shared/, forge src/lib/, spectra src/account/,
 // marketing src/lib/), comme noxelSso.ts : toute modification se fait partout, version incrémentée ici.
 //
@@ -10,7 +10,7 @@
 import { Router, raw, type Request, type Response, type NextFunction } from "express";
 import type { SupabaseClient } from "@supabase/supabase-js";
 
-export const NOXEL_BRAND_VERSION = "1.2"; // 1.0.1 : forfait NOXEL MARKETING compté ; 1.1 : rapport « État de la visibilité » ; 1.2 : images NOXEL SPECTRA
+export const NOXEL_BRAND_VERSION = "1.2.1"; // 1.2.1 : étiquettes internes retirées du rapport, rapport sur une page ; 1.0.1 : forfait NOXEL MARKETING compté ; 1.1 : rapport « État de la visibilité » ; 1.2 : images NOXEL SPECTRA
 export type ModuleNoxel = "seo" | "forge" | "spectra" | "marketing" | "360";
 export const MODULES_NOXEL: ModuleNoxel[] = ["seo", "forge", "spectra", "marketing", "360"];
 export type Role = "owner" | "editor" | "viewer";
@@ -141,6 +141,8 @@ export type DonneesRapport = {
   genereLe: string;
 };
 
+/** Retire les étiquettes internes en tête d'un titre de problème (« [cwv] », « [tech] ») */
+export const sansEtiquette = (t: string) => t.replace(/^(\s*\[[a-z0-9_-]{1,20}\]\s*)+/i, "").trim();
 const esc = (v: unknown) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]!));
 const TXT_RAPPORT = {
   fr: {
@@ -208,12 +210,12 @@ export function rapportVisibilite(d: DonneesRapport, lang: "fr" | "en"): string 
     : `<p class="m">${esc(t.noneSp)}</p>`;
   const couleurs = e.colors.length ? `<div class="sw">${e.colors.map((c) => `<span><i style="background:${esc(hexValide(c.hex) ?? "#000000")}"></i>${esc(c.name || t.roles[c.role] || c.role)} ${esc(c.hex)}</span>`).join("")}</div>` : "";
   return `<!DOCTYPE html><html lang="${lang}"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>${esc(t.title)} — ${esc(e.name)}</title>
-<style>@page{size:A4;margin:16mm}*{box-sizing:border-box}body{font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1a1a1a;margin:0 auto;max-width:800px;padding:24px}
-header{display:flex;gap:16px;align-items:center;border-bottom:3px solid ${esc(hexValide(vert) ?? "#3ddc84")};padding-bottom:12px}header img{max-height:56px;max-width:160px}
+<style>@page{size:A4;margin:12mm}*{box-sizing:border-box}body{font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1a1a1a;margin:0 auto;max-width:800px;padding:24px}
+header{-webkit-print-color-adjust:exact;print-color-adjust:exact;display:flex;gap:16px;align-items:center;border-bottom:3px solid ${esc(hexValide(vert) ?? "#3ddc84")};padding-bottom:12px}header img{max-height:56px;max-width:160px}
 .k{color:#A855F7;font-weight:700;text-transform:uppercase;font-size:12px;letter-spacing:.06em}h1{margin:2px 0;font-size:24px}h2{font-size:16px;margin:22px 0 6px}.m{color:#555;margin:2px 0}
 .row{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}.sc{border:1px solid #ddd;border-radius:10px;padding:8px 12px;min-width:90px;text-align:center}.sc b{display:block;font-size:22px}.sc span{color:#555;font-size:12px}
-.sw{display:flex;flex-wrap:wrap;gap:10px}.sw span{display:flex;align-items:center;gap:6px;font-size:12px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid #ccc;display:inline-block}
-section{break-inside:avoid}footer{margin-top:24px;color:#666;font-size:12px;border-top:1px solid #ddd;padding-top:8px}button{margin-top:12px;padding:8px 14px;border-radius:8px;border:0;background:#3ddc84;font-weight:700;cursor:pointer}@media print{button{display:none}}</style></head><body>
+.sw{display:flex;flex-wrap:wrap;gap:10px}.sw span{display:flex;align-items:center;gap:6px;font-size:12px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid #ccc;display:inline-block;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+section{break-inside:avoid}@media print{body{padding:0;font-size:12px;line-height:1.4}h1{font-size:20px}h2{margin:10px 0 3px;font-size:14px}p{margin:3px 0}ul,ol{margin:3px 0}header{padding-bottom:6px}.row{margin:4px 0;gap:8px}.sc{padding:4px 10px}.sc b{font-size:18px}}footer{margin-top:18px;break-inside:avoid;color:#666;font-size:12px;border-top:1px solid #ddd;padding-top:8px}button{margin-top:12px;padding:8px 14px;border-radius:8px;border:0;background:#3ddc84;font-weight:700;cursor:pointer}@media print{button{display:none}}</style></head><body>
 <header>${e.logo ? `<img src="${esc(e.logo)}" alt="">` : ""}<div><div class="k">${esc(t.kicker)}</div><h1>${esc(t.title)} — ${esc(e.name)}</h1><p class="m">${e.domains.length ? e.domains.map(esc).join(", ") : esc(t.noDomain)} · ${esc(t.made)} ${esc(date(d.genereLe))}</p></div></header>
 <section><h2>${esc(t.brand)}</h2>${[e.sector, e.region].filter(Boolean).length ? `<p>${[e.sector, e.region].filter(Boolean).map(esc).join(" · ")}</p>` : ""}${e.tagline ? `<p><em>${esc(e.tagline)}</em></p>` : ""}${e.offer ? `<p>${esc(e.offer)}</p>` : ""}${couleurs}</section>
 <section><h2>${esc(t.seo)}</h2>${seo}</section>
@@ -450,7 +452,7 @@ async function donneesRapport(sb: SupabaseClient, companyId: string, userId: str
     const s = (r.data?.[0] ?? null) as Record<string, any> | null;
     if (!s) return null;
     const sc = (s.scores ?? {}) as Record<string, unknown>, ic = (s.issues_count ?? {}) as Record<string, unknown>;
-    const top = Array.isArray(s.top_issues) ? (s.top_issues as { title?: string; severity?: string }[]).filter((i) => i?.title).slice(0, 3).map((i) => ({ title: String(i.title), severity: String(i.severity ?? "") })) : [];
+    const top = Array.isArray(s.top_issues) ? (s.top_issues as { title?: string; severity?: string }[]).filter((i) => i?.title).slice(0, 3).map((i) => ({ title: sansEtiquette(String(i.title)), severity: String(i.severity ?? "") })) : [];
     return { domain: nu(s.domain), date: String(s.finished_at), global: num(s.global_score), seo: num(sc.seo), performance: num(sc.performance), content: num(sc.content), tech: num(sc.tech), critical: num(ic.critical) ?? 0, warning: num(ic.warning) ?? 0, top };
   });
 

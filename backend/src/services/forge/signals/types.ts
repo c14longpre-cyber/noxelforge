@@ -3,7 +3,7 @@
 
 export type NomSignal = 'technique' | 'autorite' | 'spam' | 'contenu' | 'anciennete' | 'frequence';
 
-export type SourceSignal = 'nse' | 'rdap' | 'sitemap' | 'rss' | 'admin' | 'alfred';
+export type SourceSignal = 'nse' | 'rdap' | 'wayback' | 'sitemap' | 'rss' | 'admin' | 'alfred';
 
 export interface SignalCollecte {
   valeur: number | null;

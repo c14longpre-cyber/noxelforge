@@ -1,7 +1,7 @@
 // NOXEL Brand 1.0 — fenêtre « Profil de marque » commune aux sites NOXEL. Copiée À L'IDENTIQUE dans les
 // 4 sites (src/components/brand/) avec noxelBrandClient.ts et noxel-brand.css. Textes fr/en intégrés
 // (langue de NOXEL : localStorage noxel-lang). Monter <NoxelBrandHost api=… module=… /> une fois dans l'app ;
-// openBrandProfile() l'ouvre depuis le menu du compte ou depuis un outil ; 1.0.1 : ?profil=marque dans l'adresse aussi ; 1.1 : rapport « État de la visibilité » ; 1.2 : images NOXEL SPECTRA.
+// openBrandProfile() l'ouvre depuis le menu du compte ou depuis un outil ; 1.0.1 : ?profil=marque dans l'adresse aussi ; 1.1 : rapport « État de la visibilité » ; 1.2 : images NOXEL SPECTRA ; 1.2.1 : sites séparés par des virgules acceptés, bande du bouton collée au bas.
 import { useEffect, useRef, useState } from "react";
 import "./noxel-brand.css";
 import {
@@ -72,6 +72,8 @@ const vide = (): Omit<BrandCompany, "id" | "role"> => ({
 });
 const virgules = (s: string) => s.split(",").map((x) => x.trim()).filter(Boolean);
 const lignes = (s: string) => s.split(/\r?\n/).map((x) => x.trim()).filter(Boolean);
+// Sites web : un par ligne, mais virgules, points-virgules et espaces acceptés aussi (1.2.1)
+const sites = (s: string) => s.split(/[\s,;]+/).map((x) => x.trim()).filter(Boolean);
 const nuancierTexte = (k: BrandKit | null) => (k?.swatches ?? []).map((s) => `${s.name} ; ${s.hex}`).join("\n");
 const lireNuancier = (s: string) => lignes(s).flatMap((l) => { const m = l.match(/#?([0-9a-f]{6})\b/i); return m ? [{ name: l.replace(m[0], "").replace(/^[\s,;]+|[\s,;]+$/g, "") || `#${m[1].toLowerCase()}`, hex: `#${m[1].toLowerCase()}` }] : []; });
 
@@ -171,7 +173,7 @@ export function NoxelBrandProfile({ api, module, onClose }: { api: string; modul
 
   function corps(x: Brouillon) {
     return {
-      name: x.name, legal_name: x.legal_name, domains: lignes(x.domainsTxt), sector: x.sector, region: x.region, address: x.address,
+      name: x.name, legal_name: x.legal_name, domains: sites(x.domainsTxt), sector: x.sector, region: x.region, address: x.address,
       languages: virgules(x.languagesTxt), offer: x.offer, audience: x.audience, tone: { use: virgules(x.toneUseTxt), avoid: virgules(x.toneAvoidTxt) },
       socials: lignes(x.socialsTxt), contact_email: x.contact_email, sharing: x.sharing,
       // null = logo retiré (le serveur garde seulement les logos déjà déposés, jamais une adresse envoyée)
