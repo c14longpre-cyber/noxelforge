@@ -180,3 +180,24 @@ test("NOXEL SEO: NSE_FULL_SCAN_URL overrides the route", () => {
   try { assert.equal(urlFullScan("a.ca"), "https://staging.noxelseo.test/full-scan?url=https%3A%2F%2Fa.ca%2F"); }
   finally { delete process.env.NSE_FULL_SCAN_URL; }
 });
+
+test("age of a site on a hosting platform: first Wayback capture, never the platform's age", async () => {
+  const { plateformeDe } = require("../dist/services/forge/signals/rdap.js");
+  assert.equal(plateformeDe("footballwithzain.blogspot.com"), "blogspot.com");
+  assert.equal(plateformeDe("blogspot.com"), null);
+  assert.equal(plateformeDe("exemple.ca"), null);
+  const now = () => new Date("2026-12-05T00:00:00Z");
+  let vu = "";
+  const fn = async (url: string) => {
+    vu = url;
+    return new Response(JSON.stringify({ archived_snapshots: { closest: { timestamp: "20250605120000" } } }), { status: 200 });
+  };
+  const s = await collecterAgeDomaine("footballwithzain.blogspot.com", { fetchImpl: fn, now });
+  assert.ok(vu.startsWith("https://archive.org/wayback/available"));
+  assert.ok(!vu.includes("rdap"));
+  assert.equal(s.source, "wayback");
+  assert.ok(s.valeur > 1.4 && s.valeur < 1.6);
+  const sans = await collecterAgeDomaine("x.blogspot.com", { fetchImpl: async () => new Response("{}", { status: 200 }), now });
+  assert.equal(sans.valeur, null);
+  assert.match(sans.raison, /blogspot\.com/);
+});
