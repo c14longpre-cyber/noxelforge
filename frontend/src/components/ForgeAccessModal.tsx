@@ -46,6 +46,8 @@ function writeStored(user: PublicUser | null | undefined) {
 }
 
 export default function ForgeAccessModal({ open, onClose, defaultTab }: Props) {
+  const fr = typeof document !== "undefined" && document.documentElement.lang === "fr";
+  const tr = (en: string, f: string) => (fr ? f : en);
   const { loginWithGoogle, refreshAuth } = useAuthStore();
   // Navigateur d'une appli (Facebook, LinkedIn…) : Google y refuse souvent la connexion
   const inApp = navigateurIntegre();
@@ -121,12 +123,12 @@ export default function ForgeAccessModal({ open, onClose, defaultTab }: Props) {
       });
       const data = await res.json();
       if (data.ok) { setMagicStatus("sent"); }
-      else { setMagicStatus("error"); setMagicMessage(data.error || "Failed to send link"); }
-    } catch { setMagicStatus("error"); setMagicMessage("Server error. Please try again."); }
+      else { setMagicStatus("error"); setMagicMessage(data.error || tr("Failed to send link", "Échec de l'envoi du lien")); }
+    } catch { setMagicStatus("error"); setMagicMessage(tr("Server error. Please try again.", "Erreur du serveur. Réessayez.")); }
   };
 
   const handleEmailAuth = async () => {
-    if (!emailAddr.trim() || !emailPass.trim()) { setEmailError("Email and password required"); return; }
+    if (!emailAddr.trim() || !emailPass.trim()) { setEmailError(tr("Email and password required", "Courriel et mot de passe requis")); return; }
     setEmailLoading(true); setEmailError("");
     try {
       const endpoint = emailMode === "register" ? "/api/auth/register" : "/api/auth/login";
@@ -140,9 +142,9 @@ export default function ForgeAccessModal({ open, onClose, defaultTab }: Props) {
       const data = await res.json();
       if (!data.ok) throw new Error(data.error);
       // Sign-up: the account is created when the e-mailed link is opened
-      if (data.pending) { setNotice(data.message || "Check your inbox to confirm your account."); return; }
+      if (data.pending) { setNotice(data.message || tr("Check your inbox to confirm your account.", "Vérifiez votre boîte de réception pour confirmer votre compte.")); return; }
       window.location.reload();
-    } catch (e) { setEmailError((e as Error).message || "Authentication failed"); }
+    } catch (e) { setEmailError((e as Error).message || tr("Authentication failed", "Échec de la connexion")); }
     finally { setEmailLoading(false); }
   };
 
@@ -177,7 +179,7 @@ export default function ForgeAccessModal({ open, onClose, defaultTab }: Props) {
       background: "none", border: "none", color: "rgba(255,255,255,0.4)",
       cursor: "pointer", fontFamily: "inherit", fontSize: 13, fontWeight: 600,
       display: "flex", alignItems: "center", gap: 6, marginBottom: 20, padding: 0,
-    }}>Back</button>
+    }}>{tr("Back", "Retour")}</button>
   );
 
   return createPortal(
@@ -208,8 +210,8 @@ export default function ForgeAccessModal({ open, onClose, defaultTab }: Props) {
         {screen === "grid" && (
           <>
             <div style={{ marginBottom: 22 }}>
-              <h2 style={{ margin: 0, fontSize: 24, fontWeight: 900, color: "#fff", lineHeight: 1.1 }}>Access NOXEL FORGE</h2>
-              <p style={{ margin: "8px 0 0", fontSize: 13, color: "rgba(255,255,255,0.45)" }}>Secure authentication for your account.</p>
+              <h2 style={{ margin: 0, fontSize: 24, fontWeight: 900, color: "#fff", lineHeight: 1.1 }}>{tr("Access NOXEL FORGE", "Accéder à NOXEL FORGE")}</h2>
+              <p style={{ margin: "8px 0 0", fontSize: 13, color: "rgba(255,255,255,0.45)" }}>{tr("Secure authentication for your account.", "Connexion sécurisée à votre compte.")}</p>
             </div>
 
             {inApp && (
@@ -255,7 +257,7 @@ export default function ForgeAccessModal({ open, onClose, defaultTab }: Props) {
               color: "#3ddc84", fontWeight: 700, fontSize: 13, cursor: "pointer", fontFamily: "inherit",
               display: "flex", alignItems: "center", justifyContent: "center", gap: 8, transition: "all 0.15s",
             }}>
-              Sign in with Magic Link (no password)
+              {tr("Sign in with Magic Link (no password)", "Se connecter par lien magique (sans mot de passe)")}
             </button>
 
             <button type="button" onClick={() => setScreen("email")} style={{
@@ -264,7 +266,7 @@ export default function ForgeAccessModal({ open, onClose, defaultTab }: Props) {
               color: "rgba(255,255,255,0.65)", fontWeight: 700, fontSize: 13, cursor: "pointer", fontFamily: "inherit",
               display: "flex", alignItems: "center", justifyContent: "center", gap: 8, transition: "all 0.15s",
             }}>
-              Sign in with email / password
+              {tr("Sign in with email / password", "Se connecter avec courriel et mot de passe")}
             </button>
           </>
         )}
@@ -272,23 +274,23 @@ export default function ForgeAccessModal({ open, onClose, defaultTab }: Props) {
         {screen === "magic" && (
           <>
             {backBtn}
-            <h2 style={{ margin: "0 0 6px", fontSize: 22, fontWeight: 900, color: "#fff" }}>Magic Link</h2>
+            <h2 style={{ margin: "0 0 6px", fontSize: 22, fontWeight: 900, color: "#fff" }}>{tr("Magic Link", "Lien magique")}</h2>
             <p style={{ margin: "0 0 20px", fontSize: 13, color: "rgba(255,255,255,0.45)", lineHeight: 1.5 }}>
-              Enter your email and we will send you a secure login link.
+              {tr("Enter your email and we will send you a secure login link.", "Entrez votre courriel et nous vous enverrons un lien de connexion sécurisé.")}
             </p>
             {magicStatus === "sent" ? (
               <div style={{ padding: "24px", borderRadius: 12, textAlign: "center", background: "rgba(61,220,132,0.07)", border: "1px solid rgba(61,220,132,0.25)" }}>
-                <div style={{ color: "#3ddc84", fontWeight: 800, fontSize: 16, marginBottom: 8 }}>Check your inbox!</div>
+                <div style={{ color: "#3ddc84", fontWeight: 800, fontSize: 16, marginBottom: 8 }}>{tr("Check your inbox!", "Vérifiez votre boîte de réception!")}</div>
                 <div style={{ color: "rgba(255,255,255,0.55)", fontSize: 13 }}>
-                  We sent a login link to <strong style={{ color: "#fff" }}>{magicEmail}</strong>. It expires in 15 minutes.
+                  {tr("We sent a login link to", "Nous avons envoyé un lien de connexion à")} <strong style={{ color: "#fff" }}>{magicEmail}</strong>{tr(". It expires in 15 minutes.", ". Il expire dans 15 minutes.")}
                 </div>
               </div>
             ) : (
               <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
                 <input type="email" value={magicEmail} onChange={(e) => setMagicEmail(e.target.value)}
-                  placeholder="your@email.com" onKeyDown={(e) => e.key === "Enter" && handleMagicLink()} style={inputStyle} />
+                  placeholder={tr("your@email.com", "vous@exemple.com")} onKeyDown={(e) => e.key === "Enter" && handleMagicLink()} style={inputStyle} />
                 {magicMessage && <div style={{ fontSize: 12, color: "#ff5c7a", padding: "8px 12px", background: "rgba(255,92,122,0.08)", borderRadius: 8, border: "1px solid rgba(255,92,122,0.2)" }}>{magicMessage}</div>}
-                <HudButton action="continue" compact label="Send Magic Link" busy={magicStatus === "loading"} busyLabel="Sending..."
+                <HudButton action="continue" compact label={tr("Send Magic Link", "Envoyer le lien magique")} busy={magicStatus === "loading"} busyLabel={tr("Sending...", "Envoi…")}
                   disabled={!magicEmail.trim()} onClick={handleMagicLink} style={{ color: "#fff" }} />
               </div>
             )}
@@ -298,7 +300,7 @@ export default function ForgeAccessModal({ open, onClose, defaultTab }: Props) {
         {screen === "email" && (
           <>
             {backBtn}
-            <h2 style={{ margin: "0 0 18px", fontSize: 22, fontWeight: 900, color: "#fff" }}>Sign in with email</h2>
+            <h2 style={{ margin: "0 0 18px", fontSize: 22, fontWeight: 900, color: "#fff" }}>{tr("Sign in with email", "Se connecter par courriel")}</h2>
             <div style={{ display: "flex", gap: 4, background: "rgba(255,255,255,0.04)", borderRadius: 10, padding: 4, marginBottom: 14 }}>
               {(["login", "register"] as const).map((m) => (
                 <button key={m} type="button" onClick={() => { setEmailMode(m); setEmailError(""); }} style={{
@@ -306,24 +308,24 @@ export default function ForgeAccessModal({ open, onClose, defaultTab }: Props) {
                   fontFamily: "inherit", fontWeight: 700, fontSize: 13, transition: "all 0.15s",
                   background: emailMode === m ? "rgba(61,220,132,0.15)" : "transparent",
                   color: emailMode === m ? "#3ddc84" : "rgba(255,255,255,0.4)",
-                }}>{m === "login" ? "Sign In" : "Create Account"}</button>
+                }}>{m === "login" ? tr("Sign In", "Se connecter") : tr("Create Account", "Créer un compte")}</button>
               ))}
             </div>
             <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
-              {emailMode === "register" && <input type="text" value={emailName} onChange={(e) => setEmailName(e.target.value)} placeholder="Your name" style={inputStyle} />}
-              <input type="email" value={emailAddr} onChange={(e) => setEmailAddr(e.target.value)} placeholder="your@email.com" onKeyDown={(e) => e.key === "Enter" && handleEmailAuth()} style={inputStyle} />
-              <input type="password" value={emailPass} onChange={(e) => setEmailPass(e.target.value)} placeholder="Password (min 6 characters)" onKeyDown={(e) => e.key === "Enter" && handleEmailAuth()} style={inputStyle} />
+              {emailMode === "register" && <input type="text" value={emailName} onChange={(e) => setEmailName(e.target.value)} placeholder={tr("Your name", "Votre nom")} style={inputStyle} />}
+              <input type="email" value={emailAddr} onChange={(e) => setEmailAddr(e.target.value)} placeholder={tr("your@email.com", "vous@exemple.com")} onKeyDown={(e) => e.key === "Enter" && handleEmailAuth()} style={inputStyle} />
+              <input type="password" value={emailPass} onChange={(e) => setEmailPass(e.target.value)} placeholder={tr("Password (min 6 characters)", "Mot de passe (6 caractères minimum)")} onKeyDown={(e) => e.key === "Enter" && handleEmailAuth()} style={inputStyle} />
               {notice && <div role="status" style={{ fontSize: 12, color: "#3ddc84", padding: "8px 12px", background: "rgba(61,220,132,0.08)", borderRadius: 8, border: "1px solid rgba(61,220,132,0.2)" }}>{notice}</div>}
               {emailError && <div style={{ fontSize: 12, color: "#ff5c7a", padding: "8px 12px", background: "rgba(255,92,122,0.08)", borderRadius: 8, border: "1px solid rgba(255,92,122,0.2)" }}>{emailError}</div>}
               <HudButton action={emailMode === "login" ? "continue" : "new-project"} compact
-                label={emailMode === "login" ? "Sign In" : "Create Account"} busy={emailLoading} busyLabel="Please wait..."
+                label={emailMode === "login" ? tr("Sign In", "Se connecter") : tr("Create Account", "Créer un compte")} busy={emailLoading} busyLabel={tr("Please wait...", "Un instant…")}
                 onClick={handleEmailAuth} style={{ color: "#fff" }} />
             </div>
           </>
         )}
 
         <p style={{ margin: "20px 0 0", fontSize: 11, color: "rgba(255,255,255,0.2)", textAlign: "center" }}>
-          By signing in you agree to our Terms of Service. We never sell your data.
+          {tr("By signing in you agree to our Terms of Service. We never sell your data.", "En vous connectant, vous acceptez nos conditions d'utilisation. Nous ne vendons jamais vos données.")}
         </p>
       </div>
     </div>,

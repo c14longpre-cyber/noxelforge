@@ -3,6 +3,7 @@
 // and with the static text of /forge/guidelines in scripts/route-pages.mjs.
 import { Link } from 'react-router-dom';
 import ForgeTopbar from '../../components/ForgeTopbar';
+import { useForgeT } from '../../hooks/useForgeT';
 
 type Txt = {
   title: string; intro: string; refusedTitle: string; refused: [string, string][];
@@ -77,7 +78,8 @@ const EN: Txt = {
 };
 
 export default function ForgeGuidelines() {
-  const t = (navigator.language || 'en').toLowerCase().startsWith('fr') ? FR : EN;
+  const { lang } = useForgeT();
+  const t = lang === 'fr' ? FR : EN;
   const h2: React.CSSProperties = { fontSize: 17, fontWeight: 900, margin: '28px 0 10px', color: 'var(--g)' };
   return (
     <div style={{ minHeight: '100vh', background: 'var(--bg)', color: 'var(--text)', overflowY: 'auto' }}>

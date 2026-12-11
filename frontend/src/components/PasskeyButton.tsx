@@ -12,6 +12,8 @@ type Props = {
 };
 
 export default function PasskeyButton({ onSuccess, onError, onPending }: Props) {
+  const fr = typeof document !== "undefined" && document.documentElement.lang === "fr";
+  const tr = (en: string, f: string) => (fr ? f : en);
   const [mode, setMode] = useState<"idle" | "register">("idle");
   const [email, setEmail] = useState("");
   const [loading, setLoading] = useState(false);
@@ -40,14 +42,14 @@ export default function PasskeyButton({ onSuccess, onError, onPending }: Props) 
       if (data.ok && data.pending) {
         // New account: confirmed by the link e-mailed to the address
         setMode("idle");
-        onPending?.(data.message || "Check your inbox to confirm your account.");
+        onPending?.(data.message || tr("Check your inbox to confirm your account.", "Vérifiez votre boîte de réception pour confirmer votre compte."));
       } else if (data.ok) {
         onSuccess(data.user);
       } else {
-        onError(data.error || "Passkey login failed");
+        onError(data.error || tr("Passkey login failed", "Échec de la connexion par clé d'accès"));
       }
     } catch (e) {
-      onError((e as Error).message || "Passkey login failed");
+      onError((e as Error).message || tr("Passkey login failed", "Échec de la connexion par clé d'accès"));
     } finally {
       setLoading(false);
     }
@@ -74,10 +76,10 @@ export default function PasskeyButton({ onSuccess, onError, onPending }: Props) 
       if (data.ok) {
         onSuccess(data.user);
       } else {
-        onError(data.error || "Passkey registration failed");
+        onError(data.error || tr("Passkey registration failed", "Échec de la création de la clé d'accès"));
       }
     } catch (e) {
-      onError((e as Error).message || "Passkey registration failed");
+      onError((e as Error).message || tr("Passkey registration failed", "Échec de la création de la clé d'accès"));
     } finally {
       setLoading(false);
     }
@@ -86,7 +88,7 @@ export default function PasskeyButton({ onSuccess, onError, onPending }: Props) 
   if (mode === "idle") {
     return (
       <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-        <HudButton action="continue" compact label="Sign in with Passkey" busy={loading} busyLabel="Authenticating..."
+        <HudButton action="continue" compact label={tr("Sign in with Passkey", "Se connecter avec une clé d'accès")} busy={loading} busyLabel="Authenticating..."
           onClick={handleLogin} style={{ color: "#fff" }} />
         <button
           type="button"
@@ -97,7 +99,7 @@ export default function PasskeyButton({ onSuccess, onError, onPending }: Props) 
             textAlign: "center", textDecoration: "underline", textUnderlineOffset: 3,
           }}
         >
-          Create a new passkey
+          {tr("Create a new passkey", "Créer une nouvelle clé d'accès")}
         </button>
       </div>
     );
@@ -109,11 +111,11 @@ export default function PasskeyButton({ onSuccess, onError, onPending }: Props) 
         type="email"
         value={email}
         onChange={(e) => setEmail(e.target.value)}
-        placeholder="your@email.com"
+        placeholder={tr("your@email.com", "vous@exemple.com")}
         onKeyDown={(e) => e.key === "Enter" && handleRegister()}
         style={inputStyle}
       />
-      <HudButton action="new-project" compact label="Create Passkey" busy={loading} busyLabel="Setting up..."
+      <HudButton action="new-project" compact label={tr("Create Passkey", "Créer la clé d’accès")} busy={loading} busyLabel={tr("Setting up...", "Préparation…")}
         disabled={!email.trim()} onClick={handleRegister} style={{ color: "#fff" }} />
       <button
         type="button"
@@ -124,7 +126,7 @@ export default function PasskeyButton({ onSuccess, onError, onPending }: Props) 
           textAlign: "center",
         }}
       >
-        Back
+        {tr("Back", "Retour")}
       </button>
     </div>
   );

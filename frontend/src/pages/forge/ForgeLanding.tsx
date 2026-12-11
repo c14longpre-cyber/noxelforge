@@ -82,7 +82,7 @@ export default function ForgeLanding() {
           </div>
           <div style={{ textAlign: 'center' }}>
             <div style={{ marginBottom: 8, display: 'flex', justifyContent: 'center' }}>
-              <img src="/chain-link.avif" alt="Give one get one" style={{ width: 72, height: 72, objectFit: 'contain' }} />
+              <img src="/chain-link.avif" alt={lang === 'fr' ? 'Un lien donné, un lien reçu' : 'Give one get one'} style={{ width: 72, height: 72, objectFit: 'contain' }} />
             </div>
             <div style={{ fontWeight: 800, fontSize: 14, color: 'var(--text)', marginBottom: 4 }}>{t.stats.giveOne}</div>
             <div style={{ fontSize: 12, color: 'var(--muted)', maxWidth: 160 }}>{t.stats.giveOneDesc}</div>
@@ -103,11 +103,11 @@ export default function ForgeLanding() {
         <p style={{ textAlign: 'center', color: 'var(--muted)', marginBottom: 32, fontSize: 14 }}>{t.trust.subtitle}</p>
         <div className="nx-grid nx-grid--5">
           {[
-            { tier: 'bronze',   range: '0–40',   desc: 'Read-only access' },
-            { tier: 'silver',   range: '41–65',  desc: 'Submission active' },
-            { tier: 'gold',     range: '66–85',  desc: 'Verified partner' },
-            { tier: 'platinum', range: '86–94',  desc: 'Confirmed authority' },
-            { tier: 'diamond',  range: '95–100', desc: 'Forge Elite' },
+            { tier: 'bronze',   range: '0–40',   desc: lang === 'fr' ? 'Accès en lecture seule' : 'Read-only access' },
+            { tier: 'silver',   range: '41–65',  desc: lang === 'fr' ? 'Soumission active' : 'Submission active' },
+            { tier: 'gold',     range: '66–85',  desc: lang === 'fr' ? 'Partenaire vérifié' : 'Verified partner' },
+            { tier: 'platinum', range: '86–94',  desc: lang === 'fr' ? 'Autorité confirmée' : 'Confirmed authority' },
+            { tier: 'diamond',  range: '95–100', desc: lang === 'fr' ? 'Élite FORGE' : 'Forge Elite' },
           ].map(({ tier, range, desc }) => {
             const t2 = TIER_CONFIG[tier];
             return (
@@ -181,15 +181,16 @@ export default function ForgeLanding() {
         <HudRouterLink to="/forge/submit" action="new-project" compact label={t.cta.title} />
       </section>
       <Footer
+        locale={lang}
         brand="NOXEL FORGE"
         siteUrl="https://noxelforge.com"
         contactEmail="founder@noxel360.com"
         links={[
-          { label: "Home", href: "/forge" },
-          { label: "Pricing", href: "/forge/pricing" },
-          { label: "Partners", href: "/forge/partners" },
+          { label: lang === "fr" ? "Accueil" : "Home", href: "/forge" },
+          { label: lang === "fr" ? "Forfaits" : "Pricing", href: "/forge/pricing" },
+          { label: lang === "fr" ? "Partenaires" : "Partners", href: "/forge/partners" },
           { label: "NOXEL SEO", href: "https://noxelseo.com" },
-          { label: "Privacy", href: "/policies/privacy.html" },
+          { label: lang === "fr" ? "Confidentialité" : "Privacy", href: "/policies/privacy.html" },
         ]}
       />
       {showAuthModal && <Suspense fallback={null}><ForgeAccessModal open={showAuthModal} onClose={() => setShowAuthModal(false)} /></Suspense>}

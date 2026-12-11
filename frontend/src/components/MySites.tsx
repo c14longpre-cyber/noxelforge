@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { HudButton } from './hud/HudButton';
+import { useForgeT } from '../hooks/useForgeT';
 
 const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:3001';
 
@@ -40,7 +41,8 @@ const input: React.CSSProperties = { width: '100%', background: 'var(--surface)'
 const code: React.CSSProperties = { display: 'block', fontSize: 11, padding: '6px 8px', borderRadius: 6, background: 'rgba(255,255,255,0.05)', margin: '3px 0 8px', wordBreak: 'break-all' };
 
 export default function MySites({ onChange }: { onChange?: () => void }) {
-  const t = (navigator.language || 'en').toLowerCase().startsWith('fr') ? T.fr : T.en;
+  const { lang } = useForgeT();
+  const t = lang === 'fr' ? T.fr : T.en;
   const [sites, setSites] = useState<Site[]>([]);
   const [limite, setLimite] = useState(1);
   const [url, setUrl] = useState('');

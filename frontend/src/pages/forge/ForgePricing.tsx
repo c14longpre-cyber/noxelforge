@@ -75,6 +75,33 @@ const getTiers = (t: ForgeTranslations) => [
   },
 ];
 
+// Avantages des forfaits en français (même liste que getTiers)
+const FEATURES_FR: Record<string, string> = {
+  "1 site": "1 site",
+  "Directory access": "Accès au répertoire",
+  "View all Forge partners": "Voir tous les partenaires FORGE",
+  "NOXEL badge (display only)": "Badge NOXEL (affichage seulement)",
+  "Submit your site": "Soumettre votre site",
+  "Alfred review": "Révision par Alfred",
+  "Earn Forge Points": "Gagner des Points Forge",
+  "Badge discount 10%": "Rabais badge de 10 %",
+  "Up to 3 sites": "Jusqu'à 3 sites",
+  "Priority Alfred review": "Révision prioritaire par Alfred",
+  "1.5x Forge Points": "Points Forge × 1,5",
+  "Badge discount 15%": "Rabais badge de 15 %",
+  "Verified partner badge": "Badge de partenaire vérifié",
+  "Up to 10 sites": "Jusqu'à 10 sites",
+  "VIP Alfred review": "Révision VIP par Alfred",
+  "2x Forge Points": "Points Forge × 2",
+  "Badge discount 20%": "Rabais badge de 20 %",
+  "Advanced placement": "Placement avancé",
+  "Up to 25 sites (agencies)": "Jusqu'à 25 sites (agences)",
+  "Elite Alfred VIP": "Alfred VIP élite",
+  "3x Forge Points": "Points Forge × 3",
+  "Badge discount 25%": "Rabais badge de 25 %",
+  "Featured listing": "Inscription en vedette"
+};
+
 const BADGE_DISCOUNTS: Record<string, number> = {
   silver: 0.10, gold: 0.15, platinum: 0.20, diamond: 0.25,
 };
@@ -88,7 +115,7 @@ export default function ForgePricing() {
   const [etatCompte, setEtatCompte] = useState<'anonyme' | 'nonMembre' | 'membre'>('anonyme');
   const [offreFin, setOffreFin] = useState<string | null>(null);
   // Langue choisie dans l'en-tête (forge_lang), comme les autres pages
-  const { t } = useForgeT();
+  const { t, lang } = useForgeT();
 
   useEffect(() => {
     fetch(`${API_BASE}/api/forge/members/status`, { credentials: 'include' })
@@ -198,7 +225,7 @@ export default function ForgePricing() {
                 )}
                 <ul className="nx-pcard__items">
                   {tier.features.map(f => (
-                    <li key={f}><span style={{ color: tier.color, flexShrink: 0 }}>✓</span>{f}</li>
+                    <li key={f}><span style={{ color: tier.color, flexShrink: 0 }}>✓</span>{lang === 'fr' ? (FEATURES_FR[f] ?? f) : f}</li>
                   ))}
                 </ul>
                 {tier.key === 'bronze' ? (
@@ -221,15 +248,16 @@ export default function ForgePricing() {
         <AccessCodeRedeem expiresAt={offreFin} account={etatCompte} onDone={() => window.location.reload()} />
       </main>
       <Footer
+        locale={lang}
         brand="NOXEL FORGE"
         siteUrl="https://noxelforge.com"
         contactEmail="founder@noxel360.com"
         links={[
-          { label: "Home", href: "/forge" },
-          { label: "Pricing", href: "/forge/pricing" },
-          { label: "Partners", href: "/forge/partners" },
+          { label: lang === "fr" ? "Accueil" : "Home", href: "/forge" },
+          { label: lang === "fr" ? "Forfaits" : "Pricing", href: "/forge/pricing" },
+          { label: lang === "fr" ? "Partenaires" : "Partners", href: "/forge/partners" },
           { label: "NOXEL SEO", href: "https://noxelseo.com" },
-          { label: "Privacy", href: "/policies/privacy.html" },
+          { label: lang === "fr" ? "Confidentialité" : "Privacy", href: "/policies/privacy.html" },
         ]}
       />
     </div>
