@@ -6,6 +6,7 @@ import type { SubmitResult } from '../../types/forge';
 import type { ForgeTranslations } from '../../i18n/forge.translations';
 
 import ForgeTopbar from '../../components/ForgeTopbar';
+import { useForgeT } from '../../hooks/useForgeT';
 const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:3001';
 
 // Texts of this form not yet in the 115 dictionaries (fr / en, other languages get English)
@@ -37,15 +38,16 @@ export default function ForgeSubmit() {
   const [t, setT] = useState<ForgeTranslations | null>(null);
   const [form, setForm] = useState({ url_soumise:'', titre:'', description:'', contenu:'', niche:'' });
   const [nicheAutre, setNicheAutre] = useState('');
-  const x = (navigator.language || 'en').toLowerCase().startsWith('fr') ? X.fr : X.en;
+  // Langue choisie sur le site (forge_lang, ou une adresse /fr/…), pas celle du navigateur
+  const { lang: langue } = useForgeT();
+  const x = langue === 'fr' ? X.fr : X.en;
   const [loading, setLoading] = useState(false);
   const [result, setResult] = useState<SubmitResult | null>(null);
   const [error, setError] = useState('');
 
   useEffect(() => {
-    const lang = navigator.language.split('-')[0] || 'en';
-    getForgeT(lang).then(setT).catch(() => getForgeT('en').then(setT));
-  }, []);
+    getForgeT(langue).then(setT).catch(() => getForgeT('en').then(setT));
+  }, [langue]);
 
   if (!t) return <div style={{ minHeight: '100vh', background: 'var(--bg)' }} />;
 
@@ -182,7 +184,7 @@ export default function ForgeSubmit() {
               </div>
 
               <div className="nx-card" style={{ display: 'flex', gap: 10, alignItems: 'center', padding: '12px 16px' }}>
-                <img src="/chain-link.avif" alt="Give one get one" style={{ width: 28, height: 28, objectFit: 'contain', flexShrink: 0 }} />
+                <img src="/chain-link.avif" alt={langue === 'fr' ? 'Un lien donné, un lien reçu' : 'Give one get one'} style={{ width: 28, height: 28, objectFit: 'contain', flexShrink: 0 }} />
                 <div style={{ fontSize: 12, color: 'var(--muted)', lineHeight: 1.6 }}>
                   <strong style={{ color: 'var(--g)' }}>{t.stats.giveOne} :</strong> {x.give}{' '}
                   <strong style={{ color: 'var(--g)' }}>noxelseo.com</strong> {x.or} <strong style={{ color: 'var(--g)' }}>noxelforge.com</strong> {x.keep}

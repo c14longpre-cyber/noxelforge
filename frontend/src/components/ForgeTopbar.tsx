@@ -94,7 +94,7 @@ export default function ForgeTopbar({ active }: { active: ForgeSection }) {
 
       <nav id="nx-forge-nav" className="nx-bar__nav" data-open={navOpen} aria-label="NOXEL FORGE">
         {link('dashboard', '/forge/dashboard', t.nav.dashboard)}
-        {link('partners', '/forge/partners', 'Partners')}
+        {link('partners', '/forge/partners', lang === 'fr' ? 'Partenaires' : 'Partners')}
         {link('badges', '/forge/badge', t.nav.badges)}
         {link('pricing', '/forge/pricing', t.nav.pricing)}
       </nav>
@@ -106,7 +106,7 @@ export default function ForgeTopbar({ active }: { active: ForgeSection }) {
         <NxSearch lang={lang} navigate={openInApp} />
         <HudRouterLink to="/forge/submit" action="new-project" compact label={t.nav.submit} />
 
-        <button type="button" className="nx-pill" onClick={() => setShowLang(true)} aria-label="Language">
+        <button type="button" className="nx-pill" onClick={() => setShowLang(true)} aria-label={lang === "fr" ? "Langue" : "Language"}>
           <span aria-hidden="true">{meta?.flag || '🌐'}</span>
           <span className="nx-pill__code">{lang.toUpperCase()}</span>
           <span className="nx-pill__muted">{meta?.native || ''}</span>
@@ -147,7 +147,7 @@ export default function ForgeTopbar({ active }: { active: ForgeSection }) {
             )}
           </div>
         ) : (
-          <HudButton action="continue" compact label="Sign in" onClick={() => setShowLogin(true)} />
+          <HudButton action="continue" compact label={lang === "fr" ? "Se connecter" : "Sign in"} onClick={() => setShowLogin(true)} />
         )}
 
         <button type="button" className="nx-bar__burger" aria-label="Menu" aria-expanded={navOpen} aria-controls="nx-forge-nav" onClick={() => setNavOpen(o => !o)}>

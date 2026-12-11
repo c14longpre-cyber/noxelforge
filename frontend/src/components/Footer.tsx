@@ -33,7 +33,7 @@ export interface FooterLink {
 }
 
 export interface FooterProps {
-  /** Product name shown in aria-labels, e.g. "NOXEL SEO" or "NOXEL Forge" */
+  /** Product name shown in aria-labels, e.g. "NOXEL SEO" or "NOXEL FORGE" */
   brand: string;
   /** Canonical site URL, e.g. "https://www.noxelseo.com" — used for JSON-LD "url" */
   siteUrl: string;
@@ -113,7 +113,7 @@ export default function Footer({
   // Liens vers les autres sites NOXEL : pas de noreferrer (le choix de consentement voyage dans le lien)
   const isNoxel = (href: string) => /^https:\/\/(www\.)?(noxel360|noxelseo|noxelforge|noxelspectra|noxelmarketing)\.com/.test(href);
   const localizeHref = (href: string) => href;
-  void locale;
+  const fr = locale.toLowerCase().startsWith('fr');
   const year = new Date().getFullYear();
   const sameAs = SOCIAL_LINKS.map((s) => s.url);
 
@@ -175,20 +175,20 @@ export default function Footer({
             href={localizeHref(link.href)}
             target={link.external ? "_blank" : undefined}
             rel={link.external ? (isNoxel(link.href) ? "noopener" : "noopener noreferrer") : undefined}
-            aria-label={link.external ? `${link.label} (opens in new tab)` : link.label}
+            aria-label={link.external ? `${link.label} (${fr ? 'nouvel onglet' : 'opens in new tab'})` : link.label}
             style={navLinkStyle}
           >
             {link.label}
           </a>
         ))}
         <a href={`mailto:${contactEmail}`} style={navLinkStyle}>Contact</a>
-        <button type="button" data-noxel-consent-settings style={{ ...navLinkStyle, background: "none", border: 0, padding: 0, font: "inherit", cursor: "pointer" }}>Privacy preferences</button>
+        <button type="button" data-noxel-consent-settings style={{ ...navLinkStyle, background: "none", border: 0, padding: 0, font: "inherit", cursor: "pointer" }}>{fr ? "Préférences de confidentialité" : "Privacy preferences"}</button>
         {showForgePartnerBadges && (
           <a
             href="https://noxelforge.com"
             target="_blank"
             rel="noopener"
-            aria-label={`${brand} partners with NOXEL FORGE (opens in new tab)`}
+            aria-label={fr ? `${brand} est partenaire de NOXEL FORGE (nouvel onglet)` : `${brand} partners with NOXEL FORGE (opens in new tab)`}
             style={{
               display: "inline-flex",
               alignItems: "center",
@@ -202,7 +202,7 @@ export default function Footer({
               border: "1px solid rgba(255,255,255,0.08)",
             }}
           >
-            Powered by NOXEL FORGE
+            {fr ? "Propulsé par NOXEL FORGE" : "Powered by NOXEL FORGE"}
           </a>
         )}
       </div>
@@ -231,7 +231,7 @@ export default function Footer({
               href={s.url}
               target="_blank"
               rel="noopener noreferrer me"
-              aria-label={`Follow ${brand} on ${s.name}`}
+              aria-label={fr ? `Suivre ${brand} sur ${s.name}` : `Follow ${brand} on ${s.name}`}
               title={s.name}
               style={iconStyle}
               onMouseEnter={(e) => (e.currentTarget.style.color = accentColor)}
