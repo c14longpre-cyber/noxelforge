@@ -1,5 +1,6 @@
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from "react-router-dom";
 import { lazy, Suspense, useEffect } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import { AuthProvider } from "./auth/AuthStore";
 import ForgeLanding from "./pages/forge/ForgeLanding";
 import ForgeNivo from './components/ForgeNivo';
@@ -79,6 +80,7 @@ export default function App() {
         <ForgeNivo />
         <Suspense fallback={null}><NoxelBrandHost api={import.meta.env.VITE_API_URL || 'http://localhost:3001'} module="forge" /></Suspense>
       </BrowserRouter>
+      <Analytics />
     </AuthProvider>
   );
 }
