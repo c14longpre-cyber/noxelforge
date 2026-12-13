@@ -8,7 +8,9 @@ import { getRecommendedPartners } from '../../services/forge/matchmaking.service
 
 export async function getSuggestions(req: Request, res: Response): Promise<void> {
   const userId = (req as any).userId;
-  const limit = req.query.limit ? Math.min(parseInt(req.query.limit as string), 50) : 20;
+  // ?limit=abc gave NaN (slice(0, NaN) = empty list) and a negative limit cut the end of the list: 1 to 50, default 20
+  const demande = parseInt(String(req.query.limit ?? ''), 10);
+  const limit = Number.isFinite(demande) ? Math.min(Math.max(demande, 1), 50) : 20;
 
   try {
     const suggestions = await getRecommendedPartners(userId, limit);

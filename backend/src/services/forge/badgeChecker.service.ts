@@ -12,7 +12,11 @@ export interface BadgeCheckResult {
   message: string;
 }
 
+// noxelforge.com: the three NOXEL FORGE badges of /forge/badge (partner, verified, exchange) only link
+// to noxelforge.com; without it a member who installed them was never detected (grace, then suspended).
+// Same rule as Alfred's backlink check (alfred.forge.service.ts: noxelseo.com or noxelforge.com).
 const BADGE_PATTERNS = [
+  /noxelforge\.com/i,
   /noxelseo\.com/i,
   /noxel360\.com/i,
   /noxel-badge/i,

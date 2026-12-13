@@ -4,7 +4,8 @@ import { Link, useLocation } from "react-router-dom";
 export default function ForgeNotFound() {
   const { pathname } = useLocation();
   let fr = pathname.startsWith("/fr");
-  try { fr = fr || (localStorage.getItem("noxel-lang") ?? navigator.language ?? "").toLowerCase().startsWith("fr"); } catch { /* stockage indisponible */ }
+  // forge_lang = langue choisie sur NOXEL FORGE (useForgeT) ; noxel-lang n'y est jamais écrit
+  try { fr = fr || (localStorage.getItem("forge_lang") ?? localStorage.getItem("noxel-lang") ?? navigator.language ?? "").toLowerCase().startsWith("fr"); } catch { /* stockage indisponible */ }
   return (
     <main style={{ minHeight: "70vh", display: "grid", placeItems: "center", padding: 24, color: "#f5f5f5", textAlign: "center" }}>
       <div>

@@ -102,12 +102,13 @@ export default function ForgeLanding() {
         <div className="nx-kicker" style={{ marginBottom: 8, textAlign: 'center' }}>{t.trust.kicker}</div>
         <p style={{ textAlign: 'center', color: 'var(--muted)', marginBottom: 32, fontSize: 14 }}>{t.trust.subtitle}</p>
         <div className="nx-grid nx-grid--5">
+          {/* Mêmes seuils que scoreVersTimer (backend trustScore.service.ts) : Silver 40, Gold 55, Platinum 70, Diamond 85 */}
           {[
-            { tier: 'bronze',   range: '0–40',   desc: lang === 'fr' ? 'Accès en lecture seule' : 'Read-only access' },
-            { tier: 'silver',   range: '41–65',  desc: lang === 'fr' ? 'Soumission active' : 'Submission active' },
-            { tier: 'gold',     range: '66–85',  desc: lang === 'fr' ? 'Partenaire vérifié' : 'Verified partner' },
-            { tier: 'platinum', range: '86–94',  desc: lang === 'fr' ? 'Autorité confirmée' : 'Confirmed authority' },
-            { tier: 'diamond',  range: '95–100', desc: lang === 'fr' ? 'Élite FORGE' : 'Forge Elite' },
+            { tier: 'bronze',   range: '0–39',   desc: lang === 'fr' ? 'Accès en lecture seule' : 'Read-only access' },
+            { tier: 'silver',   range: '40–54',  desc: lang === 'fr' ? 'Soumission active' : 'Submission active' },
+            { tier: 'gold',     range: '55–69',  desc: lang === 'fr' ? 'Partenaire vérifié' : 'Verified partner' },
+            { tier: 'platinum', range: '70–84',  desc: lang === 'fr' ? 'Autorité confirmée' : 'Confirmed authority' },
+            { tier: 'diamond',  range: '85–100', desc: lang === 'fr' ? 'Élite FORGE' : 'Forge Elite' },
           ].map(({ tier, range, desc }) => {
             const t2 = TIER_CONFIG[tier];
             return (
@@ -129,9 +130,9 @@ export default function ForgeLanding() {
             <h2 style={{ fontSize: 20, fontWeight: 900, margin: 0 }}>{t.directory.title}</h2>
           </div>
           <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
-            <button onClick={() => { setNicheFilter(''); setPage(1); }} style={{ padding: '5px 12px', borderRadius: 8, border: '1px solid var(--border)', background: !nicheFilter ? 'var(--g)' : 'transparent', color: !nicheFilter ? '#07090f' : 'var(--muted)', fontSize: 12, fontWeight: 700, cursor: 'pointer' }}>All</button>
+            <button onClick={() => { setNicheFilter(''); setPage(1); }} style={{ padding: '5px 12px', borderRadius: 8, border: '1px solid var(--border)', background: !nicheFilter ? 'var(--g)' : 'transparent', color: !nicheFilter ? '#07090f' : 'var(--muted)', fontSize: 12, fontWeight: 700, cursor: 'pointer' }}>{lang === 'fr' ? 'Toutes' : 'All'}</button>
             {NICHES.map(n => (
-              <button key={n} onClick={() => { setNicheFilter(n); setPage(1); }} style={{ padding: '5px 12px', borderRadius: 8, border: '1px solid var(--border)', background: nicheFilter === n ? 'var(--g)' : 'transparent', color: nicheFilter === n ? '#07090f' : 'var(--muted)', fontSize: 12, fontWeight: 700, cursor: 'pointer' }}>{n}</button>
+              <button key={n} onClick={() => { setNicheFilter(n); setPage(1); }} style={{ padding: '5px 12px', borderRadius: 8, border: '1px solid var(--border)', background: nicheFilter === n ? 'var(--g)' : 'transparent', color: nicheFilter === n ? '#07090f' : 'var(--muted)', fontSize: 12, fontWeight: 700, cursor: 'pointer' }}>{t.submit.niches[n] ?? n}</button>
             ))}
           </div>
         </div>

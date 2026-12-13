@@ -4,6 +4,7 @@ import { HudButton } from '../../components/hud/HudButton';
 import type { ForgeTranslations } from '../../i18n/forge.translations';
 
 import ForgeTopbar from '../../components/ForgeTopbar';
+import { useForgeT } from '../../hooks/useForgeT';
 const getBadges = (t: ForgeTranslations) => [
   {
     id: 'partner',
@@ -61,11 +62,12 @@ export default function ForgeBadge() {
   const [t, setT] = useState<ForgeTranslations | null>(null);
   const [copied, setCopied] = useState<string | null>(null);
   const baseUrl = 'https://noxelforge.com';
+  // Langue choisie sur le site (forge_lang, ou une adresse /fr/…), pas celle du navigateur
+  const { lang } = useForgeT();
 
   useEffect(() => {
-    const lang = navigator.language.split('-')[0] || 'en';
     getForgeT(lang).then(setT).catch(() => getForgeT('en').then(setT));
-  }, []);
+  }, [lang]);
 
   if (!t) return <div style={{ minHeight: '100vh', background: 'var(--bg)' }} />;
 
