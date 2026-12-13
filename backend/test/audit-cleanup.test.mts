@@ -53,6 +53,18 @@ test("rate limit: Diamond is unlimited, Platinum still stops at 50 a day", async
   assert.equal(r.type, "rate_limit");
 });
 
+test("spam gate: a domain containing \"t.co\" is not a URL shortener, t.co / bit.ly still refused", async () => {
+  supabaseClient.getSupabase = () => fakeSupabase(0);
+  for (const url of ["https://microsoft.com/blog/guide", "https://www.mybudget.com/article", "https://chart.co.uk/page"]) {
+    assert.deepEqual(await runSpamGate({ ...soumission("silver"), url }), { passe: true }, url);
+  }
+  for (const url of ["https://t.co/abc123", "https://bit.ly/xyz", "https://www.tinyurl.com/abc"]) {
+    const r = await runSpamGate({ ...soumission("silver"), url });
+    assert.equal(r.passe, false, url);
+    assert.equal(r.type, "bot", url);
+  }
+});
+
 // ─── { ok } contract on every JSON answer ───────────────────────────────────
 test("contract: ok added from the HTTP status, success replaced by ok, an explicit ok kept", async () => {
   const app = express();
