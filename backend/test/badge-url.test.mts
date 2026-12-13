@@ -29,3 +29,25 @@ test("verifierBadgeSurSite fetches https://<domain> when given a bare domain", a
     badgeChecker.badgeDeps.fetch = original;
   }
 });
+
+test("verifierBadgeSurSite detects the NOXEL FORGE badges of /forge/badge (link to noxelforge.com only)", async () => {
+  const original = badgeChecker.badgeDeps.fetch;
+  // Same HTML as getBadgeHTML() in frontend/src/pages/forge/ForgeBadge.tsx for the "partner" badge
+  const html = '<a href="https://noxelforge.com" target="_blank" rel="noopener"><img src="https://noxelforge.com/forge-tools.avif" width="32" height="32" alt="Partner" /><div>NOXEL FORGE</div></a>';
+  badgeChecker.badgeDeps.fetch = async () => new Response(html, { status: 200 });
+  try {
+    assert.equal(await badgeChecker.verifierBadgeSurSite("example.com"), true);
+  } finally {
+    badgeChecker.badgeDeps.fetch = original;
+  }
+});
+
+test("verifierBadgeSurSite stays false on a page with no NOXEL badge", async () => {
+  const original = badgeChecker.badgeDeps.fetch;
+  badgeChecker.badgeDeps.fetch = async () => new Response('<a href="https://example.org">ailleurs</a>', { status: 200 });
+  try {
+    assert.equal(await badgeChecker.verifierBadgeSurSite("example.com"), false);
+  } finally {
+    badgeChecker.badgeDeps.fetch = original;
+  }
+});
