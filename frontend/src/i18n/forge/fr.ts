@@ -2,13 +2,13 @@ import type { ForgeTranslations } from '../forge.translations';
 
 const fr: ForgeTranslations = {
   nav: { submit: 'Soumettre', dashboard: 'Tableau de bord', pricing: 'Tarifs', badges: 'Badges', back: '← Forge' },
-  hero: { kicker: 'NOXEL FORGE — Écosystème d\'échange de backlinks', title: 'Forgez votre', titleAccent: 'autorité', subtitle: 'Échangez des backlinks avec des sites vérifiés filtrés par Alfred. Qualité garantie, spam impossible. Donnez un, recevez un.', ctaSubmit: 'Soumettre mon site', ctaDashboard: 'Mon tableau de bord' },
-  stats: { forgePoints: 'Points Forge', forgePointsDesc: 'Gagnez des points à chaque échange', giveOne: 'Donnez un, recevez un', giveOneDesc: 'Vous donnez un backlink, vous en recevez un', alfredFilters: 'Alfred filtre', alfredFiltersDesc: 'Zéro spam, zéro contenu générique' },
+  hero: { kicker: 'NOXEL FORGE — Partenariats de liens vérifiés', title: 'Forgez votre', titleAccent: 'autorité', subtitle: 'Trouvez de vrais sites de votre niche, relus par Alfred, et créez des liens utiles à vos lecteurs.', ctaSubmit: 'Soumettre mon site', ctaDashboard: 'Mon tableau de bord' },
+  stats: { forgePoints: 'Points Forge', forgePointsDesc: 'Gagnés avec les soumissions approuvées', giveOne: 'Partenaires pertinents', giveOneDesc: 'Jumelés par niche et Trust Score', alfredFilters: 'Alfred filtre', alfredFiltersDesc: 'Zéro spam, zéro contenu générique' },
   trust: { kicker: 'Trust Score Forge', subtitle: 'Chaque site reçoit un score sur 100 basé sur 6 signaux de qualité' },
   directory: { kicker: 'Annuaire', title: 'Sites Forge Vérifiés', empty: 'L\'annuaire est vide pour l\'instant', emptyDesc: 'Soyez le premier à soumettre votre site.', loading: 'Chargement...', previous: 'Précédent', next: 'Suivant' },
   submit: {
     alfredTitle: 'Alfred examine chaque soumission',
-    alfredDesc: 'Chaque soumission est scannée et examinée par Alfred avant publication. Qualité garantie, spam impossible.',
+    alfredDesc: 'Alfred relit chaque soumission avant qu\'elle entre dans le répertoire et explique sa décision.',
     urlLabel: 'URL du site',
     urlHint: 'HTTPS requis. Doit contenir un lien vers noxelseo.com ou noxelforge.com',
     titleLabel: 'Titre',

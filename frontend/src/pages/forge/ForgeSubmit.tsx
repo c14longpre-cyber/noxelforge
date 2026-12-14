@@ -184,7 +184,7 @@ export default function ForgeSubmit() {
               </div>
 
               <div className="nx-card" style={{ display: 'flex', gap: 10, alignItems: 'center', padding: '12px 16px' }}>
-                <img src="/chain-link.avif" alt={langue === 'fr' ? 'Un lien donné, un lien reçu' : 'Give one get one'} style={{ width: 28, height: 28, objectFit: 'contain', flexShrink: 0 }} />
+                <img src="/chain-link.avif" alt={langue === 'fr' ? 'Sites partenaires reliés' : 'Linked partner sites'} style={{ width: 28, height: 28, objectFit: 'contain', flexShrink: 0 }} />
                 <div style={{ fontSize: 12, color: 'var(--muted)', lineHeight: 1.6 }}>
                   <strong style={{ color: 'var(--g)' }}>{t.stats.giveOne} :</strong> {x.give}{' '}
                   <strong style={{ color: 'var(--g)' }}>noxelseo.com</strong> {x.or} <strong style={{ color: 'var(--g)' }}>noxelforge.com</strong> {x.keep}
