@@ -82,7 +82,7 @@ export default function ForgeLanding() {
           </div>
           <div style={{ textAlign: 'center' }}>
             <div style={{ marginBottom: 8, display: 'flex', justifyContent: 'center' }}>
-              <img src="/chain-link.avif" alt={lang === 'fr' ? 'Un lien donné, un lien reçu' : 'Give one get one'} style={{ width: 72, height: 72, objectFit: 'contain' }} />
+              <img src="/chain-link.avif" alt={lang === 'fr' ? 'Sites partenaires reliés' : 'Linked partner sites'} style={{ width: 72, height: 72, objectFit: 'contain' }} />
             </div>
             <div style={{ fontWeight: 800, fontSize: 14, color: 'var(--text)', marginBottom: 4 }}>{t.stats.giveOne}</div>
             <div style={{ fontSize: 12, color: 'var(--muted)', maxWidth: 160 }}>{t.stats.giveOneDesc}</div>

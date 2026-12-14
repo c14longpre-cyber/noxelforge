@@ -2,13 +2,13 @@ import type { ForgeTranslations } from '../forge.translations';
 
 const en: ForgeTranslations = {
   nav: { submit: 'Submit', dashboard: 'Dashboard', pricing: 'Pricing', badges: 'Badges', back: '← Forge' },
-  hero: { kicker: 'NOXEL FORGE — Backlink Exchange Ecosystem', title: 'Forge your', titleAccent: 'authority', subtitle: 'Exchange backlinks with verified sites filtered by Alfred. Quality guaranteed, spam impossible. Give one, get one.', ctaSubmit: 'Submit my site', ctaDashboard: 'My Dashboard' },
-  stats: { forgePoints: 'Forge Points', forgePointsDesc: 'Earn points on every exchange', giveOne: 'Give one, get one', giveOneDesc: 'You give a backlink, you get one back', alfredFilters: 'Alfred filters', alfredFiltersDesc: 'Zero spam, zero generic content' },
+  hero: { kicker: 'NOXEL FORGE — Verified Link Partnerships', title: 'Forge your', titleAccent: 'authority', subtitle: 'Meet real sites in your niche, reviewed by Alfred, and build links that help your readers.', ctaSubmit: 'Submit my site', ctaDashboard: 'My Dashboard' },
+  stats: { forgePoints: 'Forge Points', forgePointsDesc: 'Earned with approved submissions', giveOne: 'Relevant partners', giveOneDesc: 'Matched by niche and Trust Score', alfredFilters: 'Alfred filters', alfredFiltersDesc: 'Zero spam, zero generic content' },
   trust: { kicker: 'Trust Score Forge', subtitle: 'Every site receives a score out of 100 based on 6 quality signals' },
   directory: { kicker: 'Directory', title: 'Verified Forge Sites', empty: 'The directory is empty for now', emptyDesc: 'Be the first to submit your site.', loading: 'Loading directory...', previous: 'Previous', next: 'Next' },
   submit: {
     alfredTitle: 'Alfred reviews every submission',
-    alfredDesc: 'Every submission is scanned and reviewed by Alfred before publication. Quality guaranteed, spam impossible.',
+    alfredDesc: 'Alfred reviews every submission before it reaches the directory and explains his decision.',
     urlLabel: 'Site URL',
     urlHint: 'HTTPS required. Must contain a link to noxelseo.com or noxelforge.com',
     titleLabel: 'Title',
