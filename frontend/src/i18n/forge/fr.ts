@@ -64,7 +64,7 @@ const fr: ForgeTranslations = {
     infoTitle: 'Comment fonctionnent les réductions badge',
     infoDesc: 'Placez un badge dans le footer de votre site — pas seulement une page, mais partout sur le site. Alfred scanne votre footer spécifiquement à chaque soumission pour confirmer que le backlink est actif sur toutes les pages. Tant que votre badge footer pointe vers noxelforge.com ou noxelseo.com, votre réduction s\'applique de manière permanente — Silver 10%, Gold 15%, Platinum 20%, Diamond 25%.'
   },
-  cta: { kicker: 'Prêt à forger ?', title: 'Rejoindre NOXEL FORGE', subtitle: 'Commencez à construire votre réseau de backlinks vérifiés dès aujourd\'hui.' },
+  cta: { kicker: 'Prêt à forger ?', title: 'Rejoindre NOXEL FORGE', subtitle: 'Soumettez votre site et rencontrez de vrais partenaires de votre niche, relus par Alfred.' },
   email: {
     magicLinkSubject: 'Votre lien de connexion NOXEL FORGE',
     magicLinkTitle: 'Votre lien magique',
