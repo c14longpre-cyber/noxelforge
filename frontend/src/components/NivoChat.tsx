@@ -1,12 +1,15 @@
 import { useEffect, useRef, useState } from "react";
 import "./nivo.css";
 
-// Nivo 1.1 — support assistant of the NOXEL sites. Same file in noxelseo, noxelforge, noxelspectra, noxel360 and noxelmarketing
+// Nivo 1.2 — support assistant of the NOXEL sites. Same file in noxelseo, noxelforge, noxelspectra, noxel360 and noxelmarketing
 // (frontend/src/components/NivoChat.tsx + nivo.css). It always talks to the NOXEL SEO API (routes/nivo.routes.ts),
 // with `site` so it answers from that site's facts; when a person must answer, it offers to pass the question to the
 // team (reply within 24 business hours). Conversations are kept 12 months only when a NOXEL SEO session exists.
 
 const NIVO_API = "https://noxelseo-production.up.railway.app";
+// Nivo 1.2 (Dec 18, 2026): his portrait, the round robot with the speech-bubble face, served by each site at the same address
+// (frontend/public/nivo-avatar.webp, 128 px, transparent; the same file in the 5 repos).
+const NIVO_AVATAR = "/nivo-avatar.webp";
 export type NivoSite = "seo" | "forge" | "spectra" | "360" | "marketing";
 const SITE_NAME: Record<NivoSite, string> = { seo: "NOXEL SEO", forge: "NOXEL FORGE", spectra: "NOXEL SPECTRA", "360": "NOXEL360", marketing: "NOXEL MARKETING" };
 type Msg = { role: "user" | "assistant"; content: string };
@@ -145,7 +148,7 @@ export default function NivoChat({ locale, site = "seo", apiBase, accountEmail =
   if (!open) {
     return (
       <button type="button" className="nivo-launcher" onClick={() => setOpen(true)} aria-label={tx.open}>
-        <span className="nivo-launcher__mark" aria-hidden="true">N</span>
+        <img className="nivo-launcher__mark nivo-avatar" src={NIVO_AVATAR} alt="" width={44} height={44} aria-hidden="true" />
         <span className="nivo-launcher__text">
           <span className="nivo-launcher__label">{tx.help}</span>
           <span className="nivo-launcher__sub">{tx.chat}</span>
@@ -157,7 +160,7 @@ export default function NivoChat({ locale, site = "seo", apiBase, accountEmail =
   return (
     <section className="nivo-panel" role="dialog" aria-label={`${tx.title} · ${tx.subtitle}`}>
       <header className="nivo-panel__head">
-        <span className="nivo-launcher__mark" aria-hidden="true">N</span>
+        <img className="nivo-launcher__mark nivo-avatar" src={NIVO_AVATAR} alt="" width={44} height={44} aria-hidden="true" />
         <div><strong>{tx.title}</strong> <span className="nivo-panel__sub">· {tx.subtitle}</span></div>
         <button type="button" className="nivo-panel__close" onClick={() => setOpen(false)} aria-label={tx.close}>✕</button>
       </header>
