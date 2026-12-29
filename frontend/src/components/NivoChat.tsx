@@ -13,6 +13,8 @@ const NIVO_AVATAR = "/nivo-avatar.webp";
 // Nivo 1.3 (Dec 29, 2026): the NOXEL phone line, answered by Nivo vocal (ElevenLabs), shown under the chat on every site.
 const NIVO_PHONE = "+18193008479";
 const NIVO_PHONE_DISPLAY = "819 300-8479";
+// Politique qui décrit le clavardage et les appels de Nivo (commune aux sites NOXEL)
+const NIVO_PRIVACY = "https://noxel360.com/privacy";
 export type NivoSite = "seo" | "forge" | "spectra" | "360" | "marketing";
 const SITE_NAME: Record<NivoSite, string> = { seo: "NOXEL SEO", forge: "NOXEL FORGE", spectra: "NOXEL SPECTRA", "360": "NOXEL360", marketing: "NOXEL MARKETING" };
 type Msg = { role: "user" | "assistant"; content: string };
@@ -24,8 +26,8 @@ const TEXT = {
     placeholder: "Écrivez votre question…", send: "Envoyer", thinking: "Nivo écrit…",
     error: "Nivo est momentanément indisponible. Écrivez-nous à contact@noxel360.com : une personne vous répondra dans les 24 heures ouvrables.",
     limited: "Vous avez envoyé beaucoup de messages. Réessayez dans quelques minutes, ou écrivez à contact@noxel360.com.",
-    noticeGuest: "Nivo est un assistant IA qui répond à partir des informations de {site}. Vos messages ne sont pas conservés.",
-    noticeUser: "Nivo est un assistant IA qui répond à partir des informations de {site}. La conversation est conservée 12 mois avec votre compte.",
+    noticeGuest: "Nivo est un assistant IA qui répond à partir des informations de {site}. Vos messages passent par Anthropic, qui les garde jusqu'à 30 jours ; NOXEL ne les garde que si vous les transmettez à l'équipe.",
+    noticeUser: "Nivo est un assistant IA qui répond à partir des informations de {site}. La conversation est conservée 12 mois avec votre compte, et Anthropic la garde jusqu'à 30 jours.",
     erase: "Effacer mes conversations", erased: "Vos conversations ont été effacées.",
     handoffTitle: "Transmettre votre question à l'équipe", name: "Votre nom", email: "Votre courriel", question: "Votre question",
     consent: "J'accepte que NOXEL me réponde par courriel au sujet de cette question.",
@@ -33,7 +35,7 @@ const TEXT = {
     handoffError: "L'envoi n'a pas fonctionné. Écrivez-nous directement à contact@noxel360.com.",
     fieldError: "Vérifiez votre nom, votre courriel et la case de consentement.",
     transfer: "Transmettre ma question à l'équipe",
-    phone: "Vous préférez parler? Appelez Nivo au", phoneAria: "Appeler Nivo au 819 300-8479 (assistant virtuel)",
+    phone: "Vous préférez parler? Appelez Nivo au", phoneAria: "Appeler Nivo au 819 300-8479 (assistant virtuel, appel enregistré)", phoneRecorded: "(appel enregistré)", privacy: "Politique de confidentialité",
   },
   en: {
     open: "Open Nivo help", help: "Need help?", chat: "Chat with Nivo", close: "Close", title: "Nivo", subtitle: "AI assistant",
@@ -41,8 +43,8 @@ const TEXT = {
     placeholder: "Type your question…", send: "Send", thinking: "Nivo is typing…",
     error: "Nivo is unavailable right now. Write to contact@noxel360.com: a person will answer within 24 business hours.",
     limited: "You've sent many messages. Try again in a few minutes, or write to contact@noxel360.com.",
-    noticeGuest: "Nivo is an AI assistant that answers from {site}'s information. Your messages are not kept.",
-    noticeUser: "Nivo is an AI assistant that answers from {site}'s information. The conversation is kept 12 months with your account.",
+    noticeGuest: "Nivo is an AI assistant that answers from {site}'s information. Your messages go through Anthropic, which keeps them up to 30 days; NOXEL keeps them only if you pass them to the team.",
+    noticeUser: "Nivo is an AI assistant that answers from {site}'s information. The conversation is kept 12 months with your account, and Anthropic keeps it up to 30 days.",
     erase: "Erase my conversations", erased: "Your conversations were erased.",
     handoffTitle: "Pass your question to the team", name: "Your name", email: "Your e-mail", question: "Your question",
     consent: "I agree that NOXEL answers me by e-mail about this question.",
@@ -50,7 +52,7 @@ const TEXT = {
     handoffError: "Sending failed. Write to us directly at contact@noxel360.com.",
     fieldError: "Check your name, your e-mail and the consent box.",
     transfer: "Pass my question to the team",
-    phone: "Prefer to talk? Call Nivo at", phoneAria: "Call Nivo at 819 300-8479 (virtual assistant)",
+    phone: "Prefer to talk? Call Nivo at", phoneAria: "Call Nivo at 819 300-8479 (virtual assistant, calls are recorded)", phoneRecorded: "(calls are recorded)", privacy: "Privacy policy",
   },
 };
 
@@ -199,10 +201,11 @@ export default function NivoChat({ locale, site = "seo", apiBase, accountEmail =
         <button type="submit" className="nivo-btn" disabled={busy || !input.trim()}>{tx.send}</button>
       </form>
       <p className="nivo-panel__notice nivo-panel__phone">
-        {tx.phone} <a href={`tel:${NIVO_PHONE}`} aria-label={tx.phoneAria}>{NIVO_PHONE_DISPLAY}</a>.
+        {tx.phone} <a href={`tel:${NIVO_PHONE}`} aria-label={tx.phoneAria}>{NIVO_PHONE_DISPLAY}</a> {tx.phoneRecorded}.
       </p>
       <p className="nivo-panel__notice">
-        {kept ? tx.noticeUser : tx.noticeGuest}
+        {kept ? tx.noticeUser : tx.noticeGuest}{" "}
+        <a className="nivo-link nivo-link--inline" href={NIVO_PRIVACY} target="_blank" rel="noopener noreferrer">{tx.privacy}</a>
         {kept && <> <button type="button" className="nivo-link nivo-link--inline" onClick={erase}>{tx.erase}</button></>}
       </p>
     </section>
