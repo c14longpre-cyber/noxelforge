@@ -10,6 +10,9 @@ const NIVO_API = "https://noxelseo-production.up.railway.app";
 // Nivo 1.2 (Dec 18, 2026): his portrait, the round robot with the speech-bubble face, served by each site at the same address
 // (frontend/public/nivo-avatar.webp, 128 px, transparent; the same file in the 5 repos).
 const NIVO_AVATAR = "/nivo-avatar.webp";
+// Nivo 1.3 (Dec 29, 2026): the NOXEL phone line, answered by Nivo vocal (ElevenLabs), shown under the chat on every site.
+const NIVO_PHONE = "+18193008479";
+const NIVO_PHONE_DISPLAY = "819 300-8479";
 export type NivoSite = "seo" | "forge" | "spectra" | "360" | "marketing";
 const SITE_NAME: Record<NivoSite, string> = { seo: "NOXEL SEO", forge: "NOXEL FORGE", spectra: "NOXEL SPECTRA", "360": "NOXEL360", marketing: "NOXEL MARKETING" };
 type Msg = { role: "user" | "assistant"; content: string };
@@ -30,6 +33,7 @@ const TEXT = {
     handoffError: "L'envoi n'a pas fonctionné. Écrivez-nous directement à contact@noxel360.com.",
     fieldError: "Vérifiez votre nom, votre courriel et la case de consentement.",
     transfer: "Transmettre ma question à l'équipe",
+    phone: "Vous préférez parler? Appelez Nivo au", phoneAria: "Appeler Nivo au 819 300-8479 (assistant virtuel)",
   },
   en: {
     open: "Open Nivo help", help: "Need help?", chat: "Chat with Nivo", close: "Close", title: "Nivo", subtitle: "AI assistant",
@@ -46,6 +50,7 @@ const TEXT = {
     handoffError: "Sending failed. Write to us directly at contact@noxel360.com.",
     fieldError: "Check your name, your e-mail and the consent box.",
     transfer: "Pass my question to the team",
+    phone: "Prefer to talk? Call Nivo at", phoneAria: "Call Nivo at 819 300-8479 (virtual assistant)",
   },
 };
 
@@ -193,6 +198,9 @@ export default function NivoChat({ locale, site = "seo", apiBase, accountEmail =
         <input aria-label={tx.placeholder} placeholder={tx.placeholder} value={input} maxLength={1500} onChange={(e) => setInput(e.target.value)} />
         <button type="submit" className="nivo-btn" disabled={busy || !input.trim()}>{tx.send}</button>
       </form>
+      <p className="nivo-panel__notice nivo-panel__phone">
+        {tx.phone} <a href={`tel:${NIVO_PHONE}`} aria-label={tx.phoneAria}>{NIVO_PHONE_DISPLAY}</a>.
+      </p>
       <p className="nivo-panel__notice">
         {kept ? tx.noticeUser : tx.noticeGuest}
         {kept && <> <button type="button" className="nivo-link nivo-link--inline" onClick={erase}>{tx.erase}</button></>}
