@@ -16,7 +16,7 @@ const ch: ForgePartialTranslations = {
     ctaDashboard: "Tableru-hu"
   },
   stats: {
-    forgePoints: "Puntos Forge",
+    forgePoints: "Puntos FORGE",
     forgePointsDesc: "Fahan puntos gi kada tulaika",
     giveOne: "Na' un, na'i un",
     giveOneDesc: "Un na' backlink, un na'i unu na backlink trabia",
@@ -24,12 +24,12 @@ const ch: ForgePartialTranslations = {
     alfredFiltersDesc: "Ånñai spam,ånñai kontenidu henerat"
   },
   trust: {
-    kicker: "Puntuasion Konfiansa Forge",
+    kicker: "Puntuasion Konfiansa FORGE",
     subtitle: "Kada sitiyu un-na'i puntuasion ginen 100 basao gi 6 na señat kalidat"
   },
   directory: {
     kicker: "Direktorio",
-    title: "Mañe'lu Sitiyu Forge ni Ma'ma'ok",
+    title: "Mañe'lu Sitiyu FORGE ni Ma'ma'ok",
     empty: "Basia i direktorio på'go",
     emptyDesc: "Sigi ya un tuge' i sitiyu-mu anites i todu.",
     loading: "Kargando direktorio...",

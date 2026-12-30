@@ -9,14 +9,14 @@ const mh: ForgePartialTranslations = {
   },
   hero: {
     kicker: "NOXEL FORGE - Backlink Exchange Ecosystem",
-    title: "Forge am",
+    title: "FORGE am",
     titleAccent: "māntin",
     subtitle: "Kallib backlinks ippān site korej verified eo Alfred ear filter. Qualiti guaranteed, spam ejjeļọk. Leļọk juon, bōk juon.",
     ctaSubmit: "Jibwe au site",
     ctaDashboard: "Au Dashboard"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Bōk points ilo exchange ninja",
     giveOne: "Leļọk juon, bōk juon",
     giveOneDesc: "Kwō leļọk juon backlink, kwō bōk juon",
@@ -24,12 +24,12 @@ const mh: ForgePartialTranslations = {
     alfredFiltersDesc: "Ejjeļọk spam, ejjeļọk content ko rejjab ṃōṇōṇō"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Site eo im eo rej bōk score jen 100 ilo iaan 6 signal ko rej kwaliti"
   },
   directory: {
     kicker: "Directory",
-    title: "Site ko Verified Forge",
+    title: "Site ko Verified FORGE",
     empty: "Directory en ejjeļọk men ilo jinoin",
     emptyDesc: "Kwō naaj kar jijet im jibwe am site ippān ro jet.",
     loading: "Ṃōkaj directory...",

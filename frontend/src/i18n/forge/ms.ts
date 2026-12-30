@@ -16,7 +16,7 @@ const ms: ForgePartialTranslations = {
     ctaDashboard: "Papan Pemuka Saya"
   },
   stats: {
-    forgePoints: "Mata Forge",
+    forgePoints: "Mata FORGE",
     forgePointsDesc: "Kumpul mata pada setiap pertukaran",
     giveOne: "Beri satu, dapat satu",
     giveOneDesc: "Anda beri pautan balik, anda dapat satu balik",
@@ -24,12 +24,12 @@ const ms: ForgePartialTranslations = {
     alfredFiltersDesc: "Sifar spam, sifar kandungan generik"
   },
   trust: {
-    kicker: "Skor Kepercayaan Forge",
+    kicker: "Skor Kepercayaan FORGE",
     subtitle: "Setiap laman menerima skor daripada 100 berdasarkan 6 isyarat kualiti"
   },
   directory: {
     kicker: "Direktori",
-    title: "Laman Forge Yang Disahkan",
+    title: "Laman FORGE Yang Disahkan",
     empty: "Direktori masih kosong buat masa ini",
     emptyDesc: "Jadilah yang pertama menghantar laman anda.",
     loading: "Memuatkan direktori...",

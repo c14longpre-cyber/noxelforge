@@ -16,7 +16,7 @@ const th: ForgePartialTranslations = {
     ctaDashboard: "แดชบอร์ดของฉัน"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "รับคะแนนจากการแลกเปลี่ยนทุกครั้ง",
     giveOne: "ให้หนึ่ง รับหนึ่ง",
     giveOneDesc: "คุณให้แบ็คลิงก์หนึ่งอัน คุณก็ได้รับกลับหนึ่งอัน",
@@ -24,12 +24,12 @@ const th: ForgePartialTranslations = {
     alfredFiltersDesc: "ไม่มีสแปม ไม่มีเนื้อหาทั่วไป"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "ทุกเว็บไซต์จะได้รับคะแนนจาก 100 คะแนน โดยอิงจากสัญญาณคุณภาพ 6 ประการ"
   },
   directory: {
     kicker: "ไดเรกทอรี",
-    title: "เว็บไซต์ Forge ที่ได้รับการยืนยัน",
+    title: "เว็บไซต์ FORGE ที่ได้รับการยืนยัน",
     empty: "ไดเรกทอรียังว่างเปล่าในขณะนี้",
     emptyDesc: "เป็นคนแรกที่ส่งเว็บไซต์ของคุณ",
     loading: "กำลังโหลดไดเรกทอรี...",

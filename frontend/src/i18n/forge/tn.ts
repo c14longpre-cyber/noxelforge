@@ -16,7 +16,7 @@ const tn: ForgePartialTranslations = {
     ctaDashboard: "Dashboard ya Me"
   },
   stats: {
-    forgePoints: "Dipoyente tsa Forge",
+    forgePoints: "Dipoyente tsa FORGE",
     forgePointsDesc: "Huma dipoyente mo phetisong nngwe le nngwe",
     giveOne: "Naya e nngwe, bona e nngwe",
     giveOneDesc: "O naya backlink e nngwe, o bona e nngwe",
@@ -24,12 +24,12 @@ const tn: ForgePartialTranslations = {
     alfredFiltersDesc: "Ga go spam, ga go diteng tse tlwaelegileng"
   },
   trust: {
-    kicker: "Forge ya Sekao sa Tumelo",
+    kicker: "FORGE ya Sekao sa Tumelo",
     subtitle: "Saete nngwe le nngwe e amogela sekao se se fetang 100 go ya ka mabaka a a tshelela a boleng"
   },
   directory: {
     kicker: "Tlhagiso",
-    title: "Disaete tsa Forge tse Netefaditsweng",
+    title: "Disaete tsa FORGE tse Netefaditsweng",
     empty: "Tlhagiso ga e na sepe gone jaanong",
     emptyDesc: "Nna wa ntlha go romela saete ya gago.",
     loading: "E a laola tlhagiso...",

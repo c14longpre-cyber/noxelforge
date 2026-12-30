@@ -16,7 +16,7 @@ const so: ForgePartialTranslations = {
     ctaDashboard: "Xarunteyda Xogta"
   },
   stats: {
-    forgePoints: "Dhibcaha Forge",
+    forgePoints: "Dhibcaha FORGE",
     forgePointsDesc: "Ku kasbi dhibco isweydaarsiga kasta",
     giveOne: "Sii mid, hel mid",
     giveOneDesc: "Waxaad siisaa backlink, waxaadna heshaa mid kale",
@@ -24,12 +24,12 @@ const so: ForgePartialTranslations = {
     alfredFiltersDesc: "Spam ma jiro, waxyaabo guud ah ma jiraan"
   },
   trust: {
-    kicker: "Dhibcaha Kalsooni Forge",
+    kicker: "Dhibcaha Kalsooni FORGE",
     subtitle: "Goob kasta waxay hesheysaa dhibco ka mid ah 100 iyadoo ku saleysan 6 calaamadood oo tayo"
   },
   directory: {
     kicker: "Liiska",
-    title: "Goobaha Forge ee La Xaqiijiyay",
+    title: "Goobaha FORGE ee La Xaqiijiyay",
     empty: "Liiska wuu madhan yahay hadda",
     emptyDesc: "Noqo kii ugu horreeyay ee goobtiisa gudbiyo.",
     loading: "Liiska waa la soo rarayo...",

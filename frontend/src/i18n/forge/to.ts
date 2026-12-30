@@ -16,7 +16,7 @@ const to: ForgePartialTranslations = {
     ctaDashboard: "Hoku Papa Fakahinohino"
   },
   stats: {
-    forgePoints: "Ngaahi Poini Forge",
+    forgePoints: "Ngaahi Poini FORGE",
     forgePointsDesc: "Ma'u ngaahi poini 'i he fetongi kotoa",
     giveOne: "Foaki 'e taha, ma'u 'e taha",
     giveOneDesc: "Ko ho'o foaki ha backlink, pea ke ma'u ha taha",
@@ -24,12 +24,12 @@ const to: ForgePartialTranslations = {
     alfredFiltersDesc: "Noa'ia 'a e spam, noa'ia 'a e ngaahi me'a fakasaiene"
   },
   trust: {
-    kicker: "Poini Falala Forge",
+    kicker: "Poini Falala FORGE",
     subtitle: "Ko e saiti kotoa 'oku ma'u ha poini mei he 100 'o 'oku 'i ai ha ngaahi faka'ilonga lelei 'e 6"
   },
   directory: {
     kicker: "Lisi",
-    title: "Ngaahi Saiti Forge Kuo Fakamo'oni'i",
+    title: "Ngaahi Saiti FORGE Kuo Fakamo'oni'i",
     empty: "Ko e lisi 'oku ta'ekoloa he taimi ni",
     emptyDesc: "Ko koe 'a e ma'u'anga ki he tukuange ho'o saiti.",
     loading: "Lolotonga hiki 'a e lisi...",

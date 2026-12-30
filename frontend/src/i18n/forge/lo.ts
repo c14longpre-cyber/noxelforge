@@ -16,7 +16,7 @@ const lo: ForgePartialTranslations = {
     ctaDashboard: "ແດຊບອດຂອງຂ້ອຍ"
   },
   stats: {
-    forgePoints: "ຄະແນນ Forge",
+    forgePoints: "ຄະແນນ FORGE",
     forgePointsDesc: "ສະສົມຄະແນນໃນທຸກການແລກປ່ຽນ",
     giveOne: "ໃຫ້ໜຶ່ງ, ໄດ້ຮັບໜຶ່ງ",
     giveOneDesc: "ທ່ານໃຫ້ແບັກລິງ, ທ່ານໄດ້ຮັບຄືນ",
@@ -24,12 +24,12 @@ const lo: ForgePartialTranslations = {
     alfredFiltersDesc: "ສູນສະແປມ, ສູນເນື້ອຫາທົ່ວໄປ"
   },
   trust: {
-    kicker: "ຄະແນນຄວາມໜ້າເຊື່ອຖື Forge",
+    kicker: "ຄະແນນຄວາມໜ້າເຊື່ອຖື FORGE",
     subtitle: "ທຸກເວັບໄຊທ໌ໄດ້ຮັບຄະແນນຈາກ 100 ໂດຍອີງໃສ່ 6 ສັນຍານຄຸນນະພາບ"
   },
   directory: {
     kicker: "ໄດເຣັກທໍຣີ",
-    title: "ເວັບໄຊທ໌ Forge ທີ່ຜ່ານການກວດສອບ",
+    title: "ເວັບໄຊທ໌ FORGE ທີ່ຜ່ານການກວດສອບ",
     empty: "ໄດເຣັກທໍຣີຍັງຫວ່າງຢູ່ໃນຕອນນີ້",
     emptyDesc: "ເປັນຄົນທຳອິດທີ່ສົ່ງເວັບໄຊທ໌ຂອງທ່ານ.",
     loading: "ກຳລັງໂຫຼດໄດເຣັກທໍຣີ...",

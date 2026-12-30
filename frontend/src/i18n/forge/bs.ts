@@ -16,7 +16,7 @@ const bs: ForgePartialTranslations = {
     ctaDashboard: "Moja kontrolna tabla"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Zarađujte bodove na svakoj razmjeni",
     giveOne: "Daj jedan, dobij jedan",
     giveOneDesc: "Dajete backlink, dobijate jedan nazad",
@@ -24,12 +24,12 @@ const bs: ForgePartialTranslations = {
     alfredFiltersDesc: "Nula spama, nula generičkog sadržaja"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Svaka stranica dobiva ocjenu od 100 na osnovu 6 signala kvaliteta"
   },
   directory: {
     kicker: "Direktorij",
-    title: "Verificirane Forge stranice",
+    title: "Verificirane FORGE stranice",
     empty: "Direktorij je za sada prazan",
     emptyDesc: "Budite prvi koji će poslati svoju stranicu.",
     loading: "Učitavanje direktorija...",

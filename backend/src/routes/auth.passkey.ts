@@ -16,7 +16,7 @@ import { must } from "../lib/supabaseCheck";
 const router = Router();
 const COOKIE_NAME = process.env.FORGE_SESSION_COOKIE_NAME || "forge_session";
 const IS_PROD = process.env.NODE_ENV === "production";
-const RP_NAME = "NOXEL Forge";
+const RP_NAME = "NOXEL FORGE";
 const RP_ID = IS_PROD ? "noxelforge.com" : "localhost";
 const ORIGIN = IS_PROD ? ["https://noxelforge.com", "https://www.noxelforge.com"] : ["http://localhost:5173"];
 

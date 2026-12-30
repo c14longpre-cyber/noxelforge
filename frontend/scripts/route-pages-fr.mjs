@@ -39,10 +39,10 @@ export const ROUTE_PAGES_FR = [
         <p>NOXEL FORGE commence avec Bronze, un forfait gratuit pour parcourir le répertoire des partenaires vérifiés. Les forfaits payants ajoutent la soumission de votre site, la relecture par Alfred et les échanges de liens avec des membres d'une niche proche.</p>
         <ul>
           <li>Bronze — gratuit : 1 site, accès au répertoire, tous les partenaires NOXEL FORGE, badge NOXEL (affichage seulement).</li>
-          <li>Silver — 20 $ CA par mois ou 199 $ par année : 1 site, soumission de votre site, relecture par Alfred, points Forge, 10 % de rabais badge.</li>
-          <li>Gold — 40 $ CA par mois ou 399 $ par année : jusqu'à 3 sites, relecture prioritaire, points Forge x1,5, 15 % de rabais badge, badge de partenaire vérifié.</li>
-          <li>Platinum — 60 $ CA par mois ou 599 $ par année : jusqu'à 10 sites, relecture VIP, points Forge x2, 20 % de rabais badge, placement avancé.</li>
-          <li>Diamond — 80 $ CA par mois ou 799 $ par année : jusqu'à 25 sites pour les agences, relecture élite, points Forge x3, 25 % de rabais badge, mise en vedette.</li>
+          <li>Silver — 20 $ CA par mois ou 199 $ par année : 1 site, soumission de votre site, relecture par Alfred, points FORGE, 10 % de rabais badge.</li>
+          <li>Gold — 40 $ CA par mois ou 399 $ par année : jusqu'à 3 sites, relecture prioritaire, points FORGE x1,5, 15 % de rabais badge, badge de partenaire vérifié.</li>
+          <li>Platinum — 60 $ CA par mois ou 599 $ par année : jusqu'à 10 sites, relecture VIP, points FORGE x2, 20 % de rabais badge, placement avancé.</li>
+          <li>Diamond — 80 $ CA par mois ou 799 $ par année : jusqu'à 25 sites pour les agences, relecture élite, points FORGE x3, 25 % de rabais badge, mise en vedette.</li>
         </ul>
         <p>Les prix sont en dollars canadiens. La facturation annuelle fait économiser environ 17 %. Un membre qui affiche le badge NOXEL FORGE ou NOXEL SEO sur son site obtient le rabais badge de son forfait. Un abonnement annulé dans les 14 jours suivant son début est remboursé automatiquement; les changements de forfait, l'annulation, la carte et les factures se gèrent dans le portail client de Stripe.</p>
         <p>Les membres Bronze peuvent parcourir le répertoire, mais pas proposer ni accepter un échange : les échanges commencent avec Silver. Chaque échange est vérifié par le serveur sur les deux sites avant de compter.</p>

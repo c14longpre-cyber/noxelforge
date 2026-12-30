@@ -29,7 +29,7 @@ const zh: ForgePartialTranslations = {
   },
   directory: {
     kicker: "目录",
-    title: "已认证的 Forge 网站",
+    title: "已认证的 FORGE 网站",
     empty: "目录暂时为空",
     emptyDesc: "成为第一个提交网站的人。",
     loading: "正在加载目录...",

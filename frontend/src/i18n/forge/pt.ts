@@ -16,7 +16,7 @@ const pt: ForgePartialTranslations = {
     ctaDashboard: "Meu Painel"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Ganhe pontos em cada troca",
     giveOne: "Dê um, receba um",
     giveOneDesc: "Você dá um backlink, você recebe um de volta",
@@ -24,12 +24,12 @@ const pt: ForgePartialTranslations = {
     alfredFiltersDesc: "Zero spam, zero conteúdo genérico"
   },
   trust: {
-    kicker: "Forge de Pontuação de Confiança",
+    kicker: "FORGE de Pontuação de Confiança",
     subtitle: "Cada site recebe uma pontuação de 0 a 100 com base em 6 sinais de qualidade"
   },
   directory: {
     kicker: "Diretório",
-    title: "Sites Forge Verificados",
+    title: "Sites FORGE Verificados",
     empty: "O diretório está vazio por enquanto",
     emptyDesc: "Seja o primeiro a enviar seu site.",
     loading: "Carregando diretório...",

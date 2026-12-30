@@ -16,7 +16,7 @@ const mg: ForgePartialTranslations = {
     ctaDashboard: "Ny Dashboard"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Mahazo vata amin'ny fifanakalozana rehetra",
     giveOne: "Omeo iray, azao iray",
     giveOneDesc: "Omeo backlink iray, azo backlink iray",
@@ -24,12 +24,12 @@ const mg: ForgePartialTranslations = {
     alfredFiltersDesc: "Tsy misy spam, tsy misy votoatiny tsy izy"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Ny tranokala tsirairay dia mahazo marika amin'ny 100 mifototra amin'ny famantarana kalitao 6"
   },
   directory: {
     kicker: "Lisitr'adiresy",
-    title: "Tranokala Forge voamarina",
+    title: "Tranokala FORGE voamarina",
     empty: "Ny lisitr'adiresy dia foana amin'izao fotoana izao",
     emptyDesc: "Aoka ho izy ianao voalohany handefa ny tranokala.",
     loading: "Enti-miseho ny lisitr'adiresy...",

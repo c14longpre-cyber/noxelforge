@@ -16,7 +16,7 @@ const ca: ForgePartialTranslations = {
     ctaDashboard: "El meu Tauler"
   },
   stats: {
-    forgePoints: "Punts Forge",
+    forgePoints: "Punts FORGE",
     forgePointsDesc: "Guanya punts en cada intercanvi",
     giveOne: "Dona'n un, rep-ne un",
     giveOneDesc: "Dones un backlink, en reps un de tornada",
@@ -24,12 +24,12 @@ const ca: ForgePartialTranslations = {
     alfredFiltersDesc: "Zero spam, zero contingut genèric"
   },
   trust: {
-    kicker: "Puntuació de Confiança Forge",
+    kicker: "Puntuació de Confiança FORGE",
     subtitle: "Cada lloc rep una puntuació sobre 100 basada en 6 senyals de qualitat"
   },
   directory: {
     kicker: "Directori",
-    title: "Llocs Forge Verificats",
+    title: "Llocs FORGE Verificats",
     empty: "El directori és buit de moment",
     emptyDesc: "Sigues el primer a enviar el teu lloc.",
     loading: "Carregant el directori...",

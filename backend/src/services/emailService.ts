@@ -1,7 +1,7 @@
 import { Resend } from "resend";
 
 // Sender address: its domain must be verified in the Resend account of RESEND_API_KEY
-export const EMAIL_FROM = process.env.EMAIL_FROM || "NOXEL Forge <noreply@noxelseo.com>";
+export const EMAIL_FROM = process.env.EMAIL_FROM || "NOXEL FORGE <noreply@noxelseo.com>";
 
 // Checked once at startup (this module is loaded with the routes): no key means no email can be sent
 const RESEND_API_KEY = process.env.RESEND_API_KEY;
@@ -17,19 +17,19 @@ function getResend() {
 const EMAIL_TEMPLATES = {
   fr: {
     magicLink: {
-      subject: "Votre lien de connexion NOXEL Forge",
+      subject: "Votre lien de connexion NOXEL FORGE",
       title: "Votre lien magique",
       description: "Cliquez ci-dessous pour vous connecter instantanément — pas de mot de passe requis.",
-      cta: "Se connecter à NOXEL Forge →",
+      cta: "Se connecter à NOXEL FORGE →",
       expiry: "Ce lien expire dans 15 minutes. Si vous n'avez pas demandé ceci, vous pouvez ignorer sans risque cet e-mail.",
     },
   },
   en: {
     magicLink: {
-      subject: "Your NOXEL Forge login link",
+      subject: "Your NOXEL FORGE login link",
       title: "Your magic link",
       description: "Click below to sign in instantly - no password needed.",
-      cta: "Sign in to NOXEL Forge →",
+      cta: "Sign in to NOXEL FORGE →",
       expiry: "This link expires in 15 minutes. If you did not request this, you can safely ignore this email.",
     },
   },
@@ -91,11 +91,11 @@ export async function sendMagicLinkEmail(email: string, magicUrl: string, lang: 
 // Sign-up confirmation (password or passkey): the account is only created once this link is opened
 export async function sendSignupConfirmationEmail(email: string, confirmUrl: string, lang: string = "en"): Promise<boolean> {
   const fr = lang.toLowerCase().startsWith("fr");
-  const subject = fr ? "Confirmez votre compte NOXEL Forge" : "Confirm your NOXEL Forge account";
+  const subject = fr ? "Confirmez votre compte NOXEL FORGE" : "Confirm your NOXEL FORGE account";
   const title = fr ? "Confirmez votre adresse" : "Confirm your e-mail address";
   const body = fr
-    ? "Cliquez sur le bouton pour créer votre compte NOXEL Forge. Si vous n'avez rien demandé, ignorez ce courriel : aucun compte ne sera créé."
-    : "Click the button to create your NOXEL Forge account. If you did not ask for this, ignore this e-mail: no account will be created.";
+    ? "Cliquez sur le bouton pour créer votre compte NOXEL FORGE. Si vous n'avez rien demandé, ignorez ce courriel : aucun compte ne sera créé."
+    : "Click the button to create your NOXEL FORGE account. If you did not ask for this, ignore this e-mail: no account will be created.";
   const cta = fr ? "Créer mon compte" : "Create my account";
   const expiry = fr ? "Ce lien expire dans 24 heures." : "This link expires in 24 hours.";
   const html = buildMagicLinkHTML(confirmUrl, { title, description: body, cta, expiry });

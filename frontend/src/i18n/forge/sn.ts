@@ -16,7 +16,7 @@ const sn: ForgePartialTranslations = {
     ctaDashboard: "Dhashibhodi yangu"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Wana mapoinzi patsinhano yega yega",
     giveOne: "Ipa imwe, wana imwe",
     giveOneDesc: "Unoipa backlink imwe, unowana imwe",
@@ -24,7 +24,7 @@ const sn: ForgePartialTranslations = {
     alfredFiltersDesc: "Hapana spam, hapana zvinyorwa zvemhando yakaderera"
   },
   trust: {
-    kicker: "Forge ye Chikamu cheTrust",
+    kicker: "FORGE ye Chikamu cheTrust",
     subtitle: "Saiti yega yega inowana chikamu kubva pa 100 zvichienderana nezviratidzo zvitanhatu zvemhando"
   },
   directory: {

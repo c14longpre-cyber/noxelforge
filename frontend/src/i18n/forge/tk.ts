@@ -16,7 +16,7 @@ const tk: ForgePartialTranslations = {
     ctaDashboard: "Meniň dolandyryş panelim"
   },
   stats: {
-    forgePoints: "Forge Nokatlary",
+    forgePoints: "FORGE Nokatlary",
     forgePointsDesc: "Her alyş-çalşykda nokat gazan",
     giveOne: "Birini ber, birini al",
     giveOneDesc: "Sen bir backlink berýärsiň, birini alýarsyň",
@@ -24,12 +24,12 @@ const tk: ForgePartialTranslations = {
     alfredFiltersDesc: "Hiç spam ýok, hiç umumy mazmun ýok"
   },
   trust: {
-    kicker: "Ynam Puany Forge",
+    kicker: "Ynam Puany FORGE",
     subtitle: "Her saýt 6 hil signalyna esaslanyp 100 bal üstünden baha alýar"
   },
   directory: {
     kicker: "Katalog",
-    title: "Tassyklanan Forge Saýtlary",
+    title: "Tassyklanan FORGE Saýtlary",
     empty: "Katalog häzirlikçe boş",
     emptyDesc: "Saýtyňyzy ilkinji bolup iberiň.",
     loading: "Katalog ýüklenýär...",

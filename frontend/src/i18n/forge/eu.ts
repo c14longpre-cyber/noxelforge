@@ -16,7 +16,7 @@ const eu: ForgePartialTranslations = {
     ctaDashboard: "Nire Panela"
   },
   stats: {
-    forgePoints: "Forge Puntuak",
+    forgePoints: "FORGE Puntuak",
     forgePointsDesc: "Irabazi puntuak truke bakoitzean",
     giveOne: "Bat eman, bat jaso",
     giveOneDesc: "Esteka bat ematen duzu, eta bat jasotzen duzu",
@@ -24,12 +24,12 @@ const eu: ForgePartialTranslations = {
     alfredFiltersDesc: "Zero spam, zero eduki generiko"
   },
   trust: {
-    kicker: "Fidagarritasun Puntuazioa Forge",
+    kicker: "Fidagarritasun Puntuazioa FORGE",
     subtitle: "Gune bakoitzak 100etik puntuazio bat jasotzen du 6 kalitate-seinale oinarrituta"
   },
   directory: {
     kicker: "Direktorioa",
-    title: "Egiaztutako Forge Guneak",
+    title: "Egiaztutako FORGE Guneak",
     empty: "Direktorioa hutsik dago oraingoz",
     emptyDesc: "Izan zaitez lehena zure gunea bidaltzean.",
     loading: "Direktorioa kargatzen...",

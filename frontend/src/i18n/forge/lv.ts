@@ -16,7 +16,7 @@ const lv: ForgePartialTranslations = {
     ctaDashboard: "Mans vadības panelis"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Pelniet punktus par katru apmaiņu",
     giveOne: "Dod vienu, saņem vienu",
     giveOneDesc: "Jūs dodat atpakaļsaiti, jūs saņemat vienu atpakaļ",
@@ -29,7 +29,7 @@ const lv: ForgePartialTranslations = {
   },
   directory: {
     kicker: "Direktorijs",
-    title: "Pārbaudītās Forge vietnes",
+    title: "Pārbaudītās FORGE vietnes",
     empty: "Direktorijs pagaidām ir tukšs",
     emptyDesc: "Esiet pirmais, kas iesniedz savu vietni.",
     loading: "Ielādē direktoriju...",

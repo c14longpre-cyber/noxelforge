@@ -16,7 +16,7 @@ const qu: ForgePartialTranslations = {
     ctaDashboard: "Ñuqa kamachiy panqay"
   },
   stats: {
-    forgePoints: "Forge Puntokuna",
+    forgePoints: "FORGE Puntokuna",
     forgePointsDesc: "Sapa aynaynimpi puntokunayta huñuy",
     giveOne: "Huqta quy, huqta chasqiy",
     giveOneDesc: "Huq backlink qunki, huqtam chasqinki",
@@ -24,12 +24,12 @@ const qu: ForgePartialTranslations = {
     alfredFiltersDesc: "Mana spam, mana sapan contenido"
   },
   trust: {
-    kicker: "Siq'i Qillqa Forge",
+    kicker: "Siq'i Qillqa FORGE",
     subtitle: "Sapa sitio 100 puntomanta qillqata chasqin 6 kallpa señalkunapi"
   },
   directory: {
     kicker: "Directorio",
-    title: "Llajtasqa Forge Sitiokuna",
+    title: "Llajtasqa FORGE Sitiokuna",
     empty: "Directorio kunanqa ch'usaqmi",
     emptyDesc: "Ñawpaqpi sitionkita apaykuy.",
     loading: "Directorio kargakuchkan...",

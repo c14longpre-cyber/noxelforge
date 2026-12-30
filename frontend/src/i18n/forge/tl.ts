@@ -16,7 +16,7 @@ const tl: ForgePartialTranslations = {
     ctaDashboard: "Ang Aking Dashboard"
   },
   stats: {
-    forgePoints: "Mga Forge Points",
+    forgePoints: "Mga FORGE Points",
     forgePointsDesc: "Kumita ng mga puntos sa bawat palitan",
     giveOne: "Magbigay ng isa, makakuha ng isa",
     giveOneDesc: "Magbibigay ka ng backlink, makakakuha ka ng isa pabalik",
@@ -24,12 +24,12 @@ const tl: ForgePartialTranslations = {
     alfredFiltersDesc: "Zero spam, zero generic na nilalaman"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Ang bawat site ay tumatanggap ng iskor mula 100 batay sa 6 na signal ng kalidad"
   },
   directory: {
     kicker: "Direktoryo",
-    title: "Mga Verified na Forge Site",
+    title: "Mga Verified na FORGE Site",
     empty: "Ang direktoryo ay walang laman sa ngayon",
     emptyDesc: "Maging una sa pagsumite ng iyong site.",
     loading: "Naglo-load ng direktoryo...",

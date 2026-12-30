@@ -16,7 +16,7 @@ const az: ForgePartialTranslations = {
     ctaDashboard: "Mənim İdarə panelim"
   },
   stats: {
-    forgePoints: "Forge Xalları",
+    forgePoints: "FORGE Xalları",
     forgePointsDesc: "Hər mübadilədə xal qazanın",
     giveOne: "Birini ver, birini al",
     giveOneDesc: "Bir backlink verirsiniz, bir backlink alırsınız",
@@ -29,7 +29,7 @@ const az: ForgePartialTranslations = {
   },
   directory: {
     kicker: "Kataloq",
-    title: "Yoxlanılmış Forge Saytları",
+    title: "Yoxlanılmış FORGE Saytları",
     empty: "Kataloq hələlik boşdur",
     emptyDesc: "Saytınızı ilk təqdim edən siz olun.",
     loading: "Kataloq yüklənir...",

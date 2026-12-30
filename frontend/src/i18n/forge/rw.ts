@@ -16,7 +16,7 @@ const rw: ForgePartialTranslations = {
     ctaDashboard: "Ikibaho cyanjye"
   },
   stats: {
-    forgePoints: "Amanota ya Forge",
+    forgePoints: "Amanota ya FORGE",
     forgePointsDesc: "Unguke amanota buri gihe uhana",
     giveOne: "Tanga imwe, ubone imwe",
     giveOneDesc: "Utanga backlink imwe, unabone imwe",
@@ -24,12 +24,12 @@ const rw: ForgePartialTranslations = {
     alfredFiltersDesc: "Nta spam, nta ibintu bisanzwe"
   },
   trust: {
-    kicker: "Forge y'Amanota y'Icyizere",
+    kicker: "FORGE y'Amanota y'Icyizere",
     subtitle: "Buri rubuga ruhabwa amanota kuri 100 hashingiwe ku byitegererezo 6 by'ubuziranenge"
   },
   directory: {
     kicker: "Ububiko",
-    title: "Imbuga za Forge Zemejwe",
+    title: "Imbuga za FORGE Zemejwe",
     empty: "Ububiko nta na kimwe kirimo ubu",
     emptyDesc: "Banza wohereze urubuga rwawe.",
     loading: "Gutegura ububiko...",

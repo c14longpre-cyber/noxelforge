@@ -16,7 +16,7 @@ const ro: ForgePartialTranslations = {
     ctaDashboard: "Panoul meu de control"
   },
   stats: {
-    forgePoints: "Puncte Forge",
+    forgePoints: "Puncte FORGE",
     forgePointsDesc: "Câștigă puncte la fiecare schimb",
     giveOne: "Dai unul, primești unul",
     giveOneDesc: "Dai un backlink, primești unul înapoi",
@@ -24,12 +24,12 @@ const ro: ForgePartialTranslations = {
     alfredFiltersDesc: "Zero spam, zero conținut generic"
   },
   trust: {
-    kicker: "Scorul de încredere Forge",
+    kicker: "Scorul de încredere FORGE",
     subtitle: "Fiecare site primește un scor din 100 bazat pe 6 semnale de calitate"
   },
   directory: {
     kicker: "Director",
-    title: "Site-uri Forge verificate",
+    title: "Site-uri FORGE verificate",
     empty: "Directorul este momentan gol",
     emptyDesc: "Fii primul care își trimite site-ul.",
     loading: "Se încarcă directorul...",

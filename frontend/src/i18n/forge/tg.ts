@@ -16,7 +16,7 @@ const tg: ForgePartialTranslations = {
     ctaDashboard: "Панели ман"
   },
   stats: {
-    forgePoints: "Холҳои Forge",
+    forgePoints: "Холҳои FORGE",
     forgePointsDesc: "Дар ҳар мубодила хол ба даст оред",
     giveOne: "Як медиҳед, як мегиред",
     giveOneDesc: "Шумо як беклинк медиҳед, як беклинк мегиред",
@@ -24,12 +24,12 @@ const tg: ForgePartialTranslations = {
     alfredFiltersDesc: "Сифр спам, сифр мундариҷаи умумӣ"
   },
   trust: {
-    kicker: "Холи эътимод Forge",
+    kicker: "Холи эътимод FORGE",
     subtitle: "Ҳар сайт дар асоси 6 нишонаи сифатӣ аз 100 хол мегирад"
   },
   directory: {
     kicker: "Феҳрист",
-    title: "Сайтҳои тасдиқшудаи Forge",
+    title: "Сайтҳои тасдиқшудаи FORGE",
     empty: "Феҳрист ҳозир холӣ аст",
     emptyDesc: "Аввалин касе бошед, ки сайти худро ирсол мекунад.",
     loading: "Феҳрист бор карда мешавад...",

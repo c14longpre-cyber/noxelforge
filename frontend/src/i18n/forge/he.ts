@@ -16,7 +16,7 @@ const he: ForgePartialTranslations = {
     ctaDashboard: "לוח הבקרה שלי"
   },
   stats: {
-    forgePoints: "נקודות Forge",
+    forgePoints: "נקודות FORGE",
     forgePointsDesc: "צבור נקודות בכל החלפה",
     giveOne: "תן אחד, קבל אחד",
     giveOneDesc: "אתה נותן קישור נכנס, אתה מקבל אחד בחזרה",
@@ -24,12 +24,12 @@ const he: ForgePartialTranslations = {
     alfredFiltersDesc: "אפס ספאם, אפס תוכן גנרי"
   },
   trust: {
-    kicker: "ציון אמון Forge",
+    kicker: "ציון אמון FORGE",
     subtitle: "כל אתר מקבל ציון מתוך 100 על בסיס 6 אותות איכות"
   },
   directory: {
     kicker: "ספרייה",
-    title: "אתרי Forge מאומתים",
+    title: "אתרי FORGE מאומתים",
     empty: "הספרייה ריקה כרגע",
     emptyDesc: "היה הראשון לשלוח את האתר שלך.",
     loading: "טוען ספרייה...",

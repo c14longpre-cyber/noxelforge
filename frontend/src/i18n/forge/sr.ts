@@ -16,7 +16,7 @@ const sr: ForgePartialTranslations = {
     ctaDashboard: "Moja kontrolna tabla"
   },
   stats: {
-    forgePoints: "Forge Poeni",
+    forgePoints: "FORGE Poeni",
     forgePointsDesc: "Zarađujte poene na svakoj razmeni",
     giveOne: "Daj jedan, dobij jedan",
     giveOneDesc: "Dajete backlink, dobijate jedan nazad",
@@ -29,7 +29,7 @@ const sr: ForgePartialTranslations = {
   },
   directory: {
     kicker: "Direktorijum",
-    title: "Verifikovani Forge sajtovi",
+    title: "Verifikovani FORGE sajtovi",
     empty: "Direktorijum je trenutno prazan",
     emptyDesc: "Budite prvi koji će poslati svoj sajt.",
     loading: "Učitavanje direktorijuma...",

@@ -16,7 +16,7 @@ const sg: ForgePartialTranslations = {
     ctaDashboard: "Tableau de bord ti mi"
   },
   stats: {
-    forgePoints: "Points ti Forge",
+    forgePoints: "Points ti FORGE",
     forgePointsDesc: "Hinga points na lege niënga niënga",
     giveOne: "Fa môndô, sô môndô",
     giveOneDesc: "Fa backlink môndô, hinga môndô pekô",
@@ -24,12 +24,12 @@ const sg: ForgePartialTranslations = {
     alfredFiltersDesc: "Spam ala, contenu générique ala"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Site niënga niënga hinga score na 100 na signaux ti kalité 6"
   },
   directory: {
     kicker: "Répertoire",
-    title: "Sites ti Forge vérifiés",
+    title: "Sites ti FORGE vérifiés",
     empty: "Répertoire nda li ahûnzi sêse",
     emptyDesc: "Wâ mbï tongana site ti mo.",
     loading: "Répertoire li tî na...",

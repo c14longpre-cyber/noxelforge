@@ -16,7 +16,7 @@ const ka: ForgePartialTranslations = {
     ctaDashboard: "ჩემი პანელი"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "დააგროვე ქულები ყოველ გაცვლაზე",
     giveOne: "მიეცი ერთი, მიიღე ერთი",
     giveOneDesc: "შენ აძლევ backlink-ს და იღებ უკან ერთს",
@@ -29,7 +29,7 @@ const ka: ForgePartialTranslations = {
   },
   directory: {
     kicker: "დირექტორია",
-    title: "დადასტურებული Forge საიტები",
+    title: "დადასტურებული FORGE საიტები",
     empty: "დირექტორია ამჟამად ცარიელია",
     emptyDesc: "იყავი პირველი, ვინც გაგზავნის საიტს.",
     loading: "დირექტორია იტვირთება...",

@@ -16,7 +16,7 @@ const bn: ForgePartialTranslations = {
     ctaDashboard: "আমার ড্যাশবোর্ড"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "প্রতিটি বিনিময়ে পয়েন্ট অর্জন করুন",
     giveOne: "একটি দিন, একটি পান",
     giveOneDesc: "আপনি একটি ব্যাকলিংক দিন, একটি ফেরত পান",
@@ -24,12 +24,12 @@ const bn: ForgePartialTranslations = {
     alfredFiltersDesc: "শূন্য স্প্যাম, শূন্য সাধারণ কন্টেন্ট"
   },
   trust: {
-    kicker: "ট্রাস্ট স্কোর Forge",
+    kicker: "ট্রাস্ট স্কোর FORGE",
     subtitle: "প্রতিটি সাইট ৬টি গুণমান সংকেতের ভিত্তিতে ১০০ এর মধ্যে একটি স্কোর পায়"
   },
   directory: {
     kicker: "ডিরেক্টরি",
-    title: "যাচাইকৃত Forge সাইটসমূহ",
+    title: "যাচাইকৃত FORGE সাইটসমূহ",
     empty: "ডিরেক্টরি এখন খালি",
     emptyDesc: "আপনার সাইট জমা দিতে প্রথম হন।",
     loading: "ডিরেক্টরি লোড হচ্ছে...",
@@ -75,7 +75,7 @@ const bn: ForgePartialTranslations = {
     infoDesc: "আপনার সাইটের ফুটারে সাইটব্যাপী যেকোনো ব্যাজ রাখুন। Alfred প্রতিটি জমার সময় আপনার ফুটার স্ক্যান করে। সিলভার ১০%, গোল্ড ১৫%, প্লাটিনাম ২০%, ডায়মন্ড ২৫%।"
   },
   cta: {
-    kicker: "Forge করতে প্রস্তুত?",
+    kicker: "FORGE করতে প্রস্তুত?",
     title: "NOXEL FORGE এ যোগ দিন",
     subtitle: "আজই আপনার যাচাইকৃত ব্যাকলিংক নেটওয়ার্ক তৈরি শুরু করুন।"
   }

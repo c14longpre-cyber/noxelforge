@@ -16,7 +16,7 @@ const ss: ForgePartialTranslations = {
     ctaDashboard: "Ikhasi lami lekuphatha"
   },
   stats: {
-    forgePoints: "Tintfo ta Forge",
+    forgePoints: "Tintfo ta FORGE",
     forgePointsDesc: "Hola ematfuba kuyo yonkhe imphendvulo",
     giveOne: "Nipa sinye, utfole sinye",
     giveOneDesc: "Unika ikhonkhetho, uphindze utfole sinye",
@@ -29,7 +29,7 @@ const ss: ForgePartialTranslations = {
   },
   directory: {
     kicker: "Uhlu",
-    title: "Tisayithi ta Forge leticondzisiwe",
+    title: "Tisayithi ta FORGE leticondzisiwe",
     empty: "Uhlu luhamba lungenalutfo",
     emptyDesc: "Yiba wekucala kutfulatela isayithi sakho.",
     loading: "Kulayisha uhlu...",

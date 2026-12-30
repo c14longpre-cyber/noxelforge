@@ -16,7 +16,7 @@ const ny: ForgePartialTranslations = {
     ctaDashboard: "Dashibodi Yanga"
   },
   stats: {
-    forgePoints: "Mapointu a Forge",
+    forgePoints: "Mapointu a FORGE",
     forgePointsDesc: "Peza mapointu pa kusinthana kulikonse",
     giveOne: "Pereka imodzi, peza imodzi",
     giveOneDesc: "Upereka link, umapeza link",
@@ -29,7 +29,7 @@ const ny: ForgePartialTranslations = {
   },
   directory: {
     kicker: "Darekitori",
-    title: "Masaiti a Forge Otsimikiziridwa",
+    title: "Masaiti a FORGE Otsimikiziridwa",
     empty: "Darekitori ndi yopanda kanthu pa tsopano",
     emptyDesc: "Khala woyamba kutumiza saiti yako.",
     loading: "Kutsitsa darekitori...",

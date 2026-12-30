@@ -1,11 +1,11 @@
 import type { ForgeTranslations } from '../forge.translations';
 
 const en: ForgeTranslations = {
-  nav: { submit: 'Submit', dashboard: 'Dashboard', pricing: 'Pricing', badges: 'Badges', back: '← Forge' },
+  nav: { submit: 'Submit', dashboard: 'Dashboard', pricing: 'Pricing', badges: 'Badges', back: '← FORGE' },
   hero: { kicker: 'NOXEL FORGE — Verified Link Partnerships', title: 'Forge your', titleAccent: 'authority', subtitle: 'Meet real sites in your niche, reviewed by Alfred, and build links that help your readers.', ctaSubmit: 'Submit my site', ctaDashboard: 'My Dashboard' },
-  stats: { forgePoints: 'Forge Points', forgePointsDesc: 'Earned with approved submissions', giveOne: 'Relevant partners', giveOneDesc: 'Matched by niche and Trust Score', alfredFilters: 'Alfred filters', alfredFiltersDesc: 'Zero spam, zero generic content' },
-  trust: { kicker: 'Trust Score Forge', subtitle: 'Every site receives a score out of 100 based on 6 quality signals' },
-  directory: { kicker: 'Directory', title: 'Verified Forge Sites', empty: 'The directory is empty for now', emptyDesc: 'Be the first to submit your site.', loading: 'Loading directory...', previous: 'Previous', next: 'Next' },
+  stats: { forgePoints: 'FORGE Points', forgePointsDesc: 'Earned with approved submissions', giveOne: 'Relevant partners', giveOneDesc: 'Matched by niche and Trust Score', alfredFilters: 'Alfred filters', alfredFiltersDesc: 'Zero spam, zero generic content' },
+  trust: { kicker: 'Trust Score FORGE', subtitle: 'Every site receives a score out of 100 based on 6 quality signals' },
+  directory: { kicker: 'Directory', title: 'Verified FORGE Sites', empty: 'The directory is empty for now', emptyDesc: 'Be the first to submit your site.', loading: 'Loading directory...', previous: 'Previous', next: 'Next' },
   submit: {
     alfredTitle: 'Alfred reviews every submission',
     alfredDesc: 'Alfred reviews every submission before it reaches the directory and explains his decision.',
@@ -58,8 +58,8 @@ const en: ForgeTranslations = {
     copy: 'Copy snippet',
     copied: '✓ Copied!',
     partner: 'NOXEL FORGE Partner',
-    verified: 'Forge Verified',
-    exchange: 'Forge Exchange',
+    verified: 'FORGE Verified',
+    exchange: 'FORGE Exchange',
     optimized: 'Optimized with NOXEL SEO',
     infoTitle: 'How badge discounts work',
     infoDesc: 'Place any badge in the footer of your site — not just one page, but site-wide. Alfred scans your footer specifically on every submission to confirm the backlink is active on all pages. As long as your footer badge links to noxelforge.com or noxelseo.com, your discount applies permanently — Silver 10%, Gold 15%, Platinum 20%, Diamond 25%.'

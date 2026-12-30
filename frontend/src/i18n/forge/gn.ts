@@ -16,7 +16,7 @@ const gn: ForgePartialTranslations = {
     ctaDashboard: "Che Tembiapo renda"
   },
   stats: {
-    forgePoints: "Forge Mba'eporu",
+    forgePoints: "FORGE Mba'eporu",
     forgePointsDesc: "Ereko mba'eporu oimeraẽva jepurúpe",
     giveOne: "Emombe'u peteĩ, erecibe peteĩ",
     giveOneDesc: "Emombe'u peteĩ backlink, erecibe peteĩ",
@@ -24,12 +24,12 @@ const gn: ForgePartialTranslations = {
     alfredFiltersDesc: "Spam ndaipóri, contenido genérico ndaipóri"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Oimeraẽva roga orecibe peteĩ puntaje 100 guive ojejapo señal de calidad 6 ndive"
   },
   directory: {
     kicker: "Directorio",
-    title: "Forge Roga Ijehecháva",
+    title: "FORGE Roga Ijehecháva",
     empty: "Directorio hína chupe",
     emptyDesc: "Eĩ tenonderã ne roga emandávo.",
     loading: "Oñecarga directorio...",

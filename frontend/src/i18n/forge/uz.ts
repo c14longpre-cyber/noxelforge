@@ -16,7 +16,7 @@ const uz: ForgePartialTranslations = {
     ctaDashboard: "Mening boshqaruv panelim"
   },
   stats: {
-    forgePoints: "Forge Ballari",
+    forgePoints: "FORGE Ballari",
     forgePointsDesc: "Har bir almashinuvda ball to'plang",
     giveOne: "Birini bering, birini oling",
     giveOneDesc: "Siz backlink berasiz, o'zingiz ham bitta olasiz",
@@ -24,12 +24,12 @@ const uz: ForgePartialTranslations = {
     alfredFiltersDesc: "Nol spam, nol umumiy kontent"
   },
   trust: {
-    kicker: "Ishonch Ballari Forge",
+    kicker: "Ishonch Ballari FORGE",
     subtitle: "Har bir sayt 6 ta sifat ko'rsatkichi asosida 100 ballik tizimda baholanadi"
   },
   directory: {
     kicker: "Katalog",
-    title: "Tasdiqlangan Forge Saytlari",
+    title: "Tasdiqlangan FORGE Saytlari",
     empty: "Katalog hozircha bo'sh",
     emptyDesc: "Saytingizni birinchi bo'lib yuboring.",
     loading: "Katalog yuklanmoqda...",

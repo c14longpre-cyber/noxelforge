@@ -16,7 +16,7 @@ const ln: ForgePartialTranslations = {
     ctaDashboard: "Dashboard na ngai"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Zwa mapoint na kobongola nyonso",
     giveOne: "Pesa moko, zwa moko",
     giveOneDesc: "Opesi link moko, ozwi link moko",
@@ -24,12 +24,12 @@ const ln: ForgePartialTranslations = {
     alfredFiltersDesc: "Spam te, content ya bozoba te"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Site nyonso ezwi points sur 100 kolanda biloko motoba ya kalité"
   },
   directory: {
     kicker: "Répertoire",
-    title: "Basit ya Forge oyo ezali verified",
+    title: "Basit ya FORGE oyo ezali verified",
     empty: "Répertoire ezali pamba sikoyo",
     emptyDesc: "Linga kozala ya liboso kotinda site na yo.",
     loading: "Répertoire ezali kotangama...",

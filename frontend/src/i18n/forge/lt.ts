@@ -16,7 +16,7 @@ const lt: ForgePartialTranslations = {
     ctaDashboard: "Mano valdymo skydelis"
   },
   stats: {
-    forgePoints: "Forge taškai",
+    forgePoints: "FORGE taškai",
     forgePointsDesc: "Uždirbkite taškų už kiekvieną mainus",
     giveOne: "Duok vieną, gauk vieną",
     giveOneDesc: "Jūs duodate nuorodą – gausite nuorodą atgal",
@@ -29,7 +29,7 @@ const lt: ForgePartialTranslations = {
   },
   directory: {
     kicker: "Katalogas",
-    title: "Patikrintos Forge svetainės",
+    title: "Patikrintos FORGE svetainės",
     empty: "Katalogas kol kas tuščias",
     emptyDesc: "Būkite pirmasis, pateikęs savo svetainę.",
     loading: "Katalogas kraunamas...",

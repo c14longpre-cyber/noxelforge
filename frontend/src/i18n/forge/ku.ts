@@ -16,7 +16,7 @@ const ku: ForgePartialTranslations = {
     ctaDashboard: "داشبۆردەکەم"
   },
   stats: {
-    forgePoints: "خاڵەکانی Forge",
+    forgePoints: "خاڵەکانی FORGE",
     forgePointsDesc: "لە هەر گەڕاندنەوەیەک خاڵ بەدەست بهێنە",
     giveOne: "یەکێک بدە، یەکێک وەربگرە",
     giveOneDesc: "بەکلینکێک دەدەیت، بەکلینکێکی دیکە وەردەگرێت",
@@ -29,7 +29,7 @@ const ku: ForgePartialTranslations = {
   },
   directory: {
     kicker: "دیرەکتۆری",
-    title: "ماڵپەڕە دروستکراوەکانی Forge",
+    title: "ماڵپەڕە دروستکراوەکانی FORGE",
     empty: "دیرەکتۆری ئێستا خاڵییە",
     emptyDesc: "یەکەمین بە کە ماڵپەڕەکەت دەناردەیت.",
     loading: "دیرەکتۆری بارەکەی دەکات...",

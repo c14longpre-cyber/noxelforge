@@ -16,7 +16,7 @@ const nl: ForgePartialTranslations = {
     ctaDashboard: "Mijn Dashboard"
   },
   stats: {
-    forgePoints: "Forge Punten",
+    forgePoints: "FORGE Punten",
     forgePointsDesc: "Verdien punten bij elke uitwisseling",
     giveOne: "Geef één, ontvang één",
     giveOneDesc: "Jij geeft een backlink, jij krijgt er één terug",
@@ -24,12 +24,12 @@ const nl: ForgePartialTranslations = {
     alfredFiltersDesc: "Nul spam, nul generieke inhoud"
   },
   trust: {
-    kicker: "Vertrouwensscore Forge",
+    kicker: "Vertrouwensscore FORGE",
     subtitle: "Elke site ontvangt een score op 100 op basis van 6 kwaliteitssignalen"
   },
   directory: {
     kicker: "Directory",
-    title: "Geverifieerde Forge Sites",
+    title: "Geverifieerde FORGE Sites",
     empty: "De directory is voorlopig leeg",
     emptyDesc: "Wees de eerste om jouw site in te dienen.",
     loading: "Directory laden...",

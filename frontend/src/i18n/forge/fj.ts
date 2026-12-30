@@ -16,7 +16,7 @@ const fj: ForgePartialTranslations = {
     ctaDashboard: "Na nomu Dasibodi"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Rawata na points ena veivolitaki",
     giveOne: "Solia e dua, rawata e dua",
     giveOneDesc: "O solia e dua na backlink, o rawata tale e dua",
@@ -24,12 +24,12 @@ const fj: ForgePartialTranslations = {
     alfredFiltersDesc: "Sega ni spam, sega ni kenacova na inaki"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Ena saiti ivalivaliti e rawata e dua na isau mai 100 e vakatakila mai na 6 na isiga ni kalougata"
   },
   directory: {
     kicker: "Lisi",
-    title: "Na Saiti Forge Vakatorocaki",
+    title: "Na Saiti FORGE Vakatorocaki",
     empty: "Na lisi e cava tiko nikua",
     emptyDesc: "Iko na matai ira ena solomani na nomu saiti.",
     loading: "Toso tiko na lisi...",

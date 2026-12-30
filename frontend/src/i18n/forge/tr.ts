@@ -16,7 +16,7 @@ const tr: ForgePartialTranslations = {
     ctaDashboard: "Kontrol Panelim"
   },
   stats: {
-    forgePoints: "Forge Puanları",
+    forgePoints: "FORGE Puanları",
     forgePointsDesc: "Her değişimde puan kazanın",
     giveOne: "Bir verin, bir alın",
     giveOneDesc: "Bir backlink verirsiniz, bir backlink alırsınız",
@@ -24,12 +24,12 @@ const tr: ForgePartialTranslations = {
     alfredFiltersDesc: "Sıfır spam, sıfır genel içerik"
   },
   trust: {
-    kicker: "Güven Skoru Forge",
+    kicker: "Güven Skoru FORGE",
     subtitle: "Her site, 6 kalite sinyaline göre 100 üzerinden bir puan alır"
   },
   directory: {
     kicker: "Dizin",
-    title: "Doğrulanmış Forge Siteleri",
+    title: "Doğrulanmış FORGE Siteleri",
     empty: "Dizin şu an boş",
     emptyDesc: "Sitenizi ilk gönderen siz olun.",
     loading: "Dizin yükleniyor...",
@@ -75,7 +75,7 @@ const tr: ForgePartialTranslations = {
     infoDesc: "Herhangi bir rozeti sitenizin altbilgisine site genelinde yerleştirin. Alfred her başvuruda altbilginizi tarar. Gümüş %10, Altın %15, Platin %20, Elmas %25."
   },
   cta: {
-    kicker: "Forge'a hazır mısınız?",
+    kicker: "FORGE'a hazır mısınız?",
     title: "NOXEL FORGE'a Katılın",
     subtitle: "Doğrulanmış backlink ağınızı bugün oluşturmaya başlayın."
   }

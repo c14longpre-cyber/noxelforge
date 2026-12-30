@@ -24,7 +24,7 @@ const xh: ForgePartialTranslations = {
     alfredFiltersDesc: "Akukho spam, akukho mxholo ojwayelekileyo"
   },
   trust: {
-    kicker: "Forge yeSikolo soThemba",
+    kicker: "FORGE yeSikolo soThemba",
     subtitle: "Isayithi nganye ifumana amanqaku kuma-100 ngokusekelwe kumazsigns amathandathu omgangatho"
   },
   directory: {

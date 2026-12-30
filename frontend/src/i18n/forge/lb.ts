@@ -16,7 +16,7 @@ const lb: ForgePartialTranslations = {
     ctaDashboard: "Mäin Dashboard"
   },
   stats: {
-    forgePoints: "Forge Punkten",
+    forgePoints: "FORGE Punkten",
     forgePointsDesc: "Verdéng Punkten bei all Austausch",
     giveOne: "Gëff een, kriss een",
     giveOneDesc: "Du gëss e Backlink, du kriss een zréck",
@@ -24,12 +24,12 @@ const lb: ForgePartialTranslations = {
     alfredFiltersDesc: "Null Spam, null generesche Inhalt"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "All Säit kritt eng Bewäertung aus 100 baséiert op 6 Qualitéitssignaler"
   },
   directory: {
     kicker: "Verzeichnis",
-    title: "Verifiéiert Forge Säiten",
+    title: "Verifiéiert FORGE Säiten",
     empty: "D'Verzeichnis ass fir de Moment eidel",
     emptyDesc: "Sidd déi éischt, déi är Säit abschécken.",
     loading: "Verzeichnis gëtt gelueden...",

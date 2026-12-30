@@ -16,7 +16,7 @@ const na: ForgePartialTranslations = {
     ctaDashboard: "Daborod Itɨm"
   },
   stats: {
-    forgePoints: "Poenten Forge",
+    forgePoints: "Poenten FORGE",
     forgePointsDesc: "Kabwir poenten anen wiawi ariri",
     giveOne: "Ania itak, anir itak",
     giveOneDesc: "Eanibi baklinkuia, kabwir itak",
@@ -24,12 +24,12 @@ const na: ForgePartialTranslations = {
     alfredFiltersDesc: "Spam tsuri, nɨnɨ tsuri"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Wab ariri kabwir nɨmɨr anen 100 ibukin sɨnɨ 6 ñan inamaim"
   },
   directory: {
     kicker: "Dairekitore",
-    title: "Wab Forge Ibɨwɨ",
+    title: "Wab FORGE Ibɨwɨ",
     empty: "Dairekitore eoran nɨkɨ",
     emptyDesc: "Eirei wɨn wiawi wab itɨm.",
     loading: "Dairekitore ongɨ...",

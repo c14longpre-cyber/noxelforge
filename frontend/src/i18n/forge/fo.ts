@@ -16,7 +16,7 @@ const fo: ForgePartialTranslations = {
     ctaDashboard: "Mitt stýriborð"
   },
   stats: {
-    forgePoints: "Forge Stig",
+    forgePoints: "FORGE Stig",
     forgePointsDesc: "Vel stig á hvørjum skifti",
     giveOne: "Gev ein, fá ein",
     giveOneDesc: "Tú gevur ein backlink, tú fært ein aftur",
@@ -24,12 +24,12 @@ const fo: ForgePartialTranslations = {
     alfredFiltersDesc: "Einki spam, einki vanligt innihald"
   },
   trust: {
-    kicker: "Tiltrúarstig Forge",
+    kicker: "Tiltrúarstig FORGE",
     subtitle: "Hver síða fær eitt stig upp til 100 grundað á 6 gæðamerki"
   },
   directory: {
     kicker: "Skráseting",
-    title: "Staðfest Forge Síður",
+    title: "Staðfest FORGE Síður",
     empty: "Skrásetingin er tóm um nú",
     emptyDesc: "Ver tann fyrsti at senda inn tína síðu.",
     loading: "Leður skráseting...",

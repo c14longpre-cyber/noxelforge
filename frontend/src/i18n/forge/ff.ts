@@ -16,7 +16,7 @@ const ff: ForgePartialTranslations = {
     ctaDashboard: "Deftere am"
   },
   stats: {
-    forgePoints: "Piiji Forge",
+    forgePoints: "Piiji FORGE",
     forgePointsDesc: "Heɓ piiji to cambital kala",
     giveOne: "Haw go'o, heɓ go'o",
     giveOneDesc: "Nattii backlink go'o, heɓaa go'o",
@@ -29,7 +29,7 @@ const ff: ForgePartialTranslations = {
   },
   directory: {
     kicker: "Limooje",
-    title: "Geɗe Forge Confirtaaɗe",
+    title: "Geɗe FORGE Confirtaaɗe",
     empty: "Limooje ndee feewnitaako jooni",
     emptyDesc: "Ƴam hiisa nattude geɗal maa.",
     loading: "Limooje ndee lodata...",

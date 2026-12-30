@@ -16,7 +16,7 @@ const da: ForgePartialTranslations = {
     ctaDashboard: "Mit Dashboard"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Optjen point ved hver udveksling",
     giveOne: "Giv én, få én",
     giveOneDesc: "Du giver et backlink, du får et tilbage",
@@ -24,12 +24,12 @@ const da: ForgePartialTranslations = {
     alfredFiltersDesc: "Nul spam, nul generisk indhold"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Hvert websted modtager en score ud af 100 baseret på 6 kvalitetssignaler"
   },
   directory: {
     kicker: "Katalog",
-    title: "Verificerede Forge-websteder",
+    title: "Verificerede FORGE-websteder",
     empty: "Kataloget er tomt for nu",
     emptyDesc: "Vær den første til at indsende dit websted.",
     loading: "Indlæser katalog...",

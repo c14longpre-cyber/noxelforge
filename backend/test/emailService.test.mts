@@ -39,13 +39,13 @@ test("without RESEND_API_KEY: one startup warning, sends fail cleanly (false), R
   assert.ok(!stderr.includes("Missing API key"), "no Resend constructor crash");
 });
 
-test("default sender is NOXEL Forge <noreply@noxelseo.com>", () => {
+test("default sender is NOXEL FORGE <noreply@noxelseo.com>", () => {
   const { result } = run({ RESEND_API_KEY: "re_test" });
   assert.equal(result.ok1, true);
-  assert.deepEqual(result.sent[0], { key: "re_test", from: "NOXEL Forge <noreply@noxelseo.com>", to: "a@test" });
+  assert.deepEqual(result.sent[0], { key: "re_test", from: "NOXEL FORGE <noreply@noxelseo.com>", to: "a@test" });
 });
 
 test("EMAIL_FROM overrides the sender", () => {
-  const { result } = run({ RESEND_API_KEY: "re_test", EMAIL_FROM: "NOXEL Forge <hello@noxelforge.com>" });
-  assert.equal(result.sent[0].from, "NOXEL Forge <hello@noxelforge.com>");
+  const { result } = run({ RESEND_API_KEY: "re_test", EMAIL_FROM: "NOXEL FORGE <hello@noxelforge.com>" });
+  assert.equal(result.sent[0].from, "NOXEL FORGE <hello@noxelforge.com>");
 });

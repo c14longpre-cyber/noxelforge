@@ -16,7 +16,7 @@ const et: ForgePartialTranslations = {
     ctaDashboard: "Minu töölaud"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Teeni punkte iga vahetuse eest",
     giveOne: "Anna üks, saa üks",
     giveOneDesc: "Annad tagasilingi, saad tagasilingi",
@@ -24,12 +24,12 @@ const et: ForgePartialTranslations = {
     alfredFiltersDesc: "Null rämpsposti, null üldist sisu"
   },
   trust: {
-    kicker: "Usaldusskoor Forge",
+    kicker: "Usaldusskoor FORGE",
     subtitle: "Iga sait saab 100-pallisel skaalal hinde, mis põhineb 6 kvaliteedisignaalil"
   },
   directory: {
     kicker: "Kataloog",
-    title: "Kontrollitud Forge'i saidid",
+    title: "Kontrollitud FORGE'i saidid",
     empty: "Kataloog on hetkel tühi",
     emptyDesc: "Ole esimene, kes oma saidi esitab.",
     loading: "Laadin kataloogi...",

@@ -16,7 +16,7 @@ const ts: ForgePartialTranslations = {
     ctaDashboard: "Sesheni ya Mina"
   },
   stats: {
-    forgePoints: "Tintlawa ta Forge",
+    forgePoints: "Tintlawa ta FORGE",
     forgePointsDesc: "Hola tintlawa eka ku hlanganisa kun'wana ni kun'wana",
     giveOne: "Nyika yin'we, amukela yin'we",
     giveOneDesc: "U nyika khonekelo, u amukela yin'we ku tlhelela",
@@ -29,7 +29,7 @@ const ts: ForgePartialTranslations = {
   },
   directory: {
     kicker: "Tatelani",
-    title: "Matsalwa ya Forge lawa ya Pfuxiweke",
+    title: "Matsalwa ya FORGE lawa ya Pfuxiweke",
     empty: "Tatelani a yi na nchumu sweswi",
     emptyDesc: "Va wa u rhanga ku nyikela saiti ya wena.",
     loading: "Ku rhwala tatelani...",

@@ -16,7 +16,7 @@ const hy: ForgePartialTranslations = {
     ctaDashboard: "Իմ վահանակը"
   },
   stats: {
-    forgePoints: "Forge կետեր",
+    forgePoints: "FORGE կետեր",
     forgePointsDesc: "Վաստակեք կետեր յուրաքանչյուր փոխանակումից",
     giveOne: "Տուր մեկ, ստացիր մեկ",
     giveOneDesc: "Դուք տալիս եք հետհղում, ստանում եք հետ մեկը",
@@ -29,7 +29,7 @@ const hy: ForgePartialTranslations = {
   },
   directory: {
     kicker: "Տեղեկատու",
-    title: "Հաստատված Forge կայքեր",
+    title: "Հաստատված FORGE կայքեր",
     empty: "Տեղեկատուն առայժм դատարկ է",
     emptyDesc: "Եղեք առաջինը, ով կներկայացնի իր կայքը։",
     loading: "Տեղեկատուն բեռնվում է...",

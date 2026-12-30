@@ -16,7 +16,7 @@ const fi: ForgePartialTranslations = {
     ctaDashboard: "Oma hallintapaneeli"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Ansaitse pisteitä jokaisesta vaihdosta",
     giveOne: "Anna yksi, saa yksi",
     giveOneDesc: "Annat takalinkin, saat takalinkin takaisin",
@@ -29,7 +29,7 @@ const fi: ForgePartialTranslations = {
   },
   directory: {
     kicker: "Hakemisto",
-    title: "Vahvistetut Forge-sivustot",
+    title: "Vahvistetut FORGE-sivustot",
     empty: "Hakemisto on toistaiseksi tyhjä",
     emptyDesc: "Ole ensimmäinen, joka lähettää sivustosi.",
     loading: "Ladataan hakemistoa...",

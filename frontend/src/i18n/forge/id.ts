@@ -16,7 +16,7 @@ const id: ForgePartialTranslations = {
     ctaDashboard: "Dasbor Saya"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Dapatkan poin di setiap pertukaran",
     giveOne: "Beri satu, dapatkan satu",
     giveOneDesc: "Kamu memberi backlink, kamu mendapatkan kembali satu",
@@ -24,12 +24,12 @@ const id: ForgePartialTranslations = {
     alfredFiltersDesc: "Nol spam, nol konten generik"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Setiap situs mendapatkan skor dari 100 berdasarkan 6 sinyal kualitas"
   },
   directory: {
     kicker: "Direktori",
-    title: "Situs Forge Terverifikasi",
+    title: "Situs FORGE Terverifikasi",
     empty: "Direktori masih kosong untuk saat ini",
     emptyDesc: "Jadilah yang pertama mengirimkan situs Anda.",
     loading: "Memuat direktori...",
