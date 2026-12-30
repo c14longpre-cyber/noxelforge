@@ -16,7 +16,7 @@ const ay: ForgePartialTranslations = {
     ctaDashboard: "Nayana Dashboard"
   },
   stats: {
-    forgePoints: "Forge Puntunaka",
+    forgePoints: "FORGE Puntunaka",
     forgePointsDesc: "Sapa aynacharuw puntu lurata",
     giveOne: "Mayni qu, mayni chuymata",
     giveOneDesc: "Mayni backlink qunsta, mayni kutipata",
@@ -24,12 +24,12 @@ const ay: ForgePartialTranslations = {
     alfredFiltersDesc: "Jan spam, jan irnaqawi katutaki"
   },
   trust: {
-    kicker: "Iñnapachana Puntupacha Forge",
+    kicker: "Iñnapachana Puntupacha FORGE",
     subtitle: "Sapa sitiow 100 ukxaru puntu japxiwa 6 aliccha arst'awimpi"
   },
   directory: {
     kicker: "Directorio",
-    title: "Sint'ayata Forge Sitionakapa",
+    title: "Sint'ayata FORGE Sitionakapa",
     empty: "Directoriow kunasa janiw utjkiti kunanaktsti",
     emptyDesc: "Nayarakiw nayraqatax sitiomasti apanipaña.",
     loading: "Directorio kargayasiwa...",

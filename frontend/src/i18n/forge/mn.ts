@@ -16,7 +16,7 @@ const mn: ForgePartialTranslations = {
     ctaDashboard: "Миний хяналтын самбар"
   },
   stats: {
-    forgePoints: "Forge оноо",
+    forgePoints: "FORGE оноо",
     forgePointsDesc: "Солилцол бүрт оноо цуглуул",
     giveOne: "Нэг өг, нэг ав",
     giveOneDesc: "Та буцах холбоос өгвөл нэгийг буцааж авна",
@@ -24,12 +24,12 @@ const mn: ForgePartialTranslations = {
     alfredFiltersDesc: "Спам тэг, ерөнхий контент тэг"
   },
   trust: {
-    kicker: "Итгэлцлийн оноо Forge",
+    kicker: "Итгэлцлийн оноо FORGE",
     subtitle: "Сайт бүр 6 чанарын үзүүлэлт дээр үндэслэн 100-аас оноо авдаг"
   },
   directory: {
     kicker: "Лавлах",
-    title: "Баталгаажсан Forge сайтууд",
+    title: "Баталгаажсан FORGE сайтууд",
     empty: "Лавлах одоохондоо хоосон байна",
     emptyDesc: "Сайтаа хамгийн түрүүнд илгээгч болоорой.",
     loading: "Лавлах ачаалж байна...",
@@ -75,7 +75,7 @@ const mn: ForgePartialTranslations = {
     infoDesc: "Аль нэг тэмдгийг сайтынхаа бүх хуудсанд footer-т байрлуул. Alfred илгээлт бүрт таны footer-ийг сканнердана. Мөнгөн 10%, Алтан 15%, Платин 20%, Алмааз 25%."
   },
   cta: {
-    kicker: "Forge хийхэд бэлэн үү?",
+    kicker: "FORGE хийхэд бэлэн үү?",
     title: "NOXEL FORGE-д нэгдэх",
     subtitle: "Өнөөдөр баталгаажсан буцах холбоосны сүлжээгээ бүтээж эхлээрэй."
   }

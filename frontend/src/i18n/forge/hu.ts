@@ -16,7 +16,7 @@ const hu: ForgePartialTranslations = {
     ctaDashboard: "Irányítópultom"
   },
   stats: {
-    forgePoints: "Forge Pontok",
+    forgePoints: "FORGE Pontok",
     forgePointsDesc: "Pontokat szerzel minden cserével",
     giveOne: "Adj egyet, kapj egyet",
     giveOneDesc: "Adsz egy backlinket, kapsz egyet cserébe",
@@ -24,12 +24,12 @@ const hu: ForgePartialTranslations = {
     alfredFiltersDesc: "Nulla spam, nulla általános tartalom"
   },
   trust: {
-    kicker: "Megbízhatósági Pontszám Forge",
+    kicker: "Megbízhatósági Pontszám FORGE",
     subtitle: "Minden oldal 100-ból kap pontszámot 6 minőségi jelzés alapján"
   },
   directory: {
     kicker: "Könyvtár",
-    title: "Ellenőrzött Forge Oldalak",
+    title: "Ellenőrzött FORGE Oldalak",
     empty: "A könyvtár egyelőre üres",
     emptyDesc: "Légy az első, aki beküldi az oldalát.",
     loading: "Könyvtár betöltése...",

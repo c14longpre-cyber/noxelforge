@@ -16,7 +16,7 @@ const mi: ForgePartialTranslations = {
     ctaDashboard: "Taku Papatohu"
   },
   stats: {
-    forgePoints: "Ngā Tohu Forge",
+    forgePoints: "Ngā Tohu FORGE",
     forgePointsDesc: "Whiwhi tohu i ia whakawhitinga",
     giveOne: "Homai kotahi, whiwhi kotahi",
     giveOneDesc: "Ka homai koe i tētahi hononga, ka whiwhi koe i tētahi anō",
@@ -24,12 +24,12 @@ const mi: ForgePartialTranslations = {
     alfredFiltersDesc: "Kore tūkino, kore ihirangi noa"
   },
   trust: {
-    kicker: "Tohu Whakapono Forge",
+    kicker: "Tohu Whakapono FORGE",
     subtitle: "Ka whiwhi ia pae i tētahi kaute o raro i te 100 i runga i ngā tohu kounga e 6"
   },
   directory: {
     kicker: "Rārangi Ingoa",
-    title: "Ngā Pae Forge Kua Tirohia",
+    title: "Ngā Pae FORGE Kua Tirohia",
     empty: "Kei te kau te rārangi ingoa i tēnei wā",
     emptyDesc: "Ko koe te mea tuatahi ki te tuku i tō pae.",
     loading: "Kei te uta te rārangi ingoa...",

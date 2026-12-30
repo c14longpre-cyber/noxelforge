@@ -27,13 +27,13 @@ export async function registerMembre(req: Request, res: Response): Promise<void>
   if (!domaine) { res.status(400).json({ error: 'Adresse du site invalide (un nom de domaine est requis).' }); return; }
   if (await domainePrisParAutre(domaine, userId)) { res.status(409).json({ error: `Le domaine ${domaine} est déjà vérifié par un autre membre.` }); return; }
   const existant = must(await supabase.from('forge_members').select('id').eq('user_id', userId).maybeSingle(), 'forge_members select');
-  if (existant) { res.status(409).json({ error: 'Tu es déjà membre de NOXEL Forge.' }); return; }
+  if (existant) { res.status(409).json({ error: 'Tu es déjà membre de NOXEL FORGE.' }); return; }
   const { data: membre, error } = await supabase.from('forge_members').insert({ user_id: userId, tier_abonnement, url_site, domaine, niche, badge_installe: false, scan_complete: false, statut: 'actif' }).select().single();
   if (error || !membre) { console.error('[registerMembre] Supabase insert error:', error); res.status(500).json({ error: 'Erreur inscription.' }); return; }
   // The member is already created: a points failure is logged, not turned into a 500 (a retry would get 409)
   const { error: pointsError } = await supabase.from('forge_points').insert({ user_id: userId, solde: 0, total_gagne: 0, total_depense: 0 });
   if (pointsError) console.error('[registerMembre] Points insert error:', pointsError);
-  res.status(201).json({ ok: true, membre, message: 'Bienvenue dans NOXEL Forge! 🔥' });
+  res.status(201).json({ ok: true, membre, message: 'Bienvenue dans NOXEL FORGE! 🔥' });
 }
 export async function getMonStatut(req: Request, res: Response): Promise<void> {
   const supabase = getSupabase();
@@ -55,7 +55,7 @@ export async function getMonStatut(req: Request, res: Response): Promise<void> {
   const domaine = membre.domaine ?? normaliserDomaine(membre.url_site);
   const domaineVerifie = !!membre.domaine_verifie_at;
   const etapes = flux === 'bloque' ? [...etapesManquantes] : [];
-  if (!domaineVerifie) etapes.unshift('Prouve que tu possèdes ton site (domaine) pour apparaître dans Forge');
+  if (!domaineVerifie) etapes.unshift('Prouve que tu possèdes ton site (domaine) pour apparaître dans FORGE');
   res.json({ membre, domaine_verification: domaine ? { domaine, verifie: domaineVerifie, verifie_at: membre.domaine_verifie_at ?? null, jeton: jetonDomaine(userId, domaine), instructions: instructions(domaine, jetonDomaine(userId, domaine)) } : null, est_admin: estAdmin((req as any).user?.email), trust_score: t.data ?? null, points: p.data ?? { solde: 0 }, badge: b.data ?? null, flux_actuel: flux, age_compte_days: ageCompteDays, etapes_manquantes: etapes, rappels: rappelsMembre(membre) });
 }
 export async function verifierMonBadge(req: Request, res: Response): Promise<void> {

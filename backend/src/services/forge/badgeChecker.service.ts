@@ -67,7 +67,7 @@ export async function traiterVerificationBadge(userId: string, urlSite: string):
       // cron left forge_members.statut at 'suspendu' while forge_badges said 'verifie'.
       must(await supabase.from('forge_members').update({ statut: 'actif', updated_at: maintenant.toISOString() }).eq('user_id', userId), 'forge_members reactivate');
       must(await supabase.from('forge_submissions').update({ backlink_noxel_actif: true, updated_at: maintenant.toISOString() }).eq('user_id', userId).eq('statut', 'approuve'), 'forge_submissions reactivate');
-      return { present: true, statut: 'verifie', message: 'Badge réinstallé. Compte Forge réactivé! 🔥' };
+      return { present: true, statut: 'verifie', message: 'Badge réinstallé. Compte FORGE réactivé! 🔥' };
     }
     return { present: true, statut: 'verifie', message: 'Badge NOXEL détecté et vérifié.' };
   }
@@ -96,7 +96,7 @@ export async function traiterVerificationBadge(userId: string, urlSite: string):
       }, { onConflict: 'user_id' }), 'forge_badges upsert');
       must(await supabase.from('forge_members').update({ badge_installe: false, statut: 'suspendu', updated_at: maintenant.toISOString() }).eq('user_id', userId), 'forge_members update');
       must(await supabase.from('forge_submissions').update({ backlink_noxel_actif: false, updated_at: maintenant.toISOString() }).eq('user_id', userId).eq('backlink_noxel_actif', true), 'forge_submissions update');
-      return { present: false, statut: 'suspendu', message: 'Compte Forge suspendu — badge non réinstallé dans les délais.' };
+      return { present: false, statut: 'suspendu', message: 'Compte FORGE suspendu — badge non réinstallé dans les délais.' };
     }
     return { present: false, statut: 'grace', message: `Badge toujours absent. Période de grâce expire le ${graceExpire.toLocaleDateString('fr-CA')}.` };
   }
@@ -112,5 +112,5 @@ export async function reactiverMembre(userId: string, urlSite: string): Promise<
   must(await supabase.from('forge_badges').update({ badge_present: true, derniere_verification: maintenant.toISOString(), grace_expire_at: null, tentatives_echec: 0, statut: 'verifie', updated_at: maintenant.toISOString() }).eq('user_id', userId), 'forge_badges update');
   must(await supabase.from('forge_members').update({ badge_installe: true, statut: 'actif', updated_at: maintenant.toISOString() }).eq('user_id', userId), 'forge_members update');
   must(await supabase.from('forge_submissions').update({ backlink_noxel_actif: true, updated_at: maintenant.toISOString() }).eq('user_id', userId).eq('statut', 'approuve'), 'forge_submissions update');
-  return { present: true, statut: 'verifie', message: 'Badge réinstallé. Compte Forge réactivé! 🔥' };
+  return { present: true, statut: 'verifie', message: 'Badge réinstallé. Compte FORGE réactivé! 🔥' };
 }

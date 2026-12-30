@@ -16,7 +16,7 @@ const my: ForgePartialTranslations = {
     ctaDashboard: "ကျွန်ုပ်၏ ဒက်ရှ်ဘုတ်"
   },
   stats: {
-    forgePoints: "Forge အမှတ်များ",
+    forgePoints: "FORGE အမှတ်များ",
     forgePointsDesc: "လဲလှယ်မှုတိုင်းတွင် အမှတ်များ ရရှိပါ",
     giveOne: "တစ်ခုပေး၊ တစ်ခုရ",
     giveOneDesc: "ဘက်လင့်ခ်တစ်ခု ပေးလိုက်သည်နှင့် တစ်ခု ပြန်ရမည်",
@@ -24,12 +24,12 @@ const my: ForgePartialTranslations = {
     alfredFiltersDesc: "spam သုညနှင့် အများသုံးအကြောင်းအရာ သုည"
   },
   trust: {
-    kicker: "ယုံကြည်မှု ရမှတ် Forge",
+    kicker: "ယုံကြည်မှု ရမှတ် FORGE",
     subtitle: "ဆိုဒ်တိုင်းသည် အရည်အသွေး အချက် ၆ ချက်အပေါ်အခြေခံ၍ ၁၀၀ အနက် ရမှတ်တစ်ခု ရရှိသည်"
   },
   directory: {
     kicker: "လမ်းညွှန်",
-    title: "အတည်ပြုထားသော Forge ဆိုဒ်များ",
+    title: "အတည်ပြုထားသော FORGE ဆိုဒ်များ",
     empty: "လမ်းညွှန်သည် ယခုအခါ ဗလာဖြစ်နေသည်",
     emptyDesc: "သင်၏ဆိုဒ်ကို ပထမဆုံး တင်သွင်းသူ ဖြစ်လိုက်ပါ။",
     loading: "လမ်းညွှန် ဖွင့်နေသည်...",

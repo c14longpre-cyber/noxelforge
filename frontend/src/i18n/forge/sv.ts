@@ -16,7 +16,7 @@ const sv: ForgePartialTranslations = {
     ctaDashboard: "Min instrumentpanel"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Tjäna poäng på varje utbyte",
     giveOne: "Ge en, få en",
     giveOneDesc: "Du ger en bakåtlänk, du får en tillbaka",
@@ -24,12 +24,12 @@ const sv: ForgePartialTranslations = {
     alfredFiltersDesc: "Noll spam, noll generiskt innehåll"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Varje sajt får ett poäng av 100 baserat på 6 kvalitetssignaler"
   },
   directory: {
     kicker: "Katalog",
-    title: "Verifierade Forge-sajter",
+    title: "Verifierade FORGE-sajter",
     empty: "Katalogen är tom för tillfället",
     emptyDesc: "Bli den första att skicka in din sajt.",
     loading: "Laddar katalog...",

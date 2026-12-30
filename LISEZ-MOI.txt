@@ -58,7 +58,7 @@ l'annuaire filtré existant.
 
 POUR TESTER :
 -------------
-Il te faut au moins 2-3 membres Forge actifs (badge_installe = true,
+Il te faut au moins 2-3 membres FORGE actifs (badge_installe = true,
 statut = 'actif') dans Supabase pour voir des résultats — sinon la
 section reste vide silencieusement (comportement normal, pas un bug).
 

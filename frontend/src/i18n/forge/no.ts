@@ -16,7 +16,7 @@ const no: ForgePartialTranslations = {
     ctaDashboard: "Min oversikt"
   },
   stats: {
-    forgePoints: "Forge-poeng",
+    forgePoints: "FORGE-poeng",
     forgePointsDesc: "Tjen poeng ved hver utveksling",
     giveOne: "Gi én, få én",
     giveOneDesc: "Du gir en backlenkk, du får én tilbake",
@@ -29,7 +29,7 @@ const no: ForgePartialTranslations = {
   },
   directory: {
     kicker: "Katalog",
-    title: "Verifiserte Forge-nettsteder",
+    title: "Verifiserte FORGE-nettsteder",
     empty: "Katalogen er tom foreløpig",
     emptyDesc: "Vær den første til å sende inn nettstedet ditt.",
     loading: "Laster katalog...",

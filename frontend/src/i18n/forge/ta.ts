@@ -16,7 +16,7 @@ const ta: ForgePartialTranslations = {
     ctaDashboard: "என் டாஷ்போர்டு"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "ஒவ்வொரு பரிமாற்றத்திலும் புள்ளிகள் சம்பாதியுங்கள்",
     giveOne: "ஒன்று கொடு, ஒன்று பெறு",
     giveOneDesc: "நீங்கள் ஒரு பின்னிணைப்பு கொடுக்கிறீர்கள், ஒன்று திரும்பப் பெறுகிறீர்கள்",
@@ -24,12 +24,12 @@ const ta: ForgePartialTranslations = {
     alfredFiltersDesc: "பூஜ்ஜிய ஸ்பேம், பூஜ்ஜிய பொதுவான உள்ளடக்கம்"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "ஒவ்வொரு தளமும் 6 தர சமிக்ஞைகளின் அடிப்படையில் 100 இல் மதிப்பெண் பெறுகிறது"
   },
   directory: {
     kicker: "அடைவு",
-    title: "சரிபார்க்கப்பட்ட Forge தளங்கள்",
+    title: "சரிபார்க்கப்பட்ட FORGE தளங்கள்",
     empty: "அடைவு இப்போது காலியாக உள்ளது",
     emptyDesc: "உங்கள் தளத்தை முதலில் சமர்ப்பிக்கவும்.",
     loading: "அடைவு ஏற்றுகிறது...",

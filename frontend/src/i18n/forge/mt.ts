@@ -16,7 +16,7 @@ const mt: ForgePartialTranslations = {
     ctaDashboard: "Id-Dashboard tiegħi"
   },
   stats: {
-    forgePoints: "Punti Forge",
+    forgePoints: "Punti FORGE",
     forgePointsDesc: "Aqla' punti fuq kull skambju",
     giveOne: "Agħti wieħed, ħu wieħed",
     giveOneDesc: "Tagħti backlink, tirċievi wieħed lura",
@@ -24,12 +24,12 @@ const mt: ForgePartialTranslations = {
     alfredFiltersDesc: "Żero spam, żero kontenut ġeneriku"
   },
   trust: {
-    kicker: "Forge tal-Puntegġ ta' Fiduċja",
+    kicker: "FORGE tal-Puntegġ ta' Fiduċja",
     subtitle: "Kull sit jirċievi puntegġ minn 100 ibbażat fuq 6 sinjali ta' kwalità"
   },
   directory: {
     kicker: "Direttorju",
-    title: "Siti Forge Verifikati",
+    title: "Siti FORGE Verifikati",
     empty: "Id-direttorju huwa vojt għalissa",
     emptyDesc: "Kun l-ewwel wieħed li tibgħat is-sit tiegħek.",
     loading: "Qed jitgħabba d-direttorju...",

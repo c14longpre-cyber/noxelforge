@@ -16,7 +16,7 @@ const ve: ForgePartialTranslations = {
     ctaDashboard: "Dashibodi yanga"
   },
   stats: {
-    forgePoints: "Poḓo dza Forge",
+    forgePoints: "Poḓo dza FORGE",
     forgePointsDesc: "Wana poḓo kha kubvhangana nga kunwe na kunwe",
     giveOne: "Ipa ṱhanu, wana ṱhanu",
     giveOneDesc: "U ipa backlink, u wana yone fhedzi",
@@ -29,7 +29,7 @@ const ve: ForgePartialTranslations = {
   },
   directory: {
     kicker: "Rejisite",
-    title: "Zwivhanda zwa Forge Zwo Khwinifhadzwaho",
+    title: "Zwivhanda zwa FORGE Zwo Khwinifhadzwaho",
     empty: "Rejisite a i na nḓivho zwino",
     emptyDesc: "Vha wo ṱangana u tumiša saiti yavho.",
     loading: "Hu khou lodwa rejisite...",

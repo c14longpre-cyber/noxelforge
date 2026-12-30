@@ -16,7 +16,7 @@ const lu: ForgePartialTranslations = {
     ctaDashboard: "Dashibodi yangu"
   },
   stats: {
-    forgePoints: "Pointe za Forge",
+    forgePoints: "Pointe za FORGE",
     forgePointsDesc: "Pata pointe kwa kila ubadilishano",
     giveOne: "Toa kimoja, pata kimoja",
     giveOneDesc: "Unatoa kiungo, unapata kimoja kurudi",
@@ -24,12 +24,12 @@ const lu: ForgePartialTranslations = {
     alfredFiltersDesc: "Hapana taka, hapana maudhui ya kawaida"
   },
   trust: {
-    kicker: "Alama ya Uaminifu wa Forge",
+    kicker: "Alama ya Uaminifu wa FORGE",
     subtitle: "Kila tovuti inapata alama kati ya 100 kulingana na ishara 6 za ubora"
   },
   directory: {
     kicker: "Saraka",
-    title: "Tovuti za Forge Zilizothibitishwa",
+    title: "Tovuti za FORGE Zilizothibitishwa",
     empty: "Saraka iko tupu kwa sasa",
     emptyDesc: "Kuwa wa kwanza kutuma tovuti yako.",
     loading: "Inapakia saraka...",

@@ -148,7 +148,7 @@ export default function ForgeDashboard() {
           )}
         </div>
         {joinError && <div style={{ color: 'var(--danger)', fontSize: 13 }}>{joinError}</div>}
-        <HudButton action="continue" compact label={tr('Join Forge', 'Rejoindre FORGE')} busy={joining} busyLabel={tr('Joining...', 'Inscription…')} onClick={handleJoin} />
+        <HudButton action="continue" compact label={tr('Join FORGE', 'Rejoindre FORGE')} busy={joining} busyLabel={tr('Joining...', 'Inscription…')} onClick={handleJoin} />
       </div>
     </div>
   );
@@ -177,7 +177,7 @@ export default function ForgeDashboard() {
           <div className="nx-card" style={{ marginBottom: 24, borderColor: 'rgba(168,85,247,0.35)', background: 'rgba(168,85,247,0.06)' }}>
             <div style={{ fontWeight: 800, marginBottom: 6, fontSize: 14 }}>🔐 {tr('Prove you own', 'Prouvez que vous possédez')} {statut.domaine_verification.domaine}</div>
             <div style={{ color: 'var(--muted)', fontSize: 13, marginBottom: 12 }}>
-              {tr("Your site appears in Forge (matchmaking, directory, public Trust Score, exchanges) once its ownership is proven. Use any one of these:", "Votre site apparaît dans FORGE (jumelage, répertoire, Trust Score public, échanges) une fois sa propriété prouvée. Utilisez l'une de ces méthodes :")}
+              {tr("Your site appears in FORGE (matchmaking, directory, public Trust Score, exchanges) once its ownership is proven. Use any one of these:", "Votre site apparaît dans FORGE (jumelage, répertoire, Trust Score public, échanges) une fois sa propriété prouvée. Utilisez l'une de ces méthodes :")}
             </div>
             <div style={{ fontSize: 12, color: 'var(--muted)', marginBottom: 4 }}>{tr("1. Add this tag inside the &lt;head&gt; of your home page", "1. Ajoutez cette balise dans le &lt;head&gt; de votre page d'accueil")}</div>
             <code style={{ display: 'block', fontSize: 12, padding: '8px 10px', borderRadius: 8, background: 'rgba(255,255,255,0.05)', marginBottom: 10, wordBreak: 'break-all' }}>{statut.domaine_verification.instructions.meta}</code>
@@ -225,7 +225,7 @@ export default function ForgeDashboard() {
           </div>
 
           <div className="nx-card">
-            <div className="nx-kicker" style={{ marginBottom: 8 }}>{tr("Forge Points", "Points Forge")}</div>
+            <div className="nx-kicker" style={{ marginBottom: 8 }}>{tr("FORGE Points", "Points FORGE")}</div>
             <div style={{ fontSize: 40, fontWeight: 900, color: 'var(--g)', lineHeight: 1 }}>{points?.solde ?? 0}</div>
             <div style={{ fontSize: 12, color: 'var(--muted)', marginTop: 2 }}>{tr("pts available", "pts disponibles")}</div>
             <div style={{ marginTop: 10, fontSize: 11, color: 'var(--soft)' }}>{tr('Total earned:', 'Total gagné :')} {points?.total_gagne ?? 0} pts</div>
@@ -253,7 +253,7 @@ export default function ForgeDashboard() {
 
         {showScore && trust_score && (
           <div className="nx-card" style={{ marginBottom: 24 }}>
-            <div className="nx-kicker" style={{ marginBottom: 16 }}>{tr("Trust Score Forge™ — Detail", "Trust Score Forge™ — détail")}</div>
+            <div className="nx-kicker" style={{ marginBottom: 16 }}>{tr("Trust Score FORGE™ — Detail", "Trust Score FORGE™ — détail")}</div>
             <div className="nx-grid nx-grid--3">
               {[
                 { label: tr('Technical', 'Technique'),  val: trust_score.signal_technique,  max: 25 },

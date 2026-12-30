@@ -16,7 +16,7 @@ const st: ForgePartialTranslations = {
     ctaDashboard: "Setafolwana sa Ka"
   },
   stats: {
-    forgePoints: "Lintlha tsa Forge",
+    forgePoints: "Lintlha tsa FORGE",
     forgePointsDesc: "Fumana lintlha ho phetiso e nngwe le e nngwe",
     giveOne: "Fa e le nngwe, fumana e le nngwe",
     giveOneDesc: "O fa backlink e le nngwe, o fumana e le nngwe",
@@ -29,7 +29,7 @@ const st: ForgePartialTranslations = {
   },
   directory: {
     kicker: "Bukana",
-    title: "Lisaete tse Netefatsweng tsa Forge",
+    title: "Lisaete tse Netefatsweng tsa FORGE",
     empty: "Bukana ha e na letho hona joale",
     emptyDesc: "Ba ea pele ho romela saete ea hao.",
     loading: "E laola bukana...",

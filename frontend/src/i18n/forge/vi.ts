@@ -16,7 +16,7 @@ const vi: ForgePartialTranslations = {
     ctaDashboard: "Bảng điều khiển của tôi"
   },
   stats: {
-    forgePoints: "Điểm Forge",
+    forgePoints: "Điểm FORGE",
     forgePointsDesc: "Kiếm điểm với mỗi lần trao đổi",
     giveOne: "Cho một, nhận một",
     giveOneDesc: "Bạn cho một backlink, bạn nhận lại một backlink",
@@ -24,12 +24,12 @@ const vi: ForgePartialTranslations = {
     alfredFiltersDesc: "Không spam, không nội dung chung chung"
   },
   trust: {
-    kicker: "Điểm Tin Cậy Forge",
+    kicker: "Điểm Tin Cậy FORGE",
     subtitle: "Mỗi trang web nhận được điểm trên 100 dựa trên 6 tín hiệu chất lượng"
   },
   directory: {
     kicker: "Thư mục",
-    title: "Các trang Forge đã được xác minh",
+    title: "Các trang FORGE đã được xác minh",
     empty: "Thư mục hiện đang trống",
     emptyDesc: "Hãy là người đầu tiên gửi trang web của bạn.",
     loading: "Đang tải thư mục...",

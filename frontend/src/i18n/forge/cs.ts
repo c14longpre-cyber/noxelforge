@@ -16,7 +16,7 @@ const cs: ForgePartialTranslations = {
     ctaDashboard: "Můj přehled"
   },
   stats: {
-    forgePoints: "Forge Body",
+    forgePoints: "FORGE Body",
     forgePointsDesc: "Získávejte body za každou výměnu",
     giveOne: "Dáš jeden, dostaneš jeden",
     giveOneDesc: "Poskytneš zpětný odkaz a dostaneš jeden zpět",
@@ -24,12 +24,12 @@ const cs: ForgePartialTranslations = {
     alfredFiltersDesc: "Nulový spam, žádný generický obsah"
   },
   trust: {
-    kicker: "Skóre důvěryhodnosti Forge",
+    kicker: "Skóre důvěryhodnosti FORGE",
     subtitle: "Každý web obdrží skóre ze 100 bodů na základě 6 signálů kvality"
   },
   directory: {
     kicker: "Adresář",
-    title: "Ověřené weby Forge",
+    title: "Ověřené weby FORGE",
     empty: "Adresář je zatím prázdný",
     emptyDesc: "Buďte první, kdo přidá svůj web.",
     loading: "Načítání adresáře...",

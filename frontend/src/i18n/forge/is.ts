@@ -16,7 +16,7 @@ const is: ForgePartialTranslations = {
     ctaDashboard: "Mitt stjórnborð"
   },
   stats: {
-    forgePoints: "Forge stig",
+    forgePoints: "FORGE stig",
     forgePointsDesc: "Þjónaðu stigum við hvert skipti",
     giveOne: "Gefðu einn, fáðu einn",
     giveOneDesc: "Þú gefur baktengl, þú færð einn til baka",
@@ -24,12 +24,12 @@ const is: ForgePartialTranslations = {
     alfredFiltersDesc: "Ekkert ruslpóstur, ekkert almennt efni"
   },
   trust: {
-    kicker: "Traustskor Forge",
+    kicker: "Traustskor FORGE",
     subtitle: "Sérhver síða fær skor upp úr 100 byggt á 6 gæðamerkjum"
   },
   directory: {
     kicker: "Skráasafn",
-    title: "Staðfestar Forge síður",
+    title: "Staðfestar FORGE síður",
     empty: "Skráasafnið er tómt að svo stöddu",
     emptyDesc: "Vertu fyrstur til að senda inn síðuna þína.",
     loading: "Hleður skráasafni...",

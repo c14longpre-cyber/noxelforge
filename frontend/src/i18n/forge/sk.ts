@@ -16,7 +16,7 @@ const sk: ForgePartialTranslations = {
     ctaDashboard: "Môj prehľad"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Získavajte body za každú výmenu",
     giveOne: "Daj jeden, dostaneš jeden",
     giveOneDesc: "Dáte spätný odkaz, dostanete jeden späť",
@@ -24,12 +24,12 @@ const sk: ForgePartialTranslations = {
     alfredFiltersDesc: "Nula spamu, nula generického obsahu"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Každá stránka dostane skóre zo 100 bodov na základe 6 signálov kvality"
   },
   directory: {
     kicker: "Adresár",
-    title: "Overené Forge stránky",
+    title: "Overené FORGE stránky",
     empty: "Adresár je zatiaľ prázdny",
     emptyDesc: "Buďte prvý, kto odošle svoju stránku.",
     loading: "Načítavam adresár...",

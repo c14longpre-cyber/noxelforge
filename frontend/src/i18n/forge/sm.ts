@@ -16,7 +16,7 @@ const sm: ForgePartialTranslations = {
     ctaDashboard: "Lo'u Fa'atonu"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Maua ni poeniti i fesuia'iga uma",
     giveOne: "Tu'u se tasi, maua se tasi",
     giveOneDesc: "E te tu'u se backlink, e te maua se tasi toe",
@@ -29,7 +29,7 @@ const sm: ForgePartialTranslations = {
   },
   directory: {
     kicker: "Fa'aupuga",
-    title: "Saite Forge Fa'amaonia",
+    title: "Saite FORGE Fa'amaonia",
     empty: "E gaogao le fa'aupuga i le taimi nei",
     emptyDesc: "Ia e muamua tu'uina atu lau saite.",
     loading: "Fa'atau fa'aupuga...",

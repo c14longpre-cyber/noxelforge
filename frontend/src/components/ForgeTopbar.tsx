@@ -133,7 +133,7 @@ export default function ForgeTopbar({ active }: { active: ForgeSection }) {
                   <div className="nx-menu__mail">{user?.email}</div>
                 </div>
                 <Link role="menuitem" to="/forge/dashboard" className="nx-menu__item" onClick={() => setUserOpen(false)}>{t.nav.dashboard}</Link>
-                <Link role="menuitem" to="/forge/points" className="nx-menu__item" onClick={() => setUserOpen(false)}>Forge Points</Link>
+                <Link role="menuitem" to="/forge/points" className="nx-menu__item" onClick={() => setUserOpen(false)}>FORGE Points</Link>
                 {tier && tier !== 'bronze' && (
                   <button role="menuitem" type="button" className="nx-menu__item" onClick={() => { setUserOpen(false); gererAbonnement(); }}>Manage subscription</button>
                 )}

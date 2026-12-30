@@ -39,7 +39,7 @@ app.use(express.urlencoded({ extended: true }));
 
 app.get("/health", (_req, res) => {
   const now = new Date();
-  res.json({ status: "ok", service: "NOXEL Forge Backend", timestamp: now.toISOString() });
+  res.json({ status: "ok", service: "NOXEL FORGE Backend", timestamp: now.toISOString() });
 });
 
 
@@ -69,6 +69,6 @@ initAuthCleanupCron();
 initForgeOffresCron();
 initForgeExchangeCron();
 
-app.listen(PORT, () => console.log("NOXEL Forge Backend - Port " + PORT));
+app.listen(PORT, () => console.log("NOXEL FORGE Backend - Port " + PORT));
 
 export default app;

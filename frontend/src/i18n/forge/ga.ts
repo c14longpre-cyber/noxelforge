@@ -16,7 +16,7 @@ const ga: ForgePartialTranslations = {
     ctaDashboard: "Mo Dheais"
   },
   stats: {
-    forgePoints: "Pointí Forge",
+    forgePoints: "Pointí FORGE",
     forgePointsDesc: "Tuill pointí ar gach malartú",
     giveOne: "Tabhair ceann, faigh ceann",
     giveOneDesc: "Tugann tú nasc cúil, faigheann tú ceann ar ais",
@@ -24,12 +24,12 @@ const ga: ForgePartialTranslations = {
     alfredFiltersDesc: "Gan spam, gan ábhar ginearálta"
   },
   trust: {
-    kicker: "Scór Muiníne Forge",
+    kicker: "Scór Muiníne FORGE",
     subtitle: "Faigheann gach suíomh scór as 100 bunaithe ar 6 chomhartha cáilíochta"
   },
   directory: {
     kicker: "Eolaire",
-    title: "Suíomhanna Forge Fíoraithe",
+    title: "Suíomhanna FORGE Fíoraithe",
     empty: "Tá an t-eolaire folamh faoi láthair",
     emptyDesc: "Bí ar an gcéad duine do shuíomh a chur isteach.",
     loading: "Eolaire á lódáil...",

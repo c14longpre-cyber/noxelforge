@@ -16,7 +16,7 @@ const be: ForgePartialTranslations = {
     ctaDashboard: "Мая панэль"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Зарабляйце балы за кожны абмен",
     giveOne: "Дайце адзін, атрымайце адзін",
     giveOneDesc: "Вы даяце бэклінк — вы атрымліваеце яго назад",
@@ -29,7 +29,7 @@ const be: ForgePartialTranslations = {
   },
   directory: {
     kicker: "Каталог",
-    title: "Верыфікаваныя сайты Forge",
+    title: "Верыфікаваныя сайты FORGE",
     empty: "Каталог пакуль пусты",
     emptyDesc: "Будзьце першым, хто дадасць свой сайт.",
     loading: "Загрузка каталога...",

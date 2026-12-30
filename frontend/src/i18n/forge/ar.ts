@@ -16,7 +16,7 @@ const ar: ForgePartialTranslations = {
     ctaDashboard: "لوحة التحكم الخاصة بي"
   },
   stats: {
-    forgePoints: "نقاط Forge",
+    forgePoints: "نقاط FORGE",
     forgePointsDesc: "اكسب نقاطاً في كل تبادل",
     giveOne: "أعطِ واحدة، واحصل على واحدة",
     giveOneDesc: "تمنح رابطاً خلفياً، وتحصل على رابط في المقابل",
@@ -24,12 +24,12 @@ const ar: ForgePartialTranslations = {
     alfredFiltersDesc: "لا بريد عشوائي، لا محتوى عام"
   },
   trust: {
-    kicker: "مقياس الثقة Forge",
+    kicker: "مقياس الثقة FORGE",
     subtitle: "كل موقع يحصل على نقاط من 100 بناءً على 6 معايير جودة"
   },
   directory: {
     kicker: "الدليل",
-    title: "مواقع Forge الموثقة",
+    title: "مواقع FORGE الموثقة",
     empty: "الدليل فارغ في الوقت الحالي",
     emptyDesc: "كن أول من يرسل موقعه.",
     loading: "جاري تحميل الدليل...",

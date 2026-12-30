@@ -16,7 +16,7 @@ const kk: ForgePartialTranslations = {
     ctaDashboard: "Менің басқару тақтам"
   },
   stats: {
-    forgePoints: "Forge ұпайлары",
+    forgePoints: "FORGE ұпайлары",
     forgePointsDesc: "Әр алмасуда ұпай жинаңыз",
     giveOne: "Біреуін беріңіз, біреуін алыңыз",
     giveOneDesc: "Сіз кері сілтеме бересіз, бір кері сілтеме аласыз",
@@ -29,7 +29,7 @@ const kk: ForgePartialTranslations = {
   },
   directory: {
     kicker: "Каталог",
-    title: "Тексерілген Forge сайттары",
+    title: "Тексерілген FORGE сайттары",
     empty: "Каталог әзірше бос",
     emptyDesc: "Сайтыңызды бірінші болып жіберіңіз.",
     loading: "Каталог жүктелуде...",

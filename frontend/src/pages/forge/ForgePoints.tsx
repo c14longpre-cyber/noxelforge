@@ -9,7 +9,7 @@ const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:3001';
 const REWARDS = [
   { pts:100, label:'Extra NOXEL SEO scan', icon:'🔍' },
   { pts:200, label:'Premium PDF report', icon:'📄' },
-  { pts:300, label:'Exclusive Forge Badge', icon:'🏆' },
+  { pts:300, label:'Exclusive FORGE Badge', icon:'🏆' },
   { pts:500, label:'Diamond partner access', icon:'💎' },
 ];
 
@@ -51,7 +51,7 @@ export default function ForgePoints() {
             <div className="nx-card" style={{ textAlign: 'center', padding: '48px 32px', marginBottom: 24, borderColor: 'var(--g-border)', background: 'var(--g-dim)' }}>
               <div className="nx-kicker" style={{ marginBottom: 12 }}>Available balance</div>
               <div style={{ fontSize: 72, fontWeight: 900, color: 'var(--g)', lineHeight: 1, marginBottom: 8 }}>{points?.solde ?? 0}</div>
-              <div style={{ fontSize: 16, color: 'var(--muted)', marginBottom: 28 }}>Forge Points</div>
+              <div style={{ fontSize: 16, color: 'var(--muted)', marginBottom: 28 }}>FORGE Points</div>
               <div style={{ display: 'flex', gap: 48, justifyContent: 'center', flexWrap: 'wrap' }}>
                 <div style={{ textAlign: 'center' }}>
                   <div style={{ fontSize: 24, fontWeight: 900, color: 'var(--ok)' }}>{points?.total_gagne ?? 0}</div>

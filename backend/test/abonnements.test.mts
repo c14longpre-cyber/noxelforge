@@ -55,10 +55,10 @@ test("the 14-day refund is once per customer", async () => {
   assert.equal(await remb.remboursementDejaUtilise("cus_2", "sub_9"), false);
 });
 
-test("the Forge webhook only acts on Forge objects when the Stripe account is shared with NOXEL SEO / SPECTRA", () => {
+test("the FORGE webhook only acts on FORGE objects when the Stripe account is shared with NOXEL SEO / SPECTRA", () => {
   // Checkout sessions
   assert.equal(svc.sessionForge({ product: "forge", userId: "u", tier: "gold" }), true);
-  assert.equal(svc.sessionForge({ userId: "u", tier: "gold", billing: "monthly", badgeInstalle: "false" }), true, "former Forge checkout");
+  assert.equal(svc.sessionForge({ userId: "u", tier: "gold", billing: "monthly", badgeInstalle: "false" }), true, "former FORGE checkout");
   assert.equal(svc.sessionForge({ tier: "gold", userId: "u" }), false, "NOXEL SEO checkout");
   assert.equal(svc.sessionForge({ product: "spectra", spectraUserId: "u", spectraTier: "gold" }), false, "NOXEL SPECTRA checkout");
   // Subscriptions: never a Forge plan, an immediate cancellation or a 14-day refund on another product's subscription

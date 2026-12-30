@@ -56,7 +56,7 @@ export default function ForgeLanding() {
       {/* HERO */}
       <section style={{ padding: '72px 32px 56px', textAlign: 'center', borderBottom: '1px solid var(--border)', background: 'linear-gradient(180deg, var(--bg2) 0%, var(--bg) 100%)' }}>
         <div className="nx-kicker" style={{ marginBottom: 16 }}>
-          <img src="/forge-tools.avif" alt="Forge" style={{width:18,height:18,objectFit:'contain',marginRight:6,verticalAlign:'middle'}}/>
+          <img src="/forge-tools.avif" alt="FORGE" style={{width:18,height:18,objectFit:'contain',marginRight:6,verticalAlign:'middle'}}/>
           {t.hero.kicker}
         </div>
         <h1 className="nx-title" style={{ fontSize: 'clamp(2rem,5vw,3.5rem)', textAlign: 'center', marginBottom: 20 }}>
@@ -75,7 +75,7 @@ export default function ForgeLanding() {
         <div style={{ display: 'flex', gap: 48, justifyContent: 'center', marginTop: 56, flexWrap: 'wrap', alignItems: 'flex-start' }}>
           <div style={{ textAlign: 'center' }}>
             <div style={{ marginBottom: 8, display: 'flex', justifyContent: 'center' }}>
-              <img src="/forge-tools.avif" alt="Forge Points" style={{ width: 72, height: 72, objectFit: 'contain' }} />
+              <img src="/forge-tools.avif" alt="FORGE Points" style={{ width: 72, height: 72, objectFit: 'contain' }} />
             </div>
             <div style={{ fontWeight: 800, fontSize: 14, color: 'var(--text)', marginBottom: 4 }}>{t.stats.forgePoints}</div>
             <div style={{ fontSize: 12, color: 'var(--muted)', maxWidth: 160 }}>{t.stats.forgePointsDesc}</div>
@@ -108,7 +108,7 @@ export default function ForgeLanding() {
             { tier: 'silver',   range: '40–54',  desc: lang === 'fr' ? 'Soumission active' : 'Submission active' },
             { tier: 'gold',     range: '55–69',  desc: lang === 'fr' ? 'Partenaire vérifié' : 'Verified partner' },
             { tier: 'platinum', range: '70–84',  desc: lang === 'fr' ? 'Autorité confirmée' : 'Confirmed authority' },
-            { tier: 'diamond',  range: '85–100', desc: lang === 'fr' ? 'Élite FORGE' : 'Forge Elite' },
+            { tier: 'diamond',  range: '85–100', desc: lang === 'fr' ? 'Élite FORGE' : 'FORGE Elite' },
           ].map(({ tier, range, desc }) => {
             const t2 = TIER_CONFIG[tier];
             return (
@@ -139,12 +139,12 @@ export default function ForgeLanding() {
 
         {loading ? (
           <div style={{ textAlign: 'center', color: 'var(--muted)', padding: 60, fontSize: 14 }}>
-            <img src="/forge-tools.avif" alt="Forge" style={{width:18,height:18,objectFit:'contain',marginRight:6,verticalAlign:'middle'}}/>
+            <img src="/forge-tools.avif" alt="FORGE" style={{width:18,height:18,objectFit:'contain',marginRight:6,verticalAlign:'middle'}}/>
             {t.directory.loading}
           </div>
         ) : annuaire.length === 0 ? (
           <div className="nx-card" style={{ textAlign: 'center', padding: 60 }}>
-            <img src="/forge-tools.avif" alt="Forge" style={{ width: 56, height: 56, objectFit: 'contain', marginBottom: 12 }} />
+            <img src="/forge-tools.avif" alt="FORGE" style={{ width: 56, height: 56, objectFit: 'contain', marginBottom: 12 }} />
             <div style={{ fontWeight: 800, marginBottom: 8, fontSize: 15 }}>{t.directory.empty}</div>
             <div style={{ fontSize: 13, color: 'var(--muted)', marginBottom: 24 }}>{t.directory.emptyDesc}</div>
             <HudRouterLink to="/forge/submit" action="new-project" compact label={t.hero.ctaSubmit} />

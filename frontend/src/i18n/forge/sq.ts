@@ -16,7 +16,7 @@ const sq: ForgePartialTranslations = {
     ctaDashboard: "Paneli im"
   },
   stats: {
-    forgePoints: "Pikët e Forge",
+    forgePoints: "Pikët e FORGE",
     forgePointsDesc: "Fito pikë me çdo shkëmbim",
     giveOne: "Jep një, merr një",
     giveOneDesc: "Jep një backlink, merr një mbrapsht",
@@ -24,12 +24,12 @@ const sq: ForgePartialTranslations = {
     alfredFiltersDesc: "Zero spam, zero përmbajtje gjenerike"
   },
   trust: {
-    kicker: "Forge i Rezultatit të Besueshmërisë",
+    kicker: "FORGE i Rezultatit të Besueshmërisë",
     subtitle: "Çdo faqe merr një rezultat nga 100 bazuar në 6 sinjale cilësie"
   },
   directory: {
     kicker: "Drejtoria",
-    title: "Faqet e Verifikuara të Forge",
+    title: "Faqet e Verifikuara të FORGE",
     empty: "Drejtoria është bosh për momentin",
     emptyDesc: "Bëhu i pari që dërgon faqen tënde.",
     loading: "Po ngarkohet drejtoria...",

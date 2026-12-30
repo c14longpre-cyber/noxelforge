@@ -16,7 +16,7 @@ const fa: ForgePartialTranslations = {
     ctaDashboard: "داشبورد من"
   },
   stats: {
-    forgePoints: "امتیازات Forge",
+    forgePoints: "امتیازات FORGE",
     forgePointsDesc: "در هر تبادل امتیاز کسب کنید",
     giveOne: "یکی بده، یکی بگیر",
     giveOneDesc: "یک بک‌لینک می‌دهید، یک بک‌لینک دریافت می‌کنید",
@@ -24,12 +24,12 @@ const fa: ForgePartialTranslations = {
     alfredFiltersDesc: "صفر اسپم، صفر محتوای عمومی"
   },
   trust: {
-    kicker: "امتیاز اعتماد Forge",
+    kicker: "امتیاز اعتماد FORGE",
     subtitle: "هر سایت بر اساس ۶ سیگنال کیفیتی امتیازی از ۱۰۰ دریافت می‌کند"
   },
   directory: {
     kicker: "دایرکتوری",
-    title: "سایت‌های تأییدشده Forge",
+    title: "سایت‌های تأییدشده FORGE",
     empty: "دایرکتوری فعلاً خالی است",
     emptyDesc: "اولین نفری باشید که سایتش را ارسال می‌کند.",
     loading: "در حال بارگذاری دایرکتوری...",

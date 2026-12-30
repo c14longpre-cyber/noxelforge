@@ -16,7 +16,7 @@ const gv: ForgePartialTranslations = {
     ctaDashboard: "My Daahboard"
   },
   stats: {
-    forgePoints: "Pointyn Forge",
+    forgePoints: "Pointyn FORGE",
     forgePointsDesc: "Cosne pointyn er dy chooilley coonrey",
     giveOne: "Cur fer, fow fer",
     giveOneDesc: "T'ou cur backlink, t'ou geddyn fer erash",
@@ -24,12 +24,12 @@ const gv: ForgePartialTranslations = {
     alfredFiltersDesc: "Spam erbee, cummey coontyssagh erbee"
   },
   trust: {
-    kicker: "Forge Scor Treishteil",
+    kicker: "FORGE Scor Treishteil",
     subtitle: "Ta dy chooilley ynnyd geddyn scor ass 100 er y steat jeh 6 cowraghyn caaill"
   },
   directory: {
     kicker: "Lioarlann",
-    title: "Ynnydyn Forge Prowalit",
+    title: "Ynnydyn FORGE Prowalit",
     empty: "Ta'n lioarlann follym ec y traa t'ayn",
     emptyDesc: "Bee yn chied fer dy chur stiagh dty ynnyd.",
     loading: "Kiartaghey lioarlann...",

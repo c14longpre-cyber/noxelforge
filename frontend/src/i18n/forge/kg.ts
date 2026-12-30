@@ -16,7 +16,7 @@ const kg: ForgePartialTranslations = {
     ctaDashboard: "Tableau yangu ya bord"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Pata pointe kwa kila kubadilishana",
     giveOne: "Pana moja, pata moja",
     giveOneDesc: "Upana backlink moja, unapata moja",
@@ -24,12 +24,12 @@ const kg: ForgePartialTranslations = {
     alfredFiltersDesc: "Spam zero, content ya kawaida zero"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Kila saiti ipata pointe kati ya 100 kulingana na alama 6 za ubora"
   },
   directory: {
     kicker: "Saraka",
-    title: "Masaiti Yakinifu ya Forge",
+    title: "Masaiti Yakinifu ya FORGE",
     empty: "Saraka i tupu sasa hivi",
     emptyDesc: "Kuwa wa kwanza kutuma saiti yako.",
     loading: "Kupakia saraka...",

@@ -16,7 +16,7 @@ const el: ForgePartialTranslations = {
     ctaDashboard: "Ο Πίνακάς μου"
   },
   stats: {
-    forgePoints: "Πόντοι Forge",
+    forgePoints: "Πόντοι FORGE",
     forgePointsDesc: "Κερδίστε πόντους σε κάθε ανταλλαγή",
     giveOne: "Δώσε ένα, πάρε ένα",
     giveOneDesc: "Δίνεις ένα backlink, παίρνεις ένα πίσω",
@@ -24,12 +24,12 @@ const el: ForgePartialTranslations = {
     alfredFiltersDesc: "Μηδέν spam, μηδέν γενικό περιεχόμενο"
   },
   trust: {
-    kicker: "Βαθμολογία Εμπιστοσύνης Forge",
+    kicker: "Βαθμολογία Εμπιστοσύνης FORGE",
     subtitle: "Κάθε ιστότοπος λαμβάνει βαθμολογία από το 100 βάσει 6 σημάτων ποιότητας"
   },
   directory: {
     kicker: "Κατάλογος",
-    title: "Επαληθευμένοι Ιστότοποι Forge",
+    title: "Επαληθευμένοι Ιστότοποι FORGE",
     empty: "Ο κατάλογος είναι προς το παρόν κενός",
     emptyDesc: "Γίνε ο πρώτος που υποβάλλει τον ιστότοπό του.",
     loading: "Φόρτωση καταλόγου...",

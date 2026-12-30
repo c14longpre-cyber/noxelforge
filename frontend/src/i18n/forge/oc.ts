@@ -16,7 +16,7 @@ const oc: ForgePartialTranslations = {
     ctaDashboard: "Mon taulièr de bòrd"
   },
   stats: {
-    forgePoints: "Ponts de Forge",
+    forgePoints: "Ponts de FORGE",
     forgePointsDesc: "Ganhar ponts a cada escambi",
     giveOne: "Donatz un, recebètz un",
     giveOneDesc: "Donatz un backlink, recebètz un en retorn",
@@ -24,12 +24,12 @@ const oc: ForgePartialTranslations = {
     alfredFiltersDesc: "Zero spam, zero contengut generic"
   },
   trust: {
-    kicker: "Escòr de Confiança Forge",
+    kicker: "Escòr de Confiança FORGE",
     subtitle: "Cada site recep un escòr sus 100 basat sus 6 sinhals de qualitat"
   },
   directory: {
     kicker: "Annuari",
-    title: "Sites Forge Verificats",
+    title: "Sites FORGE Verificats",
     empty: "L'annuari es per ara vuèg",
     emptyDesc: "Sètz lo primièr a soumetre vòstre site.",
     loading: "Cargament de l'annuari...",

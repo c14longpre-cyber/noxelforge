@@ -16,7 +16,7 @@ const bi: ForgePartialTranslations = {
     ctaDashboard: "Dashboard blong mi"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Ёnem ol poen long evri eksaenj",
     giveOne: "Givim wan, kisim wan bak",
     giveOneDesc: "Yu givim wan backlink, yu kisim wan bak",
@@ -24,12 +24,12 @@ const bi: ForgePartialTranslations = {
     alfredFiltersDesc: "Nating spam, nating jeneral konten"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Evri saet i kasem skoa long 100 we i kamaot long 6 saenal blong kwaliti"
   },
   directory: {
     kicker: "Direktori",
-    title: "Ol Saet blong Forge we i Verifae Finis",
+    title: "Ol Saet blong FORGE we i Verifae Finis",
     empty: "Direktori i empty nao",
     emptyDesc: "Be nambawan blong sanem saet blong yu.",
     loading: "Loding direktori...",

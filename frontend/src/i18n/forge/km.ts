@@ -16,7 +16,7 @@ const km: ForgePartialTranslations = {
     ctaDashboard: "ផ្ទាំងគ្រប់គ្រងរបស់ខ្ញុំ"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "រកពិន្ទុលើការផ្លាស់ប្តូររាល់លើក",
     giveOne: "ផ្តល់មួយ ទទួលមួយ",
     giveOneDesc: "អ្នកផ្តល់ backlink មួយ អ្នកទទួលបានមួយវិញ",
@@ -24,12 +24,12 @@ const km: ForgePartialTranslations = {
     alfredFiltersDesc: "គ្មានសារឥតបានការ គ្មានខ្លឹមសារទូទៅ"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "គេហទំព័រគ្រប់ទីទទួលបានពិន្ទុចេញពី 100 ដោយផ្អែកលើសញ្ញាណគុណភាព 6"
   },
   directory: {
     kicker: "ឯកសារបញ្ជី",
-    title: "គេហទំព័រ Forge ដែលបានផ្ទៀងផ្ទាត់",
+    title: "គេហទំព័រ FORGE ដែលបានផ្ទៀងផ្ទាត់",
     empty: "ឯកសារបញ្ជីនៅទទេនៅឡើយ",
     emptyDesc: "សូមក្លាយជាអ្នកដំបូងដាក់ស្នើគេហទំព័ររបស់អ្នក។",
     loading: "កំពុងផ្ទុកឯកសារបញ្ជី...",

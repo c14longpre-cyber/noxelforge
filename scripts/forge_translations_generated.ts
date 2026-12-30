@@ -8,7 +8,7 @@ const cs: ForgeTranslations = {
     badges: "Odznaky"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosystém výměny zpětných odkazů",
+    kicker: "NOXEL FORGE - Ekosystém výměny zpětných odkazů",
     title: "Vybudujte svou",
     titleAccent: "autoritu",
     subtitle: "Vyměňujte zpětné odkazy s ověřenými weby filtrovanými Alfredem. Kvalita zaručena, spam nemožný. Dáš jeden, dostaneš jeden.",
@@ -16,7 +16,7 @@ const cs: ForgeTranslations = {
     ctaDashboard: "Můj přehled"
   },
   stats: {
-    forgePoints: "Forge Body",
+    forgePoints: "FORGE Body",
     forgePointsDesc: "Získávejte body za každou výměnu",
     giveOne: "Dáš jeden, dostaneš jeden",
     giveOneDesc: "Poskytneš zpětný odkaz a dostaneš jeden zpět",
@@ -24,12 +24,12 @@ const cs: ForgeTranslations = {
     alfredFiltersDesc: "Nulový spam, žádný generický obsah"
   },
   trust: {
-    kicker: "Skóre důvěryhodnosti Forge",
+    kicker: "Skóre důvěryhodnosti FORGE",
     subtitle: "Každý web obdrží skóre ze 100 bodů na základě 6 signálů kvality"
   },
   directory: {
     kicker: "Adresář",
-    title: "Ověřené weby Forge",
+    title: "Ověřené weby FORGE",
     empty: "Adresář je zatím prázdný",
     emptyDesc: "Buďte první, kdo přidá svůj web.",
     loading: "Načítání adresáře...",
@@ -46,11 +46,11 @@ const cs: ForgeTranslations = {
     descLabel: "Krátký popis",
     contentLabel: "Hlavní obsah",
     contentHint: "volitelné, pomáhá Alfredovi lépe analyzovat",
-    submitBtn: "Odeslat do NOXEL Forge",
+    submitBtn: "Odeslat do NOXEL FORGE",
     analyzing: "Analyzování..."
   },
   pricing: {
-    kicker: "Ceník NOXEL Forge",
+    kicker: "Ceník NOXEL FORGE",
     title: "Budujte svou",
     titleAccent: "síť autority",
     subtitle: "Zobrazte odznak NOXEL na svém webu a odemkněte exkluzivní slevy na každé úrovni.",
@@ -66,7 +66,7 @@ const cs: ForgeTranslations = {
   },
   badge: {
     kicker: "Zobrazte na svém webu",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Odznaky",
     subtitle: "Zkopírujte a vložte libovolný odznak do patičky svého webu.",
     copy: "Kopírovat kód",
@@ -76,7 +76,7 @@ const cs: ForgeTranslations = {
   },
   cta: {
     kicker: "Připraveni kovat?",
-    title: "Připojte se k NOXEL Forge",
+    title: "Připojte se k NOXEL FORGE",
     subtitle: "Začněte budovat svou ověřenou síť zpětných odkazů ještě dnes."
   }
 };
@@ -89,7 +89,7 @@ const vi: ForgeTranslations = {
     badges: "Huy hiệu"
   },
   hero: {
-    kicker: "NOXEL Forge - Hệ sinh thái trao đổi backlink",
+    kicker: "NOXEL FORGE - Hệ sinh thái trao đổi backlink",
     title: "Xây dựng",
     titleAccent: "uy tín",
     subtitle: "Trao đổi backlink với các trang web đã được xác minh và lọc bởi Alfred. Chất lượng được đảm bảo, không thể có spam. Cho một, nhận một.",
@@ -97,7 +97,7 @@ const vi: ForgeTranslations = {
     ctaDashboard: "Bảng điều khiển của tôi"
   },
   stats: {
-    forgePoints: "Điểm Forge",
+    forgePoints: "Điểm FORGE",
     forgePointsDesc: "Kiếm điểm với mỗi lần trao đổi",
     giveOne: "Cho một, nhận một",
     giveOneDesc: "Bạn cho một backlink, bạn nhận lại một backlink",
@@ -105,12 +105,12 @@ const vi: ForgeTranslations = {
     alfredFiltersDesc: "Không spam, không nội dung chung chung"
   },
   trust: {
-    kicker: "Điểm Tin Cậy Forge",
+    kicker: "Điểm Tin Cậy FORGE",
     subtitle: "Mỗi trang web nhận được điểm trên 100 dựa trên 6 tín hiệu chất lượng"
   },
   directory: {
     kicker: "Thư mục",
-    title: "Các trang Forge đã được xác minh",
+    title: "Các trang FORGE đã được xác minh",
     empty: "Thư mục hiện đang trống",
     emptyDesc: "Hãy là người đầu tiên gửi trang web của bạn.",
     loading: "Đang tải thư mục...",
@@ -127,11 +127,11 @@ const vi: ForgeTranslations = {
     descLabel: "Mô tả ngắn",
     contentLabel: "Nội dung chính",
     contentHint: "tùy chọn, giúp Alfred phân tích tốt hơn",
-    submitBtn: "Gửi đến NOXEL Forge",
+    submitBtn: "Gửi đến NOXEL FORGE",
     analyzing: "Đang phân tích..."
   },
   pricing: {
-    kicker: "Bảng giá NOXEL Forge",
+    kicker: "Bảng giá NOXEL FORGE",
     title: "Xây dựng",
     titleAccent: "mạng lưới uy tín",
     subtitle: "Hiển thị huy hiệu NOXEL trên trang web của bạn và mở khóa giảm giá độc quyền cho mọi gói.",
@@ -147,7 +147,7 @@ const vi: ForgeTranslations = {
   },
   badge: {
     kicker: "Hiển thị trên trang web của bạn",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Huy hiệu",
     subtitle: "Sao chép và dán bất kỳ huy hiệu nào vào chân trang web của bạn.",
     copy: "Sao chép đoạn mã",
@@ -157,7 +157,7 @@ const vi: ForgeTranslations = {
   },
   cta: {
     kicker: "Sẵn sàng để forge?",
-    title: "Tham gia NOXEL Forge",
+    title: "Tham gia NOXEL FORGE",
     subtitle: "Bắt đầu xây dựng mạng lưới backlink đã xác minh của bạn ngay hôm nay."
   }
 };
@@ -170,7 +170,7 @@ const af: ForgeTranslations = {
     badges: "Kentekens"
   },
   hero: {
-    kicker: "NOXEL Forge - Terugskakels Uitruilekosisteem",
+    kicker: "NOXEL FORGE - Terugskakels Uitruilekosisteem",
     title: "Smee jou",
     titleAccent: "gesag",
     subtitle: "Ruil terugskakels uit met geverifieerde werwe gefilterde deur Alfred. Kwaliteit gewaarborg, strooipos onmoontlik. Gee een, kry een.",
@@ -208,11 +208,11 @@ const af: ForgeTranslations = {
     descLabel: "Kort beskrywing",
     contentLabel: "Hoofinhoud",
     contentHint: "opsioneel, help Alfred beter analiseer",
-    submitBtn: "Indien by NOXEL Forge",
+    submitBtn: "Indien by NOXEL FORGE",
     analyzing: "Besig om te analiseer..."
   },
   pricing: {
-    kicker: "NOXEL Forge Pryse",
+    kicker: "NOXEL FORGE Pryse",
     title: "Bou jou",
     titleAccent: "gesagsnetwerk",
     subtitle: "Vertoon die NOXEL kenteken op jou werf en ontsluit eksklusiewe kortings op elke vlak.",
@@ -228,7 +228,7 @@ const af: ForgeTranslations = {
   },
   badge: {
     kicker: "Vertoon op jou werf",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Kentekens",
     subtitle: "Kopieer en plak enige kenteken in jou werf se voetskrif.",
     copy: "Kopieer kode",
@@ -238,7 +238,7 @@ const af: ForgeTranslations = {
   },
   cta: {
     kicker: "Gereed om te smee?",
-    title: "Sluit aan by NOXEL Forge",
+    title: "Sluit aan by NOXEL FORGE",
     subtitle: "Begin vandag met die bou van jou geverifieerde terugskakelsnetwerk."
   }
 };
@@ -251,7 +251,7 @@ const sl: ForgeTranslations = {
     badges: "Značke"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosistem izmenjave povratnih povezav",
+    kicker: "NOXEL FORGE - Ekosistem izmenjave povratnih povezav",
     title: "Skujte svojo",
     titleAccent: "avtoriteto",
     subtitle: "Izmenjajte povratne povezave s preverjenimi spletišči, ki jih filtrira Alfred. Kakovost zagotovljena, neželena vsebina nemogoča. Daj eno, prejmi eno.",
@@ -259,7 +259,7 @@ const sl: ForgeTranslations = {
     ctaDashboard: "Moja nadzorna plošča"
   },
   stats: {
-    forgePoints: "Forge točke",
+    forgePoints: "FORGE točke",
     forgePointsDesc: "Zaslužite točke pri vsaki izmenjavi",
     giveOne: "Daj eno, prejmi eno",
     giveOneDesc: "Daste povratno povezavo, dobite eno nazaj",
@@ -267,12 +267,12 @@ const sl: ForgeTranslations = {
     alfredFiltersDesc: "Nič neželene vsebine, nič splošnih vsebin"
   },
   trust: {
-    kicker: "Zaupnostna ocena Forge",
+    kicker: "Zaupnostna ocena FORGE",
     subtitle: "Vsako spletišče prejme oceno do 100 na podlagi 6 kakovostnih signalov"
   },
   directory: {
     kicker: "Imenik",
-    title: "Preverjena spletišča Forge",
+    title: "Preverjena spletišča FORGE",
     empty: "Imenik je zaenkrat prazen",
     emptyDesc: "Bodite prvi, ki oddate svoje spletišče.",
     loading: "Nalaganje imenika...",
@@ -289,11 +289,11 @@ const sl: ForgeTranslations = {
     descLabel: "Kratek opis",
     contentLabel: "Glavna vsebina",
     contentHint: "neobvezno, pomaga Alfredu pri boljši analizi",
-    submitBtn: "Oddaj v NOXEL Forge",
+    submitBtn: "Oddaj v NOXEL FORGE",
     analyzing: "Analiziranje..."
   },
   pricing: {
-    kicker: "Cenik NOXEL Forge",
+    kicker: "Cenik NOXEL FORGE",
     title: "Zgradite svojo",
     titleAccent: "avtoritetno mrežo",
     subtitle: "Prikažite značko NOXEL na svojem spletišču in odklenite ekskluzivne popuste pri vsakem paketu.",
@@ -309,7 +309,7 @@ const sl: ForgeTranslations = {
   },
   badge: {
     kicker: "Prikažite na svojem spletišču",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Značke",
     subtitle: "Kopirajte in prilepite katero koli značko v nogo svojega spletišča.",
     copy: "Kopiraj kodo",
@@ -319,7 +319,7 @@ const sl: ForgeTranslations = {
   },
   cta: {
     kicker: "Pripravljeni na kovanje?",
-    title: "Pridružite se NOXEL Forge",
+    title: "Pridružite se NOXEL FORGE",
     subtitle: "Začnite graditi svojo prevereno mrežo povratnih povezav še danes."
   }
 };
@@ -332,7 +332,7 @@ const fo: ForgeTranslations = {
     badges: "Merkir"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink Skiftisfelag",
+    kicker: "NOXEL FORGE - Backlink Skiftisfelag",
     title: "Smíð tína",
     titleAccent: "myndugleika",
     subtitle: "Skift backlinks við staðfest síður sívaðar av Alfred. Góðsku tryggað, spam ómøguligt. Gev ein, fá ein.",
@@ -340,7 +340,7 @@ const fo: ForgeTranslations = {
     ctaDashboard: "Mitt stýriborð"
   },
   stats: {
-    forgePoints: "Forge Stig",
+    forgePoints: "FORGE Stig",
     forgePointsDesc: "Vel stig á hvørjum skifti",
     giveOne: "Gev ein, fá ein",
     giveOneDesc: "Tú gevur ein backlink, tú fært ein aftur",
@@ -348,12 +348,12 @@ const fo: ForgeTranslations = {
     alfredFiltersDesc: "Einki spam, einki vanligt innihald"
   },
   trust: {
-    kicker: "Tiltrúarstig Forge",
+    kicker: "Tiltrúarstig FORGE",
     subtitle: "Hver síða fær eitt stig upp til 100 grundað á 6 gæðamerki"
   },
   directory: {
     kicker: "Skráseting",
-    title: "Staðfest Forge Síður",
+    title: "Staðfest FORGE Síður",
     empty: "Skrásetingin er tóm um nú",
     emptyDesc: "Ver tann fyrsti at senda inn tína síðu.",
     loading: "Leður skráseting...",
@@ -370,11 +370,11 @@ const fo: ForgeTranslations = {
     descLabel: "Stuttur lýsing",
     contentLabel: "Høvuðsinnihald",
     contentHint: "valfrítt, hjálpir Alfred at greina betur",
-    submitBtn: "Send inn til NOXEL Forge",
+    submitBtn: "Send inn til NOXEL FORGE",
     analyzing: "Greinir..."
   },
   pricing: {
-    kicker: "NOXEL Forge Prísir",
+    kicker: "NOXEL FORGE Prísir",
     title: "Bygg títt",
     titleAccent: "myndugleikanet",
     subtitle: "Vís NOXEL merkið á tínari síðu og opna einastu avslætt á hvørjum stigi.",
@@ -390,7 +390,7 @@ const fo: ForgeTranslations = {
   },
   badge: {
     kicker: "Vís á tínari síðu",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Merkir",
     subtitle: "Kopíer og límur eitt hvørt sem er merki í botnfót á tínari síðu.",
     copy: "Kopíer brot",
@@ -400,7 +400,7 @@ const fo: ForgeTranslations = {
   },
   cta: {
     kicker: "Tíðugur at smíða?",
-    title: "Sluttaðu til NOXEL Forge",
+    title: "Sluttaðu til NOXEL FORGE",
     subtitle: "Byrja at byggja títt staðfesta backlink net í dag."
   }
 };
@@ -413,7 +413,7 @@ const lb: ForgeTranslations = {
     badges: "Badges"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink Exchange Ökosystem",
+    kicker: "NOXEL FORGE - Backlink Exchange Ökosystem",
     title: "Schmied deng",
     titleAccent: "Autoritéit",
     subtitle: "Tausch Backlinks mat verifiéierte Siten, gefiltert vun Alfred. Qualitéit garantéiert, Spam onméiglech. Gëff een, kriss een.",
@@ -421,7 +421,7 @@ const lb: ForgeTranslations = {
     ctaDashboard: "Mäin Dashboard"
   },
   stats: {
-    forgePoints: "Forge Punkten",
+    forgePoints: "FORGE Punkten",
     forgePointsDesc: "Verdéng Punkten bei all Austausch",
     giveOne: "Gëff een, kriss een",
     giveOneDesc: "Du gëss e Backlink, du kriss een zréck",
@@ -429,12 +429,12 @@ const lb: ForgeTranslations = {
     alfredFiltersDesc: "Null Spam, null generesche Inhalt"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "All Säit kritt eng Bewäertung aus 100 baséiert op 6 Qualitéitssignaler"
   },
   directory: {
     kicker: "Verzeichnis",
-    title: "Verifiéiert Forge Säiten",
+    title: "Verifiéiert FORGE Säiten",
     empty: "D'Verzeichnis ass fir de Moment eidel",
     emptyDesc: "Sidd déi éischt, déi är Säit abschécken.",
     loading: "Verzeichnis gëtt gelueden...",
@@ -451,11 +451,11 @@ const lb: ForgeTranslations = {
     descLabel: "Kuerz Beschreiwung",
     contentLabel: "Haaptinhalt",
     contentHint: "fakultativ, hëlleft Alfred besser z'analyséieren",
-    submitBtn: "Bei NOXEL Forge abschécken",
+    submitBtn: "Bei NOXEL FORGE abschécken",
     analyzing: "Gëtt analyséiert..."
   },
   pricing: {
-    kicker: "NOXEL Forge Präisser",
+    kicker: "NOXEL FORGE Präisser",
     title: "Bau däin",
     titleAccent: "Autoritéitsnetzwierk",
     subtitle: "Weist de NOXEL Badge op denger Säit an entspär exklusiv Remisen op all Niveau.",
@@ -471,7 +471,7 @@ const lb: ForgeTranslations = {
   },
   badge: {
     kicker: "Op ärer Säit affichéieren",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Badges",
     subtitle: "Kopéiert a klëmmt e Badge an de Footer vun ärer Säit.",
     copy: "Snippet kopéieren",
@@ -481,7 +481,7 @@ const lb: ForgeTranslations = {
   },
   cta: {
     kicker: "Prett fir ze schmidden?",
-    title: "NOXEL Forge bäitrieden",
+    title: "NOXEL FORGE bäitrieden",
     subtitle: "Fänkt haut un, äre verifiéierten Backlink-Netzwierk opzebauen."
   }
 };
@@ -494,7 +494,7 @@ const is: ForgeTranslations = {
     badges: "Merki"
   },
   hero: {
-    kicker: "NOXEL Forge - Vistkerfi fyrir baktenglaskipti",
+    kicker: "NOXEL FORGE - Vistkerfi fyrir baktenglaskipti",
     title: "Smíðaðu þína",
     titleAccent: "yfirvald",
     subtitle: "Skiptu baktenglar með staðfestum síðum síaðar af Alfred. Gæði tryggð, ruslpóstur ómögulegt. Gefðu einn, fáðu einn.",
@@ -502,7 +502,7 @@ const is: ForgeTranslations = {
     ctaDashboard: "Mitt stjórnborð"
   },
   stats: {
-    forgePoints: "Forge stig",
+    forgePoints: "FORGE stig",
     forgePointsDesc: "Þjónaðu stigum við hvert skipti",
     giveOne: "Gefðu einn, fáðu einn",
     giveOneDesc: "Þú gefur baktengl, þú færð einn til baka",
@@ -510,12 +510,12 @@ const is: ForgeTranslations = {
     alfredFiltersDesc: "Ekkert ruslpóstur, ekkert almennt efni"
   },
   trust: {
-    kicker: "Traustskor Forge",
+    kicker: "Traustskor FORGE",
     subtitle: "Sérhver síða fær skor upp úr 100 byggt á 6 gæðamerkjum"
   },
   directory: {
     kicker: "Skráasafn",
-    title: "Staðfestar Forge síður",
+    title: "Staðfestar FORGE síður",
     empty: "Skráasafnið er tómt að svo stöddu",
     emptyDesc: "Vertu fyrstur til að senda inn síðuna þína.",
     loading: "Hleður skráasafni...",
@@ -532,11 +532,11 @@ const is: ForgeTranslations = {
     descLabel: "Stutt lýsing",
     contentLabel: "Aðalefni",
     contentHint: "valkvætt, hjálpar Alfred að greina betur",
-    submitBtn: "Senda inn á NOXEL Forge",
+    submitBtn: "Senda inn á NOXEL FORGE",
     analyzing: "Greinir..."
   },
   pricing: {
-    kicker: "NOXEL Forge verðlag",
+    kicker: "NOXEL FORGE verðlag",
     title: "Byggðu þitt",
     titleAccent: "yfirvaldanet",
     subtitle: "Birtu NOXEL merkið á síðunni þinni og opnaðu einkaafslætti á hverju þrepi.",
@@ -552,7 +552,7 @@ const is: ForgeTranslations = {
   },
   badge: {
     kicker: "Birtu á síðunni þinni",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Merki",
     subtitle: "Afritaðu og límdu eitthvert merki í fæt síðunnar þinnar.",
     copy: "Afrita brot",
@@ -562,7 +562,7 @@ const is: ForgeTranslations = {
   },
   cta: {
     kicker: "Tilbúinn til að smíða?",
-    title: "Gangstu til liðs við NOXEL Forge",
+    title: "Gangstu til liðs við NOXEL FORGE",
     subtitle: "Byrjaðu að byggja staðfesta baktenglakerfið þitt í dag."
   }
 };
@@ -575,7 +575,7 @@ const th: ForgeTranslations = {
     badges: "แบดจ์"
   },
   hero: {
-    kicker: "NOXEL Forge - ระบบนิเวศแลกเปลี่ยนแบ็คลิงก์",
+    kicker: "NOXEL FORGE - ระบบนิเวศแลกเปลี่ยนแบ็คลิงก์",
     title: "สร้าง",
     titleAccent: "อำนาจของคุณ",
     subtitle: "แลกเปลี่ยนแบ็คลิงก์กับเว็บไซต์ที่ได้รับการยืนยันและกรองโดย Alfred รับประกันคุณภาพ ป้องกันสแปมได้อย่างสมบูรณ์ ให้หนึ่ง รับหนึ่ง",
@@ -583,7 +583,7 @@ const th: ForgeTranslations = {
     ctaDashboard: "แดชบอร์ดของฉัน"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "รับคะแนนจากการแลกเปลี่ยนทุกครั้ง",
     giveOne: "ให้หนึ่ง รับหนึ่ง",
     giveOneDesc: "คุณให้แบ็คลิงก์หนึ่งอัน คุณก็ได้รับกลับหนึ่งอัน",
@@ -591,12 +591,12 @@ const th: ForgeTranslations = {
     alfredFiltersDesc: "ไม่มีสแปม ไม่มีเนื้อหาทั่วไป"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "ทุกเว็บไซต์จะได้รับคะแนนจาก 100 คะแนน โดยอิงจากสัญญาณคุณภาพ 6 ประการ"
   },
   directory: {
     kicker: "ไดเรกทอรี",
-    title: "เว็บไซต์ Forge ที่ได้รับการยืนยัน",
+    title: "เว็บไซต์ FORGE ที่ได้รับการยืนยัน",
     empty: "ไดเรกทอรียังว่างเปล่าในขณะนี้",
     emptyDesc: "เป็นคนแรกที่ส่งเว็บไซต์ของคุณ",
     loading: "กำลังโหลดไดเรกทอรี...",
@@ -613,11 +613,11 @@ const th: ForgeTranslations = {
     descLabel: "คำอธิบายสั้น",
     contentLabel: "เนื้อหาหลัก",
     contentHint: "ไม่บังคับ ช่วยให้ Alfred วิเคราะห์ได้ดีขึ้น",
-    submitBtn: "ส่งไปยัง NOXEL Forge",
+    submitBtn: "ส่งไปยัง NOXEL FORGE",
     analyzing: "กำลังวิเคราะห์..."
   },
   pricing: {
-    kicker: "ราคา NOXEL Forge",
+    kicker: "ราคา NOXEL FORGE",
     title: "สร้าง",
     titleAccent: "เครือข่ายอำนาจของคุณ",
     subtitle: "แสดงแบดจ์ NOXEL บนเว็บไซต์ของคุณและรับส่วนลดพิเศษในทุกระดับ",
@@ -633,7 +633,7 @@ const th: ForgeTranslations = {
   },
   badge: {
     kicker: "แสดงบนเว็บไซต์ของคุณ",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "แบดจ์",
     subtitle: "คัดลอกและวางแบดจ์ใดก็ได้ในส่วนท้ายเว็บไซต์ของคุณ",
     copy: "คัดลอกโค้ด",
@@ -643,7 +643,7 @@ const th: ForgeTranslations = {
   },
   cta: {
     kicker: "พร้อมที่จะสร้างแล้วหรือยัง?",
-    title: "เข้าร่วม NOXEL Forge",
+    title: "เข้าร่วม NOXEL FORGE",
     subtitle: "เริ่มสร้างเครือข่ายแบ็คลิงก์ที่ได้รับการยืนยันของคุณวันนี้"
   }
 };
@@ -656,7 +656,7 @@ const mt: ForgeTranslations = {
     badges: "Badges"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosistema ta' Skambju ta' Backlinks",
+    kicker: "NOXEL FORGE - Ekosistema ta' Skambju ta' Backlinks",
     title: "Forġa l-",
     titleAccent: "awtorità",
     subtitle: "Skambbja backlinks ma' siti verifikati ffiltrati minn Alfred. Kwalità garantita, spam impossibbli. Agħti wieħed, ħu wieħed.",
@@ -664,7 +664,7 @@ const mt: ForgeTranslations = {
     ctaDashboard: "Id-Dashboard tiegħi"
   },
   stats: {
-    forgePoints: "Punti Forge",
+    forgePoints: "Punti FORGE",
     forgePointsDesc: "Aqla' punti fuq kull skambju",
     giveOne: "Agħti wieħed, ħu wieħed",
     giveOneDesc: "Tagħti backlink, tirċievi wieħed lura",
@@ -672,12 +672,12 @@ const mt: ForgeTranslations = {
     alfredFiltersDesc: "Żero spam, żero kontenut ġeneriku"
   },
   trust: {
-    kicker: "Forge tal-Puntegġ ta' Fiduċja",
+    kicker: "FORGE tal-Puntegġ ta' Fiduċja",
     subtitle: "Kull sit jirċievi puntegġ minn 100 ibbażat fuq 6 sinjali ta' kwalità"
   },
   directory: {
     kicker: "Direttorju",
-    title: "Siti Forge Verifikati",
+    title: "Siti FORGE Verifikati",
     empty: "Id-direttorju huwa vojt għalissa",
     emptyDesc: "Kun l-ewwel wieħed li tibgħat is-sit tiegħek.",
     loading: "Qed jitgħabba d-direttorju...",
@@ -694,11 +694,11 @@ const mt: ForgeTranslations = {
     descLabel: "Deskrizzjoni qasira",
     contentLabel: "Kontenut ewlieni",
     contentHint: "fakultattiv, jgħin lil Alfred janaliżża aħjar",
-    submitBtn: "Ibgħat lil NOXEL Forge",
+    submitBtn: "Ibgħat lil NOXEL FORGE",
     analyzing: "Qed janalizza..."
   },
   pricing: {
-    kicker: "Prezzijiet ta' NOXEL Forge",
+    kicker: "Prezzijiet ta' NOXEL FORGE",
     title: "Ibni n-",
     titleAccent: "netwerk ta' awtorità tiegħek",
     subtitle: "Uri l-badge ta' NOXEL fuq is-sit tiegħek u sib skontijiet esklużivi fuq kull livell.",
@@ -714,7 +714,7 @@ const mt: ForgeTranslations = {
   },
   badge: {
     kicker: "Uri fuq is-sit tiegħek",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Badges",
     subtitle: "Ikkopja u waħħal kwalunkwe badge fil-footer tas-sit tiegħek.",
     copy: "Ikkopja s-snippet",
@@ -724,7 +724,7 @@ const mt: ForgeTranslations = {
   },
   cta: {
     kicker: "Lest biex tibda tforġa?",
-    title: "Ingħaqad ma' NOXEL Forge",
+    title: "Ingħaqad ma' NOXEL FORGE",
     subtitle: "Ibda tibni n-netwerk tiegħek ta' backlinks verifikati llum."
   }
 };
@@ -737,7 +737,7 @@ const da: ForgeTranslations = {
     badges: "Badges"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink Exchange Ecosystem",
+    kicker: "NOXEL FORGE - Backlink Exchange Ecosystem",
     title: "Smedj din",
     titleAccent: "autoritet",
     subtitle: "Udveksl backlinks med verificerede sider filtreret af Alfred. Kvalitet garanteret, spam umuligt. Giv én, få én.",
@@ -745,7 +745,7 @@ const da: ForgeTranslations = {
     ctaDashboard: "Mit Dashboard"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Optjen point ved hver udveksling",
     giveOne: "Giv én, få én",
     giveOneDesc: "Du giver et backlink, du får et tilbage",
@@ -753,12 +753,12 @@ const da: ForgeTranslations = {
     alfredFiltersDesc: "Nul spam, nul generisk indhold"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Hvert websted modtager en score ud af 100 baseret på 6 kvalitetssignaler"
   },
   directory: {
     kicker: "Katalog",
-    title: "Verificerede Forge-websteder",
+    title: "Verificerede FORGE-websteder",
     empty: "Kataloget er tomt for nu",
     emptyDesc: "Vær den første til at indsende dit websted.",
     loading: "Indlæser katalog...",
@@ -775,11 +775,11 @@ const da: ForgeTranslations = {
     descLabel: "Kort beskrivelse",
     contentLabel: "Hovedindhold",
     contentHint: "valgfrit, hjælper Alfred med at analysere bedre",
-    submitBtn: "Indsend til NOXEL Forge",
+    submitBtn: "Indsend til NOXEL FORGE",
     analyzing: "Analyserer..."
   },
   pricing: {
-    kicker: "NOXEL Forge Priser",
+    kicker: "NOXEL FORGE Priser",
     title: "Byg dit",
     titleAccent: "autoritetsnetværk",
     subtitle: "Vis NOXEL-badgen på dit websted og lås eksklusive rabatter op på hvert niveau.",
@@ -795,7 +795,7 @@ const da: ForgeTranslations = {
   },
   badge: {
     kicker: "Vis på dit websted",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Badges",
     subtitle: "Kopiér og indsæt en hvilken som helst badge i din webstedssidefod.",
     copy: "Kopiér kode",
@@ -805,7 +805,7 @@ const da: ForgeTranslations = {
   },
   cta: {
     kicker: "Klar til at smede?",
-    title: "Tilmeld dig NOXEL Forge",
+    title: "Tilmeld dig NOXEL FORGE",
     subtitle: "Begynd at opbygge dit verificerede backlinknetværk i dag."
   }
 };
@@ -818,7 +818,7 @@ const it: ForgeTranslations = {
     badges: "Badge"
   },
   hero: {
-    kicker: "NOXEL Forge - Ecosistema di Scambio Backlink",
+    kicker: "NOXEL FORGE - Ecosistema di Scambio Backlink",
     title: "Forgia la tua",
     titleAccent: "autorità",
     subtitle: "Scambia backlink con siti verificati filtrati da Alfred. Qualità garantita, spam impossibile. Dai uno, ricevi uno.",
@@ -826,7 +826,7 @@ const it: ForgeTranslations = {
     ctaDashboard: "Il mio Dashboard"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Guadagna punti ad ogni scambio",
     giveOne: "Dai uno, ricevi uno",
     giveOneDesc: "Dai un backlink, ne ricevi uno in cambio",
@@ -834,12 +834,12 @@ const it: ForgeTranslations = {
     alfredFiltersDesc: "Zero spam, zero contenuti generici"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Ogni sito riceve un punteggio su 100 basato su 6 segnali di qualità"
   },
   directory: {
     kicker: "Directory",
-    title: "Siti Forge Verificati",
+    title: "Siti FORGE Verificati",
     empty: "La directory è vuota per ora",
     emptyDesc: "Sii il primo a inviare il tuo sito.",
     loading: "Caricamento directory...",
@@ -856,11 +856,11 @@ const it: ForgeTranslations = {
     descLabel: "Breve descrizione",
     contentLabel: "Contenuto principale",
     contentHint: "facoltativo, aiuta Alfred ad analizzare meglio",
-    submitBtn: "Invia a NOXEL Forge",
+    submitBtn: "Invia a NOXEL FORGE",
     analyzing: "Analisi in corso..."
   },
   pricing: {
-    kicker: "Prezzi NOXEL Forge",
+    kicker: "Prezzi NOXEL FORGE",
     title: "Costruisci la tua",
     titleAccent: "rete di autorità",
     subtitle: "Mostra il badge NOXEL sul tuo sito e sblocca sconti esclusivi su ogni piano.",
@@ -876,7 +876,7 @@ const it: ForgeTranslations = {
   },
   badge: {
     kicker: "Mostra sul tuo sito",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Badge",
     subtitle: "Copia e incolla qualsiasi badge nel footer del tuo sito.",
     copy: "Copia snippet",
@@ -886,7 +886,7 @@ const it: ForgeTranslations = {
   },
   cta: {
     kicker: "Pronto a forgiare?",
-    title: "Unisciti a NOXEL Forge",
+    title: "Unisciti a NOXEL FORGE",
     subtitle: "Inizia oggi a costruire la tua rete di backlink verificati."
   }
 };
@@ -899,7 +899,7 @@ const de: ForgeTranslations = {
     badges: "Abzeichen"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink-Austausch-Ökosystem",
+    kicker: "NOXEL FORGE - Backlink-Austausch-Ökosystem",
     title: "Schmieden Sie Ihre",
     titleAccent: "Autorität",
     subtitle: "Tauschen Sie Backlinks mit verifizierten Seiten aus, die von Alfred gefiltert werden. Qualität garantiert, Spam unmöglich. Einen geben, einen erhalten.",
@@ -907,7 +907,7 @@ const de: ForgeTranslations = {
     ctaDashboard: "Mein Dashboard"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Punkte bei jedem Austausch verdienen",
     giveOne: "Einen geben, einen erhalten",
     giveOneDesc: "Sie geben einen Backlink, Sie erhalten einen zurück",
@@ -915,12 +915,12 @@ const de: ForgeTranslations = {
     alfredFiltersDesc: "Kein Spam, keine generischen Inhalte"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Jede Website erhält eine Punktzahl von 100 basierend auf 6 Qualitätssignalen"
   },
   directory: {
     kicker: "Verzeichnis",
-    title: "Verifizierte Forge-Seiten",
+    title: "Verifizierte FORGE-Seiten",
     empty: "Das Verzeichnis ist derzeit leer",
     emptyDesc: "Seien Sie der Erste, der seine Website einreicht.",
     loading: "Verzeichnis wird geladen...",
@@ -937,11 +937,11 @@ const de: ForgeTranslations = {
     descLabel: "Kurzbeschreibung",
     contentLabel: "Hauptinhalt",
     contentHint: "optional, hilft Alfred bei der besseren Analyse",
-    submitBtn: "Bei NOXEL Forge einreichen",
+    submitBtn: "Bei NOXEL FORGE einreichen",
     analyzing: "Wird analysiert..."
   },
   pricing: {
-    kicker: "NOXEL Forge Preise",
+    kicker: "NOXEL FORGE Preise",
     title: "Bauen Sie Ihr",
     titleAccent: "Autoritätsnetzwerk",
     subtitle: "Zeigen Sie das NOXEL-Abzeichen auf Ihrer Website an und sichern Sie sich exklusive Rabatte auf jede Stufe.",
@@ -957,7 +957,7 @@ const de: ForgeTranslations = {
   },
   badge: {
     kicker: "Auf Ihrer Website anzeigen",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Abzeichen",
     subtitle: "Kopieren Sie ein beliebiges Abzeichen und fügen Sie es in die Fußzeile Ihrer Website ein.",
     copy: "Code kopieren",
@@ -967,7 +967,7 @@ const de: ForgeTranslations = {
   },
   cta: {
     kicker: "Bereit zum Schmieden?",
-    title: "Treten Sie NOXEL Forge bei",
+    title: "Treten Sie NOXEL FORGE bei",
     subtitle: "Beginnen Sie noch heute mit dem Aufbau Ihres verifizierten Backlink-Netzwerks."
   }
 };
@@ -980,7 +980,7 @@ const ln: ForgeTranslations = {
     badges: "Badges"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosistème ya kobongola balinks",
+    kicker: "NOXEL FORGE - Ekosistème ya kobongola balinks",
     title: "Bongisa",
     titleAccent: "bokonzi na yo",
     subtitle: "Bosana balinks na basit oyo Alfred asaleli verification. Kalité ekombisamá, spam ezali mpossible. Pesa moko, zwa moko.",
@@ -988,7 +988,7 @@ const ln: ForgeTranslations = {
     ctaDashboard: "Dashboard na ngai"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Zwa mapoint na kobongola nyonso",
     giveOne: "Pesa moko, zwa moko",
     giveOneDesc: "Opesi link moko, ozwi link moko",
@@ -996,12 +996,12 @@ const ln: ForgeTranslations = {
     alfredFiltersDesc: "Spam te, content ya bozoba te"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Site nyonso ezwi points sur 100 kolanda biloko motoba ya kalité"
   },
   directory: {
     kicker: "Répertoire",
-    title: "Basit ya Forge oyo ezali verified",
+    title: "Basit ya FORGE oyo ezali verified",
     empty: "Répertoire ezali pamba sikoyo",
     emptyDesc: "Linga kozala ya liboso kotinda site na yo.",
     loading: "Répertoire ezali kotangama...",
@@ -1018,11 +1018,11 @@ const ln: ForgeTranslations = {
     descLabel: "Kekele ya mokuse",
     contentLabel: "Content ya miboko",
     contentHint: "ya bonsomi, esalisi Alfred koanaliser malamu",
-    submitBtn: "Tinda na NOXEL Forge",
+    submitBtn: "Tinda na NOXEL FORGE",
     analyzing: "Ezali koanaliser..."
   },
   pricing: {
-    kicker: "Ntalo ya NOXEL Forge",
+    kicker: "Ntalo ya NOXEL FORGE",
     title: "Tonga",
     titleAccent: "réseau ya bokonzi",
     subtitle: "Bimisa badge ya NOXEL na site na yo mpe fungola réductions ya kokamwa na niveau nyonso.",
@@ -1038,7 +1038,7 @@ const ln: ForgeTranslations = {
   },
   badge: {
     kicker: "Bimisa na site na yo",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Badges",
     subtitle: "Kopie mpe kolakisa badge nyonso na footer ya site na yo.",
     copy: "Kopie snippet",
@@ -1048,7 +1048,7 @@ const ln: ForgeTranslations = {
   },
   cta: {
     kicker: "Ozali libready ya koforger?",
-    title: "Kota na NOXEL Forge",
+    title: "Kota na NOXEL FORGE",
     subtitle: "Banda kotonga réseau na yo ya balinks verified lelo."
   }
 };
@@ -1061,7 +1061,7 @@ const sm: ForgeTranslations = {
     badges: "Fa'ailoga"
   },
   hero: {
-    kicker: "NOXEL Forge - Fa'alapotopotoga Fesuia'i Backlink",
+    kicker: "NOXEL FORGE - Fa'alapotopotoga Fesuia'i Backlink",
     title: "Fau lou",
     titleAccent: "pule",
     subtitle: "Fesuia'i backlink ma saite fa'amaonia na fa'amamaina e Alfred. Fa'amautinoa lelei, e le mafai le spam. Tu'u se tasi, maua se tasi.",
@@ -1069,7 +1069,7 @@ const sm: ForgeTranslations = {
     ctaDashboard: "Lo'u Fa'atonu"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Maua ni poeniti i fesuia'iga uma",
     giveOne: "Tu'u se tasi, maua se tasi",
     giveOneDesc: "E te tu'u se backlink, e te maua se tasi toe",
@@ -1082,7 +1082,7 @@ const sm: ForgeTranslations = {
   },
   directory: {
     kicker: "Fa'aupuga",
-    title: "Saite Forge Fa'amaonia",
+    title: "Saite FORGE Fa'amaonia",
     empty: "E gaogao le fa'aupuga i le taimi nei",
     emptyDesc: "Ia e muamua tu'uina atu lau saite.",
     loading: "Fa'atau fa'aupuga...",
@@ -1099,11 +1099,11 @@ const sm: ForgeTranslations = {
     descLabel: "Fa'amatalaga puupuu",
     contentLabel: "Anotusi autu",
     contentHint: "fa'afesoasoani, e fesoasoani ia Alfred e su'esu'e atili",
-    submitBtn: "Tu'uina atu i NOXEL Forge",
+    submitBtn: "Tu'uina atu i NOXEL FORGE",
     analyzing: "O su'esu'e..."
   },
   pricing: {
-    kicker: "Tau o NOXEL Forge",
+    kicker: "Tau o NOXEL FORGE",
     title: "Fausia lou",
     titleAccent: "feso'otaiga pule",
     subtitle: "Fa'aali le fa'ailoga NOXEL i lau saite ma tatalaina tau fa'apitoa i luga o vaega uma.",
@@ -1119,7 +1119,7 @@ const sm: ForgeTranslations = {
   },
   badge: {
     kicker: "Fa'aali i lau saite",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Fa'ailoga",
     subtitle: "Kopi ma fa'apipi'i so'o se fa'ailoga i lalo o lau saite.",
     copy: "Kopi snippet",
@@ -1129,7 +1129,7 @@ const sm: ForgeTranslations = {
   },
   cta: {
     kicker: "Ua saunia e fau?",
-    title: "Auai i NOXEL Forge",
+    title: "Auai i NOXEL FORGE",
     subtitle: "Amata le fausiaina o lou feso'otaiga backlink fa'amaonia i le asō."
   }
 };
@@ -1142,7 +1142,7 @@ const xh: ForgeTranslations = {
     badges: "Iibheji"
   },
   hero: {
-    kicker: "NOXEL Forge - Inkqubo yokutshintshana kweBacklink",
+    kicker: "NOXEL FORGE - Inkqubo yokutshintshana kweBacklink",
     title: "Yakhela yakho",
     titleAccent: "igunya",
     subtitle: "Tshintshana ngeebheklink namaziza aqinisekisiweyo ahlaziywa ngu-Alfred. Umgangatho uqinisekisiwe, ispam ayinakwenzeka. Nika omnye, ufumane omnye.",
@@ -1158,7 +1158,7 @@ const xh: ForgeTranslations = {
     alfredFiltersDesc: "Akukho spam, akukho mxholo ojwayelekileyo"
   },
   trust: {
-    kicker: "Forge yeSikolo soThemba",
+    kicker: "FORGE yeSikolo soThemba",
     subtitle: "Isayithi nganye ifumana amanqaku kuma-100 ngokusekelwe kumazsigns amathandathu omgangatho"
   },
   directory: {
@@ -1180,11 +1180,11 @@ const xh: ForgeTranslations = {
     descLabel: "Inkcazelo emfutshane",
     contentLabel: "Umxholo oyintloko",
     contentHint: "akuxhomekekanga, unceda Alfred ukuhlalutya ngcono",
-    submitBtn: "Faka ku-NOXEL Forge",
+    submitBtn: "Faka ku-NOXEL FORGE",
     analyzing: "Iyahlalutya..."
   },
   pricing: {
-    kicker: "Amaxabiso e-NOXEL Forge",
+    kicker: "Amaxabiso e-NOXEL FORGE",
     title: "Yakha yakho",
     titleAccent: "inethiwekhi yegunya",
     subtitle: "Bonisa ibheji ye-NOXEL kwisayithi sakho uze uvule iiskonto ezikhethekileyo kwiinqanaba nganye.",
@@ -1200,7 +1200,7 @@ const xh: ForgeTranslations = {
   },
   badge: {
     kicker: "Bonisa kwisayithi sakho",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Iibheji",
     subtitle: "Kopisha unamathisele nayiphi na ibheji kwifutha lesayithi sakho.",
     copy: "Kopisha isiqephu",
@@ -1210,7 +1210,7 @@ const xh: ForgeTranslations = {
   },
   cta: {
     kicker: "Ukulungele ukuforja?",
-    title: "Joyina i-NOXEL Forge",
+    title: "Joyina i-NOXEL FORGE",
     subtitle: "Qala yakha inethiwekhi yakho yeebheklink eziQinisekisiweyo namhlanje."
   }
 };
@@ -1223,7 +1223,7 @@ const pl: ForgeTranslations = {
     badges: "Odznaki"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosystem wymiany linków zwrotnych",
+    kicker: "NOXEL FORGE - Ekosystem wymiany linków zwrotnych",
     title: "Wykuj swoją",
     titleAccent: "autorytet",
     subtitle: "Wymieniaj linki zwrotne ze zweryfikowanymi witrynami filtrowanymi przez Alfred. Jakość gwarantowana, spam niemożliwy. Daj jeden, dostań jeden.",
@@ -1231,7 +1231,7 @@ const pl: ForgeTranslations = {
     ctaDashboard: "Mój panel"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Zdobywaj punkty przy każdej wymianie",
     giveOne: "Daj jeden, dostań jeden",
     giveOneDesc: "Dajesz link zwrotny, dostajesz jeden w zamian",
@@ -1239,12 +1239,12 @@ const pl: ForgeTranslations = {
     alfredFiltersDesc: "Zero spamu, zero ogólnych treści"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Każda strona otrzymuje ocenę w skali 100 punktów na podstawie 6 sygnałów jakości"
   },
   directory: {
     kicker: "Katalog",
-    title: "Zweryfikowane witryny Forge",
+    title: "Zweryfikowane witryny FORGE",
     empty: "Katalog jest na razie pusty",
     emptyDesc: "Bądź pierwszym, który prześle swoją stronę.",
     loading: "Ładowanie katalogu...",
@@ -1261,11 +1261,11 @@ const pl: ForgeTranslations = {
     descLabel: "Krótki opis",
     contentLabel: "Główna treść",
     contentHint: "opcjonalne, pomaga Alfred lepiej analizować",
-    submitBtn: "Prześlij do NOXEL Forge",
+    submitBtn: "Prześlij do NOXEL FORGE",
     analyzing: "Analizowanie..."
   },
   pricing: {
-    kicker: "Cennik NOXEL Forge",
+    kicker: "Cennik NOXEL FORGE",
     title: "Zbuduj swoją",
     titleAccent: "sieć autorytetu",
     subtitle: "Wyświetl odznakę NOXEL na swojej stronie i odblokuj ekskluzywne zniżki na każdym poziomie.",
@@ -1281,7 +1281,7 @@ const pl: ForgeTranslations = {
   },
   badge: {
     kicker: "Wyświetl na swojej stronie",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Odznaki",
     subtitle: "Skopiuj i wklej dowolną odznakę w stopce swojej strony.",
     copy: "Kopiuj kod",
@@ -1291,7 +1291,7 @@ const pl: ForgeTranslations = {
   },
   cta: {
     kicker: "Gotowy do kucia?",
-    title: "Dołącz do NOXEL Forge",
+    title: "Dołącz do NOXEL FORGE",
     subtitle: "Zacznij budować swoją zweryfikowaną sieć linków zwrotnych już dziś."
   }
 };
@@ -1304,7 +1304,7 @@ const ja: ForgeTranslations = {
     badges: "バッジ"
   },
   hero: {
-    kicker: "NOXEL Forge - バックリンク交換エコシステム",
+    kicker: "NOXEL FORGE - バックリンク交換エコシステム",
     title: "あなたの",
     titleAccent: "権威性",
     subtitle: "Alfredによる審査済みサイトとバックリンクを交換しましょう。品質保証、スパム不可。1つ提供して、1つ獲得。",
@@ -1342,11 +1342,11 @@ const ja: ForgeTranslations = {
     descLabel: "簡単な説明",
     contentLabel: "メインコンテンツ",
     contentHint: "任意。Alfredの分析精度向上に役立ちます",
-    submitBtn: "NOXEL Forgeに送信する",
+    submitBtn: "NOXEL FORGEに送信する",
     analyzing: "分析中..."
   },
   pricing: {
-    kicker: "NOXEL Forge 料金プラン",
+    kicker: "NOXEL FORGE 料金プラン",
     title: "あなたの",
     titleAccent: "権威ネットワークを構築",
     subtitle: "サイトにNOXELバッジを表示して、すべてのプランで限定割引を解除しましょう。",
@@ -1362,7 +1362,7 @@ const ja: ForgeTranslations = {
   },
   badge: {
     kicker: "サイトに表示する",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "バッジ",
     subtitle: "任意のバッジをコピーしてサイトのフッターに貼り付けてください。",
     copy: "スニペットをコピー",
@@ -1372,7 +1372,7 @@ const ja: ForgeTranslations = {
   },
   cta: {
     kicker: "フォージの準備はできましたか？",
-    title: "NOXEL Forgeに参加する",
+    title: "NOXEL FORGEに参加する",
     subtitle: "今すぐ審査済みバックリンクネットワークの構築を始めましょう。"
   }
 };
@@ -1385,7 +1385,7 @@ const ga: ForgeTranslations = {
     badges: "Suaitheantas"
   },
   hero: {
-    kicker: "NOXEL Forge - Éiceachóras Malartaithe Nasc Cúil",
+    kicker: "NOXEL FORGE - Éiceachóras Malartaithe Nasc Cúil",
     title: "Ceap do",
     titleAccent: "údarás",
     subtitle: "Malartaigh naisc chúil le suíomhanna fíoraithe scagtha ag Alfred. Cáilíocht ráthaithe, spam dodhéanta. Tabhair ceann, faigh ceann.",
@@ -1393,7 +1393,7 @@ const ga: ForgeTranslations = {
     ctaDashboard: "Mo Dheais"
   },
   stats: {
-    forgePoints: "Pointí Forge",
+    forgePoints: "Pointí FORGE",
     forgePointsDesc: "Tuill pointí ar gach malartú",
     giveOne: "Tabhair ceann, faigh ceann",
     giveOneDesc: "Tugann tú nasc cúil, faigheann tú ceann ar ais",
@@ -1401,12 +1401,12 @@ const ga: ForgeTranslations = {
     alfredFiltersDesc: "Gan spam, gan ábhar ginearálta"
   },
   trust: {
-    kicker: "Scór Muiníne Forge",
+    kicker: "Scór Muiníne FORGE",
     subtitle: "Faigheann gach suíomh scór as 100 bunaithe ar 6 chomhartha cáilíochta"
   },
   directory: {
     kicker: "Eolaire",
-    title: "Suíomhanna Forge Fíoraithe",
+    title: "Suíomhanna FORGE Fíoraithe",
     empty: "Tá an t-eolaire folamh faoi láthair",
     emptyDesc: "Bí ar an gcéad duine do shuíomh a chur isteach.",
     loading: "Eolaire á lódáil...",
@@ -1423,11 +1423,11 @@ const ga: ForgeTranslations = {
     descLabel: "Cur síos gearr",
     contentLabel: "Príomhábhar",
     contentHint: "roghnach, cabhraíonn sé le Alfred anailís níos fearr a dhéanamh",
-    submitBtn: "Cuir isteach chuig NOXEL Forge",
+    submitBtn: "Cuir isteach chuig NOXEL FORGE",
     analyzing: "Ag anailísiú..."
   },
   pricing: {
-    kicker: "Praghsáil NOXEL Forge",
+    kicker: "Praghsáil NOXEL FORGE",
     title: "Tóg do",
     titleAccent: "líonra údaráis",
     subtitle: "Taispeáin suaitheantas NOXEL ar do shuíomh agus díghlasáil lascainí eisiacha ar gach leibhéal.",
@@ -1443,7 +1443,7 @@ const ga: ForgeTranslations = {
   },
   badge: {
     kicker: "Taispeáin ar do shuíomh",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Suaitheantas",
     subtitle: "Cóipeáil agus greamaigh aon suaitheantas i gcochall do shuíomh.",
     copy: "Cóipeáil blúire",
@@ -1453,7 +1453,7 @@ const ga: ForgeTranslations = {
   },
   cta: {
     kicker: "Réidh le ceap?",
-    title: "Glac páirt i NOXEL Forge",
+    title: "Glac páirt i NOXEL FORGE",
     subtitle: "Tosaigh ag tógáil do líonra nasc cúil fíoraithe inniu."
   }
 };
@@ -1466,7 +1466,7 @@ const zh: ForgeTranslations = {
     badges: "徽章"
   },
   hero: {
-    kicker: "NOXEL Forge - 外链交换生态系统",
+    kicker: "NOXEL FORGE - 外链交换生态系统",
     title: "锻造你的",
     titleAccent: "权威",
     subtitle: "与经 Alfred 筛选的认证网站交换外链。质量有保障，垃圾信息无处遁形。给一个，得一个。",
@@ -1487,7 +1487,7 @@ const zh: ForgeTranslations = {
   },
   directory: {
     kicker: "目录",
-    title: "已认证的 Forge 网站",
+    title: "已认证的 FORGE 网站",
     empty: "目录暂时为空",
     emptyDesc: "成为第一个提交网站的人。",
     loading: "正在加载目录...",
@@ -1504,11 +1504,11 @@ const zh: ForgeTranslations = {
     descLabel: "简短描述",
     contentLabel: "主要内容",
     contentHint: "可选，有助于 Alfred 更好地分析",
-    submitBtn: "提交至 NOXEL Forge",
+    submitBtn: "提交至 NOXEL FORGE",
     analyzing: "分析中..."
   },
   pricing: {
-    kicker: "NOXEL Forge 定价",
+    kicker: "NOXEL FORGE 定价",
     title: "构建你的",
     titleAccent: "权威网络",
     subtitle: "在您的网站上展示 NOXEL 徽章，即可解锁每个套餐的专属折扣。",
@@ -1524,7 +1524,7 @@ const zh: ForgeTranslations = {
   },
   badge: {
     kicker: "展示在您的网站上",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "徽章",
     subtitle: "复制并粘贴任意徽章到您网站的页脚。",
     copy: "复制代码片段",
@@ -1534,7 +1534,7 @@ const zh: ForgeTranslations = {
   },
   cta: {
     kicker: "准备好锻造了吗？",
-    title: "加入 NOXEL Forge",
+    title: "加入 NOXEL FORGE",
     subtitle: "立即开始构建您的认证外链网络。"
   }
 };
@@ -1547,7 +1547,7 @@ const gl: ForgeTranslations = {
     badges: "Insignias"
   },
   hero: {
-    kicker: "NOXEL Forge - Ecosistema de intercambio de backlinks",
+    kicker: "NOXEL FORGE - Ecosistema de intercambio de backlinks",
     title: "Forxa a túa",
     titleAccent: "autoridade",
     subtitle: "Intercambia backlinks con sitios verificados filtrados por Alfred. Calidade garantida, spam imposible. Dá un, recibe un.",
@@ -1555,7 +1555,7 @@ const gl: ForgeTranslations = {
     ctaDashboard: "O meu panel"
   },
   stats: {
-    forgePoints: "Puntos Forge",
+    forgePoints: "Puntos FORGE",
     forgePointsDesc: "Gaña puntos en cada intercambio",
     giveOne: "Dá un, recibe un",
     giveOneDesc: "Dás un backlink, recibes un de volta",
@@ -1563,12 +1563,12 @@ const gl: ForgeTranslations = {
     alfredFiltersDesc: "Cero spam, cero contido xenérico"
   },
   trust: {
-    kicker: "Puntuación de confianza Forge",
+    kicker: "Puntuación de confianza FORGE",
     subtitle: "Cada sitio recibe unha puntuación sobre 100 baseada en 6 sinais de calidade"
   },
   directory: {
     kicker: "Directorio",
-    title: "Sitios Forge verificados",
+    title: "Sitios FORGE verificados",
     empty: "O directorio está baleiro por agora",
     emptyDesc: "Sé o primeiro en enviar o teu sitio.",
     loading: "Cargando directorio...",
@@ -1585,11 +1585,11 @@ const gl: ForgeTranslations = {
     descLabel: "Descrición breve",
     contentLabel: "Contido principal",
     contentHint: "opcional, axuda a Alfred a analizar mellor",
-    submitBtn: "Enviar a NOXEL Forge",
+    submitBtn: "Enviar a NOXEL FORGE",
     analyzing: "Analizando..."
   },
   pricing: {
-    kicker: "Prezos de NOXEL Forge",
+    kicker: "Prezos de NOXEL FORGE",
     title: "Constrúe a túa",
     titleAccent: "rede de autoridade",
     subtitle: "Mostra o distintivo de NOXEL no teu sitio e desbloquea descontos exclusivos en cada nivel.",
@@ -1605,7 +1605,7 @@ const gl: ForgeTranslations = {
   },
   badge: {
     kicker: "Mostra no teu sitio",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Insignias",
     subtitle: "Copia e pega calquera insignia no pé de páxina do teu sitio.",
     copy: "Copiar fragmento",
@@ -1615,7 +1615,7 @@ const gl: ForgeTranslations = {
   },
   cta: {
     kicker: "Listo para forxar?",
-    title: "Únete a NOXEL Forge",
+    title: "Únete a NOXEL FORGE",
     subtitle: "Comeza a construír a túa rede de backlinks verificados hoxe."
   }
 };
@@ -1628,7 +1628,7 @@ const sn: ForgeTranslations = {
     badges: "Zvibhachi"
   },
   hero: {
-    kicker: "NOXEL Forge - Nzvimbo yokutsinhana kweBacklink",
+    kicker: "NOXEL FORGE - Nzvimbo yokutsinhana kweBacklink",
     title: "Gadzira",
     titleAccent: "simba rako",
     subtitle: "Tsinhana mabacklink nesaiti dzakaonekwa dzakaongorорwa naAlfred. Mhando yakavimbika, spam haingakwanisi. Ipa imwe, wana imwe.",
@@ -1636,7 +1636,7 @@ const sn: ForgeTranslations = {
     ctaDashboard: "Dhashibhodi yangu"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Wana mapoinzi patsinhano yega yega",
     giveOne: "Ipa imwe, wana imwe",
     giveOneDesc: "Unoipa backlink imwe, unowana imwe",
@@ -1644,7 +1644,7 @@ const sn: ForgeTranslations = {
     alfredFiltersDesc: "Hapana spam, hapana zvinyorwa zvemhando yakaderera"
   },
   trust: {
-    kicker: "Forge ye Chikamu cheTrust",
+    kicker: "FORGE ye Chikamu cheTrust",
     subtitle: "Saiti yega yega inowana chikamu kubva pa 100 zvichienderana nezviratidzo zvitanhatu zvemhando"
   },
   directory: {
@@ -1666,11 +1666,11 @@ const sn: ForgeTranslations = {
     descLabel: "Tsanangudzo pfupi",
     contentLabel: "Zvinyorwa zvikuru",
     contentHint: "zvisadzidzwa, zvinobatsira Alfred kuongorora zviri nani",
-    submitBtn: "Tumira kuNOXEL Forge",
+    submitBtn: "Tumira kuNOXEL FORGE",
     analyzing: "Kuongorora..."
   },
   pricing: {
-    kicker: "Mutengo weNOXEL Forge",
+    kicker: "Mutengo weNOXEL FORGE",
     title: "Vaka",
     titleAccent: "netweki yesimba rako",
     subtitle: "Ratidza badge yeNOXEL pasaiti yako uye unzvenga zvikwereti zvakakosha pezvidhinha zvese.",
@@ -1686,7 +1686,7 @@ const sn: ForgeTranslations = {
   },
   badge: {
     kicker: "Ratidza pasaiti yako",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Zvibhachi",
     subtitle: "Kopa uye unamidze badge ipi zvayo mufuta wesaiti yako.",
     copy: "Kopa snippet",
@@ -1696,7 +1696,7 @@ const sn: ForgeTranslations = {
   },
   cta: {
     kicker: "Wagadzirira kuforge?",
-    title: "Batana neNOXEL Forge",
+    title: "Batana neNOXEL FORGE",
     subtitle: "Tanga kuvaka netweki yako yemabacklink akavimbika nhasi."
   }
 };
@@ -1709,7 +1709,7 @@ const ar: ForgeTranslations = {
     badges: "الشارات"
   },
   hero: {
-    kicker: "NOXEL Forge - نظام تبادل الروابط الخلفية",
+    kicker: "NOXEL FORGE - نظام تبادل الروابط الخلفية",
     title: "اصنع",
     titleAccent: "سلطتك",
     subtitle: "تبادل الروابط الخلفية مع المواقع الموثقة التي يصفيها Alfred. جودة مضمونة، والبريد العشوائي مستحيل. أعطِ واحدة، واحصل على واحدة.",
@@ -1717,7 +1717,7 @@ const ar: ForgeTranslations = {
     ctaDashboard: "لوحة التحكم الخاصة بي"
   },
   stats: {
-    forgePoints: "نقاط Forge",
+    forgePoints: "نقاط FORGE",
     forgePointsDesc: "اكسب نقاطاً في كل تبادل",
     giveOne: "أعطِ واحدة، واحصل على واحدة",
     giveOneDesc: "تمنح رابطاً خلفياً، وتحصل على رابط في المقابل",
@@ -1725,12 +1725,12 @@ const ar: ForgeTranslations = {
     alfredFiltersDesc: "لا بريد عشوائي، لا محتوى عام"
   },
   trust: {
-    kicker: "مقياس الثقة Forge",
+    kicker: "مقياس الثقة FORGE",
     subtitle: "كل موقع يحصل على نقاط من 100 بناءً على 6 معايير جودة"
   },
   directory: {
     kicker: "الدليل",
-    title: "مواقع Forge الموثقة",
+    title: "مواقع FORGE الموثقة",
     empty: "الدليل فارغ في الوقت الحالي",
     emptyDesc: "كن أول من يرسل موقعه.",
     loading: "جاري تحميل الدليل...",
@@ -1747,11 +1747,11 @@ const ar: ForgeTranslations = {
     descLabel: "وصف مختصر",
     contentLabel: "المحتوى الرئيسي",
     contentHint: "اختياري، يساعد Alfred على تحليل أفضل",
-    submitBtn: "إرسال إلى NOXEL Forge",
+    submitBtn: "إرسال إلى NOXEL FORGE",
     analyzing: "جاري التحليل..."
   },
   pricing: {
-    kicker: "أسعار NOXEL Forge",
+    kicker: "أسعار NOXEL FORGE",
     title: "ابنِ",
     titleAccent: "شبكة سلطتك",
     subtitle: "اعرض شارة NOXEL على موقعك وافتح خصومات حصرية على كل مستوى.",
@@ -1767,7 +1767,7 @@ const ar: ForgeTranslations = {
   },
   badge: {
     kicker: "اعرضها على موقعك",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "الشارات",
     subtitle: "انسخ والصق أي شارة في تذييل موقعك.",
     copy: "نسخ الكود",
@@ -1777,7 +1777,7 @@ const ar: ForgeTranslations = {
   },
   cta: {
     kicker: "هل أنت مستعد للصياغة؟",
-    title: "انضم إلى NOXEL Forge",
+    title: "انضم إلى NOXEL FORGE",
     subtitle: "ابدأ في بناء شبكة الروابط الخلفية الموثقة الخاصة بك اليوم."
   }
 };
@@ -1790,7 +1790,7 @@ const ps: ForgeTranslations = {
     badges: "بیجونه"
   },
   hero: {
-    kicker: "NOXEL Forge - د بیک لینک تبادلې ایکوسیستم",
+    kicker: "NOXEL FORGE - د بیک لینک تبادلې ایکوسیستم",
     title: "خپل",
     titleAccent: "واک",
     subtitle: "د Alfred لخوا چک شوو سایټونو سره بیک لینکونه تبادله کړئ. کیفیت ضمانت شوی، سپام ناممکن دی. یو ورکړئ، یو واخلئ.",
@@ -1828,11 +1828,11 @@ const ps: ForgeTranslations = {
     descLabel: "لنډه توضیح",
     contentLabel: "اصلي مینځپانګه",
     contentHint: "اختیاري، Alfred ته د ښه تحلیل کولو کې مرسته کوي",
-    submitBtn: "NOXEL Forge ته وسپارئ",
+    submitBtn: "NOXEL FORGE ته وسپارئ",
     analyzing: "تحلیلیږي..."
   },
   pricing: {
-    kicker: "د NOXEL Forge نرخونه",
+    kicker: "د NOXEL FORGE نرخونه",
     title: "خپل",
     titleAccent: "واک شبکه",
     subtitle: "خپل سایټ کې د NOXEL بیج ښکاره کړئ او د هر درجې پر مهال ځانګړي تخفیفونه خلاص کړئ.",
@@ -1848,7 +1848,7 @@ const ps: ForgeTranslations = {
   },
   badge: {
     kicker: "خپل سایټ کې ښکاره کړئ",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "بیجونه",
     subtitle: "خپل سایټ فوټر کې هر بیج کاپي او پیسټ کړئ.",
     copy: "کوډ کاپي کړئ",
@@ -1858,7 +1858,7 @@ const ps: ForgeTranslations = {
   },
   cta: {
     kicker: "د فورج کولو لپاره چمتو یاست؟",
-    title: "NOXEL Forge سره یوځای شئ",
+    title: "NOXEL FORGE سره یوځای شئ",
     subtitle: "نن ورځ خپله تصدیق شوې بیک لینک شبکه جوړول پیل کړئ."
   }
 };
@@ -1871,7 +1871,7 @@ const ka: ForgeTranslations = {
     badges: "ბეჯები"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink-ების გაცვლის ეკოსისტემა",
+    kicker: "NOXEL FORGE - Backlink-ების გაცვლის ეკოსისტემა",
     title: "გამოჭედე შენი",
     titleAccent: "ავტორიტეტი",
     subtitle: "გაცვალე backlink-ები Alfred-ის მიერ გაფილტრულ დადასტურებულ საიტებთან. ხარისხი გარანტირებულია, სპამი შეუძლებელია. მიეცი ერთი, მიიღე ერთი.",
@@ -1879,7 +1879,7 @@ const ka: ForgeTranslations = {
     ctaDashboard: "ჩემი პანელი"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "დააგროვე ქულები ყოველ გაცვლაზე",
     giveOne: "მიეცი ერთი, მიიღე ერთი",
     giveOneDesc: "შენ აძლევ backlink-ს და იღებ უკან ერთს",
@@ -1892,7 +1892,7 @@ const ka: ForgeTranslations = {
   },
   directory: {
     kicker: "დირექტორია",
-    title: "დადასტურებული Forge საიტები",
+    title: "დადასტურებული FORGE საიტები",
     empty: "დირექტორია ამჟამად ცარიელია",
     emptyDesc: "იყავი პირველი, ვინც გაგზავნის საიტს.",
     loading: "დირექტორია იტვირთება...",
@@ -1909,11 +1909,11 @@ const ka: ForgeTranslations = {
     descLabel: "მოკლე აღწერა",
     contentLabel: "მთავარი კონტენტი",
     contentHint: "არასავალდებულო, ეხმარება Alfred-ს უკეთ გაანალიზებაში",
-    submitBtn: "NOXEL Forge-ში გაგზავნა",
+    submitBtn: "NOXEL FORGE-ში გაგზავნა",
     analyzing: "ანალიზი მიმდინარეობს..."
   },
   pricing: {
-    kicker: "NOXEL Forge ფასები",
+    kicker: "NOXEL FORGE ფასები",
     title: "ააგე შენი",
     titleAccent: "ავტორიტეტის ქსელი",
     subtitle: "გამოაჩინე NOXEL ბეჯი შენს საიტზე და განბლოკე ექსკლუზიური ფასდაკლებები ყოველ დონეზე.",
@@ -1929,7 +1929,7 @@ const ka: ForgeTranslations = {
   },
   badge: {
     kicker: "გამოაჩინე შენს საიტზე",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "ბეჯები",
     subtitle: "დააკოპირე და ჩასვი ნებისმიერი ბეჯი შენი საიტის footer-ში.",
     copy: "კოდის კოპირება",
@@ -1939,7 +1939,7 @@ const ka: ForgeTranslations = {
   },
   cta: {
     kicker: "მზად ხარ გამოსაჭედად?",
-    title: "შემოუერთდი NOXEL Forge-ს",
+    title: "შემოუერთდი NOXEL FORGE-ს",
     subtitle: "დაიწყე შენი დადასტურებული backlink ქსელის აგება დღესვე."
   }
 };
@@ -1952,7 +1952,7 @@ const na: ForgeTranslations = {
     badges: "Baj"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosistem Baklinkuia",
+    kicker: "NOXEL FORGE - Ekosistem Baklinkuia",
     title: "Wiawi ewi",
     titleAccent: "maron",
     subtitle: "Wiawi baklinkuia me wab iat ibɨwɨ Alfred. Inamaim ibuobuot, spam tsuri. Ania itak, anir itak.",
@@ -1960,7 +1960,7 @@ const na: ForgeTranslations = {
     ctaDashboard: "Daborod Itɨm"
   },
   stats: {
-    forgePoints: "Poenten Forge",
+    forgePoints: "Poenten FORGE",
     forgePointsDesc: "Kabwir poenten anen wiawi ariri",
     giveOne: "Ania itak, anir itak",
     giveOneDesc: "Eanibi baklinkuia, kabwir itak",
@@ -1968,12 +1968,12 @@ const na: ForgeTranslations = {
     alfredFiltersDesc: "Spam tsuri, nɨnɨ tsuri"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Wab ariri kabwir nɨmɨr anen 100 ibukin sɨnɨ 6 ñan inamaim"
   },
   directory: {
     kicker: "Dairekitore",
-    title: "Wab Forge Ibɨwɨ",
+    title: "Wab FORGE Ibɨwɨ",
     empty: "Dairekitore eoran nɨkɨ",
     emptyDesc: "Eirei wɨn wiawi wab itɨm.",
     loading: "Dairekitore ongɨ...",
@@ -1990,11 +1990,11 @@ const na: ForgeTranslations = {
     descLabel: "Nɨnɨ maraiwa",
     contentLabel: "Nɨnɨ irɨirɨ",
     contentHint: "tsuri ibuobuot, Alfred irɨir buobuot",
-    submitBtn: "Wiawi amen NOXEL Forge",
+    submitBtn: "Wiawi amen NOXEL FORGE",
     analyzing: "Irɨir ongɨ..."
   },
   pricing: {
-    kicker: "NOXEL Forge Irau",
+    kicker: "NOXEL FORGE Irau",
     title: "Wiawi ewi",
     titleAccent: "network maron",
     subtitle: "Bikin baj NOXEL amen wab itɨm me kabwir irau buobuot anen tier ariri.",
@@ -2010,7 +2010,7 @@ const na: ForgeTranslations = {
   },
   badge: {
     kicker: "Bikin amen wab itɨm",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Baj",
     subtitle: "Kopi me peis baj ariri amen futer wab itɨm.",
     copy: "Kopi snipet",
@@ -2020,7 +2020,7 @@ const na: ForgeTranslations = {
   },
   cta: {
     kicker: "Eirei wiawi?",
-    title: "Owiir NOXEL Forge",
+    title: "Owiir NOXEL FORGE",
     subtitle: "Ongɨ wiawi network baklinkuia ibɨwɨ itɨm nɨkɨ."
   }
 };
@@ -2033,7 +2033,7 @@ const gn: ForgeTranslations = {
     badges: "Insignia"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink Myakãvéva Renda",
+    kicker: "NOXEL FORGE - Backlink Myakãvéva Renda",
     title: "Japo nde",
     titleAccent: "autoridad",
     subtitle: "Jepuru backlink ne rógape ijehecháva Alfred ndive. Calidad oñemboguapyva, spam ndaipóri. Emombe'u peteĩ, erecibe peteĩ.",
@@ -2041,7 +2041,7 @@ const gn: ForgeTranslations = {
     ctaDashboard: "Che Tembiapo renda"
   },
   stats: {
-    forgePoints: "Forge Mba'eporu",
+    forgePoints: "FORGE Mba'eporu",
     forgePointsDesc: "Ereko mba'eporu oimeraẽva jepurúpe",
     giveOne: "Emombe'u peteĩ, erecibe peteĩ",
     giveOneDesc: "Emombe'u peteĩ backlink, erecibe peteĩ",
@@ -2049,12 +2049,12 @@ const gn: ForgeTranslations = {
     alfredFiltersDesc: "Spam ndaipóri, contenido genérico ndaipóri"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Oimeraẽva roga orecibe peteĩ puntaje 100 guive ojejapo señal de calidad 6 ndive"
   },
   directory: {
     kicker: "Directorio",
-    title: "Forge Roga Ijehecháva",
+    title: "FORGE Roga Ijehecháva",
     empty: "Directorio hína chupe",
     emptyDesc: "Eĩ tenonderã ne roga emandávo.",
     loading: "Oñecarga directorio...",
@@ -2071,11 +2071,11 @@ const gn: ForgeTranslations = {
     descLabel: "Descripción moĩmbýva",
     contentLabel: "Contenido yvate",
     contentHint: "ndojehechakuaái, Alfred ombojoavy porãvéva",
-    submitBtn: "Manda NOXEL Forge-pe",
+    submitBtn: "Manda NOXEL FORGE-pe",
     analyzing: "Oñehesa'ỹijo..."
   },
   pricing: {
-    kicker: "NOXEL Forge Tepy",
+    kicker: "NOXEL FORGE Tepy",
     title: "Japo nde",
     titleAccent: "red de autoridad",
     subtitle: "Ehecha NOXEL insignia ne rogápe ha eike descuento exclusivo oimeraẽva nivelpe.",
@@ -2091,7 +2091,7 @@ const gn: ForgeTranslations = {
   },
   badge: {
     kicker: "Ehecha ne rogápe",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Insignia",
     subtitle: "Copea ha pegua oimeraẽva insignia ne roga pie-pe.",
     copy: "Copea fragmento",
@@ -2101,7 +2101,7 @@ const gn: ForgeTranslations = {
   },
   cta: {
     kicker: "Eñerõ jajapo?",
-    title: "Eĩ NOXEL Forge-pe",
+    title: "Eĩ NOXEL FORGE-pe",
     subtitle: "Eñepyrũ nde backlink red ijehecháva jajapo ko árape."
   }
 };
@@ -2114,7 +2114,7 @@ const tk: ForgeTranslations = {
     badges: "Nyşanlar"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink Alyş-çalyş Ekosistemi",
+    kicker: "NOXEL FORGE - Backlink Alyş-çalyş Ekosistemi",
     title: "Öz",
     titleAccent: "abraýyňy",
     subtitle: "Alfred tarapyndan süzgüçlenen tassyklanan saýtlar bilen backlink alyşyň. Hil kepillendirildi, spam mümkin däl. Birini ber, birini al.",
@@ -2122,7 +2122,7 @@ const tk: ForgeTranslations = {
     ctaDashboard: "Meniň dolandyryş panelim"
   },
   stats: {
-    forgePoints: "Forge Nokatlary",
+    forgePoints: "FORGE Nokatlary",
     forgePointsDesc: "Her alyş-çalşykda nokat gazan",
     giveOne: "Birini ber, birini al",
     giveOneDesc: "Sen bir backlink berýärsiň, birini alýarsyň",
@@ -2130,12 +2130,12 @@ const tk: ForgeTranslations = {
     alfredFiltersDesc: "Hiç spam ýok, hiç umumy mazmun ýok"
   },
   trust: {
-    kicker: "Ynam Puany Forge",
+    kicker: "Ynam Puany FORGE",
     subtitle: "Her saýt 6 hil signalyna esaslanyp 100 bal üstünden baha alýar"
   },
   directory: {
     kicker: "Katalog",
-    title: "Tassyklanan Forge Saýtlary",
+    title: "Tassyklanan FORGE Saýtlary",
     empty: "Katalog häzirlikçe boş",
     emptyDesc: "Saýtyňyzy ilkinji bolup iberiň.",
     loading: "Katalog ýüklenýär...",
@@ -2152,11 +2152,11 @@ const tk: ForgeTranslations = {
     descLabel: "Gysga düşündiriş",
     contentLabel: "Esasy mazmun",
     contentHint: "islege bagly, Alfred-e has gowy derňemäge kömek edýär",
-    submitBtn: "NOXEL Forge-a iber",
+    submitBtn: "NOXEL FORGE-a iber",
     analyzing: "Derňelýär..."
   },
   pricing: {
-    kicker: "NOXEL Forge Bahalary",
+    kicker: "NOXEL FORGE Bahalary",
     title: "Öz",
     titleAccent: "ygtyýar toruňy",
     subtitle: "Saýtyňyzda NOXEL nyşanyny görkeziň we her derejedäki ýeňillikleri açyň.",
@@ -2172,7 +2172,7 @@ const tk: ForgeTranslations = {
   },
   badge: {
     kicker: "Saýtyňyzda görkeziň",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Nyşanlary",
     subtitle: "Islendik nyşany saýtyňyzyň aşagyndaky bölümine göçüriň we goýuň.",
     copy: "Kody göçür",
@@ -2182,7 +2182,7 @@ const tk: ForgeTranslations = {
   },
   cta: {
     kicker: "Başlamaga taýynmy?",
-    title: "NOXEL Forge-a goşulyň",
+    title: "NOXEL FORGE-a goşulyň",
     subtitle: "Tassyklanan backlink toruňyzy şu gün gurup başlaň."
   }
 };
@@ -2195,7 +2195,7 @@ const zu: ForgeTranslations = {
     badges: "Izimpawu"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink Exchange Ecosystem",
+    kicker: "NOXEL FORGE - Backlink Exchange Ecosystem",
     title: "Bumba",
     titleAccent: "igunya lakho",
     subtitle: "Shintshana ngezikhonkwane namawebhusayithi aqinisekisiwe ahlunyeleliswa u-Alfred. Ikhwalithi inikelelwe, ucwangco alwenzeki. Nika okukodwa, uthole okukodwa.",
@@ -2233,11 +2233,11 @@ const zu: ForgeTranslations = {
     descLabel: "Incazelo emfushane",
     contentLabel: "Okuqukethwe okuyinhloko",
     contentHint: "akudingeki, kusiza u-Alfred ukuhlaziya kangcono",
-    submitBtn: "Thumela ku-NOXEL Forge",
+    submitBtn: "Thumela ku-NOXEL FORGE",
     analyzing: "Iyahlaziya..."
   },
   pricing: {
-    kicker: "Amanani e-NOXEL Forge",
+    kicker: "Amanani e-NOXEL FORGE",
     title: "Yakha",
     titleAccent: "inethiwekhi yegunya lakho",
     subtitle: "Bonisa uphawu lwe-NOXEL esayithini lakho uvule izaphulelo ezikhethekile kumazinga wonke.",
@@ -2253,7 +2253,7 @@ const zu: ForgeTranslations = {
   },
   badge: {
     kicker: "Bonisa esayithini lakho",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Izimpawu",
     subtitle: "Kopisha ufake noma yiluphi uphawu ekhasini elingezansi lesayithi lakho.",
     copy: "Kopisha isiqephu",
@@ -2263,7 +2263,7 @@ const zu: ForgeTranslations = {
   },
   cta: {
     kicker: "Ulungele ukubumba?",
-    title: "Joyina i-NOXEL Forge",
+    title: "Joyina i-NOXEL FORGE",
     subtitle: "Qala ukwakha inethiwekhi yakho yezikhonkwane eziqinisekisiwe namuhla."
   }
 };
@@ -2276,7 +2276,7 @@ const pt: ForgeTranslations = {
     badges: "Emblemas"
   },
   hero: {
-    kicker: "NOXEL Forge - Ecossistema de Troca de Backlinks",
+    kicker: "NOXEL FORGE - Ecossistema de Troca de Backlinks",
     title: "Forje sua",
     titleAccent: "autoridade",
     subtitle: "Troque backlinks com sites verificados filtrados pelo Alfred. Qualidade garantida, spam impossível. Dê um, receba um.",
@@ -2284,7 +2284,7 @@ const pt: ForgeTranslations = {
     ctaDashboard: "Meu Painel"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Ganhe pontos em cada troca",
     giveOne: "Dê um, receba um",
     giveOneDesc: "Você dá um backlink, você recebe um de volta",
@@ -2292,12 +2292,12 @@ const pt: ForgeTranslations = {
     alfredFiltersDesc: "Zero spam, zero conteúdo genérico"
   },
   trust: {
-    kicker: "Forge de Pontuação de Confiança",
+    kicker: "FORGE de Pontuação de Confiança",
     subtitle: "Cada site recebe uma pontuação de 0 a 100 com base em 6 sinais de qualidade"
   },
   directory: {
     kicker: "Diretório",
-    title: "Sites Forge Verificados",
+    title: "Sites FORGE Verificados",
     empty: "O diretório está vazio por enquanto",
     emptyDesc: "Seja o primeiro a enviar seu site.",
     loading: "Carregando diretório...",
@@ -2314,11 +2314,11 @@ const pt: ForgeTranslations = {
     descLabel: "Descrição curta",
     contentLabel: "Conteúdo principal",
     contentHint: "opcional, ajuda o Alfred a analisar melhor",
-    submitBtn: "Enviar para o NOXEL Forge",
+    submitBtn: "Enviar para o NOXEL FORGE",
     analyzing: "Analisando..."
   },
   pricing: {
-    kicker: "Preços do NOXEL Forge",
+    kicker: "Preços do NOXEL FORGE",
     title: "Construa sua",
     titleAccent: "rede de autoridade",
     subtitle: "Exiba o emblema NOXEL no seu site e desbloqueie descontos exclusivos em cada plano.",
@@ -2334,7 +2334,7 @@ const pt: ForgeTranslations = {
   },
   badge: {
     kicker: "Exiba no seu site",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Emblemas",
     subtitle: "Copie e cole qualquer emblema no rodapé do seu site.",
     copy: "Copiar código",
@@ -2344,7 +2344,7 @@ const pt: ForgeTranslations = {
   },
   cta: {
     kicker: "Pronto para forjar?",
-    title: "Junte-se ao NOXEL Forge",
+    title: "Junte-se ao NOXEL FORGE",
     subtitle: "Comece a construir sua rede de backlinks verificados hoje."
   }
 };
@@ -2357,7 +2357,7 @@ const nb: ForgeTranslations = {
     badges: "Merker"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink-utvekslingsøkosystem",
+    kicker: "NOXEL FORGE - Backlink-utvekslingsøkosystem",
     title: "Smi din",
     titleAccent: "autoritet",
     subtitle: "Utveksle backlenker med verifiserte nettsteder filtrert av Alfred. Kvalitet garantert, spam umulig. Gi én, få én.",
@@ -2365,7 +2365,7 @@ const nb: ForgeTranslations = {
     ctaDashboard: "Mitt kontrollpanel"
   },
   stats: {
-    forgePoints: "Forge-poeng",
+    forgePoints: "FORGE-poeng",
     forgePointsDesc: "Tjen poeng ved hver utveksling",
     giveOne: "Gi én, få én",
     giveOneDesc: "Du gir en backlenke, du får én tilbake",
@@ -2378,7 +2378,7 @@ const nb: ForgeTranslations = {
   },
   directory: {
     kicker: "Katalog",
-    title: "Verifiserte Forge-nettsteder",
+    title: "Verifiserte FORGE-nettsteder",
     empty: "Katalogen er tom foreløpig",
     emptyDesc: "Vær den første til å sende inn nettstedet ditt.",
     loading: "Laster katalog...",
@@ -2395,11 +2395,11 @@ const nb: ForgeTranslations = {
     descLabel: "Kort beskrivelse",
     contentLabel: "Hovedinnhold",
     contentHint: "valgfritt, hjelper Alfred med å analysere bedre",
-    submitBtn: "Send inn til NOXEL Forge",
+    submitBtn: "Send inn til NOXEL FORGE",
     analyzing: "Analyserer..."
   },
   pricing: {
-    kicker: "NOXEL Forge-priser",
+    kicker: "NOXEL FORGE-priser",
     title: "Bygg ditt",
     titleAccent: "autoritetsnettverk",
     subtitle: "Vis NOXEL-merket på nettstedet ditt og lås opp eksklusive rabatter på hvert nivå.",
@@ -2415,7 +2415,7 @@ const nb: ForgeTranslations = {
   },
   badge: {
     kicker: "Vis på nettstedet ditt",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Merker",
     subtitle: "Kopier og lim inn et merke i bunnteksten på nettstedet ditt.",
     copy: "Kopier kode",
@@ -2425,7 +2425,7 @@ const nb: ForgeTranslations = {
   },
   cta: {
     kicker: "Klar til å smi?",
-    title: "Bli med i NOXEL Forge",
+    title: "Bli med i NOXEL FORGE",
     subtitle: "Begynn å bygge ditt verifiserte backlenkenettverk i dag."
   }
 };
@@ -2438,7 +2438,7 @@ const so: ForgeTranslations = {
     badges: "Calaamadaha"
   },
   hero: {
-    kicker: "NOXEL Forge - Nidaamka Isweydaarsiga Backlink",
+    kicker: "NOXEL FORGE - Nidaamka Isweydaarsiga Backlink",
     title: "Dhis",
     titleAccent: "awoortaada",
     subtitle: "Isweydaarso backlinks goobaha la xaqiijiyay ee Alfred shaandheeyay. Tayada la dammaanad qaaday, spam ma suurtogasho. Sii mid, hel mid.",
@@ -2446,7 +2446,7 @@ const so: ForgeTranslations = {
     ctaDashboard: "Xarunteyda Xogta"
   },
   stats: {
-    forgePoints: "Dhibcaha Forge",
+    forgePoints: "Dhibcaha FORGE",
     forgePointsDesc: "Ku kasbi dhibco isweydaarsiga kasta",
     giveOne: "Sii mid, hel mid",
     giveOneDesc: "Waxaad siisaa backlink, waxaadna heshaa mid kale",
@@ -2454,12 +2454,12 @@ const so: ForgeTranslations = {
     alfredFiltersDesc: "Spam ma jiro, waxyaabo guud ah ma jiraan"
   },
   trust: {
-    kicker: "Dhibcaha Kalsooni Forge",
+    kicker: "Dhibcaha Kalsooni FORGE",
     subtitle: "Goob kasta waxay hesheysaa dhibco ka mid ah 100 iyadoo ku saleysan 6 calaamadood oo tayo"
   },
   directory: {
     kicker: "Liiska",
-    title: "Goobaha Forge ee La Xaqiijiyay",
+    title: "Goobaha FORGE ee La Xaqiijiyay",
     empty: "Liiska wuu madhan yahay hadda",
     emptyDesc: "Noqo kii ugu horreeyay ee goobtiisa gudbiyo.",
     loading: "Liiska waa la soo rarayo...",
@@ -2476,11 +2476,11 @@ const so: ForgeTranslations = {
     descLabel: "Sharaxaad gaaban",
     contentLabel: "Waxa ugu weyn",
     contentHint: "ikhtiyaari, Alfred u caawiya falanqayn wanaagsan",
-    submitBtn: "Gudbi NOXEL Forge",
+    submitBtn: "Gudbi NOXEL FORGE",
     analyzing: "Waa la falanqaynayaa..."
   },
   pricing: {
-    kicker: "Qiimaha NOXEL Forge",
+    kicker: "Qiimaha NOXEL FORGE",
     title: "Dhis",
     titleAccent: "shabakaddaada awooda",
     subtitle: "Soo bandhig calaamadda NOXEL goobtagaaga oo fur dhimisyo gaar ah gobol kasta.",
@@ -2496,7 +2496,7 @@ const so: ForgeTranslations = {
   },
   badge: {
     kicker: "Ku soo bandhig goobtagaaga",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Calaamadaha",
     subtitle: "Koobi oo ku dhejiso calaamad kasta footer goobtagaaga.",
     copy: "Koobi qoraalka",
@@ -2506,7 +2506,7 @@ const so: ForgeTranslations = {
   },
   cta: {
     kicker: "Diyaar baad u tahay in aad dhisato?",
-    title: "Ku biir NOXEL Forge",
+    title: "Ku biir NOXEL FORGE",
     subtitle: "Bilow dhisida shabakaddaada backlink ee la xaqiijiyay maanta."
   }
 };
@@ -2519,7 +2519,7 @@ const ay: ForgeTranslations = {
     badges: "Arkatanakapa"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink Aynacha Jakawipacha",
+    kicker: "NOXEL FORGE - Backlink Aynacha Jakawipacha",
     title: "Lurta",
     titleAccent: "kamachipa",
     subtitle: "Alfred katatañataki sint'ayata sitionakampiw backlink aynacha. Aliccha khuskhusitawa, spam jan utjirakiti. Mayni qu, mayni chuymata.",
@@ -2527,7 +2527,7 @@ const ay: ForgeTranslations = {
     ctaDashboard: "Nayana Dashboard"
   },
   stats: {
-    forgePoints: "Forge Puntunaka",
+    forgePoints: "FORGE Puntunaka",
     forgePointsDesc: "Sapa aynacharuw puntu lurata",
     giveOne: "Mayni qu, mayni chuymata",
     giveOneDesc: "Mayni backlink qunsta, mayni kutipata",
@@ -2535,12 +2535,12 @@ const ay: ForgeTranslations = {
     alfredFiltersDesc: "Jan spam, jan irnaqawi katutaki"
   },
   trust: {
-    kicker: "Iñnapachana Puntupacha Forge",
+    kicker: "Iñnapachana Puntupacha FORGE",
     subtitle: "Sapa sitiow 100 ukxaru puntu japxiwa 6 aliccha arst'awimpi"
   },
   directory: {
     kicker: "Directorio",
-    title: "Sint'ayata Forge Sitionakapa",
+    title: "Sint'ayata FORGE Sitionakapa",
     empty: "Directoriow kunasa janiw utjkiti kunanaktsti",
     emptyDesc: "Nayarakiw nayraqatax sitiomasti apanipaña.",
     loading: "Directorio kargayasiwa...",
@@ -2557,11 +2557,11 @@ const ay: ForgeTranslations = {
     descLabel: "Jisk'a utt'ayaña",
     contentLabel: "Nayr amuyupa",
     contentHint: "jan munaspa, Alfred suma uñakipañatakiw yanapxiwa",
-    submitBtn: "NOXEL Forge ukaru apanipaña",
+    submitBtn: "NOXEL FORGE ukaru apanipaña",
     analyzing: "Uñakipayasiwa..."
   },
   pricing: {
-    kicker: "NOXEL Forge Chanipacha",
+    kicker: "NOXEL FORGE Chanipacha",
     title: "Lurta",
     titleAccent: "kamachi archimpi",
     subtitle: "NOXEL arkata sitiomastxa churta ukatx sapa nivelana exclusivo descuentonaka jikxatañataki.",
@@ -2577,7 +2577,7 @@ const ay: ForgeTranslations = {
   },
   badge: {
     kicker: "Sitiomastxa churata",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Arkatanakapa",
     subtitle: "Mayni arkata copiyata sitiomastxa footeraru pegata.",
     copy: "Snippet copiyaña",
@@ -2587,7 +2587,7 @@ const ay: ForgeTranslations = {
   },
   cta: {
     kicker: "Lurañataki wakicht'asktaxa?",
-    title: "NOXEL Forge ukaru tantachisiña",
+    title: "NOXEL FORGE ukaru tantachisiña",
     subtitle: "Jichha sint'ayata backlink archimasti lurañataki qalltaña."
   }
 };
@@ -2600,7 +2600,7 @@ const tl: ForgeTranslations = {
     badges: "Mga Badge"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink Exchange Ecosystem",
+    kicker: "NOXEL FORGE - Backlink Exchange Ecosystem",
     title: "Ihubog ang iyong",
     titleAccent: "awtoridad",
     subtitle: "Mag-exchange ng mga backlink sa mga verified na site na sinala ni Alfred. Kalidad na garantisado, imposibleng may spam. Magbigay ng isa, makakuha ng isa.",
@@ -2608,7 +2608,7 @@ const tl: ForgeTranslations = {
     ctaDashboard: "Ang Aking Dashboard"
   },
   stats: {
-    forgePoints: "Mga Forge Points",
+    forgePoints: "Mga FORGE Points",
     forgePointsDesc: "Kumita ng mga puntos sa bawat palitan",
     giveOne: "Magbigay ng isa, makakuha ng isa",
     giveOneDesc: "Magbibigay ka ng backlink, makakakuha ka ng isa pabalik",
@@ -2616,12 +2616,12 @@ const tl: ForgeTranslations = {
     alfredFiltersDesc: "Zero spam, zero generic na nilalaman"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Ang bawat site ay tumatanggap ng iskor mula 100 batay sa 6 na signal ng kalidad"
   },
   directory: {
     kicker: "Direktoryo",
-    title: "Mga Verified na Forge Site",
+    title: "Mga Verified na FORGE Site",
     empty: "Ang direktoryo ay walang laman sa ngayon",
     emptyDesc: "Maging una sa pagsumite ng iyong site.",
     loading: "Naglo-load ng direktoryo...",
@@ -2638,11 +2638,11 @@ const tl: ForgeTranslations = {
     descLabel: "Maikling paglalarawan",
     contentLabel: "Pangunahing nilalaman",
     contentHint: "opsyonal, nakakatulong kay Alfred na mas mapabuti ang pagsusuri",
-    submitBtn: "Isumite sa NOXEL Forge",
+    submitBtn: "Isumite sa NOXEL FORGE",
     analyzing: "Sinusuri..."
   },
   pricing: {
-    kicker: "NOXEL Forge Pagpepresyo",
+    kicker: "NOXEL FORGE Pagpepresyo",
     title: "Buuin ang iyong",
     titleAccent: "network ng awtoridad",
     subtitle: "Ipakita ang badge ng NOXEL sa iyong site at i-unlock ang mga eksklusibong diskwento sa bawat antas.",
@@ -2658,7 +2658,7 @@ const tl: ForgeTranslations = {
   },
   badge: {
     kicker: "Ipakita sa iyong site",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Mga Badge",
     subtitle: "Kopyahin at i-paste ang anumang badge sa footer ng iyong site.",
     copy: "Kopyahin ang snippet",
@@ -2668,7 +2668,7 @@ const tl: ForgeTranslations = {
   },
   cta: {
     kicker: "Handa nang mag-forge?",
-    title: "Sumali sa NOXEL Forge",
+    title: "Sumali sa NOXEL FORGE",
     subtitle: "Simulan ang pagbuo ng iyong verified na backlink network ngayon."
   }
 };
@@ -2681,7 +2681,7 @@ const lt: ForgeTranslations = {
     badges: "Ženkleliai"
   },
   hero: {
-    kicker: "NOXEL Forge - Nuorodų mainų ekosistema",
+    kicker: "NOXEL FORGE - Nuorodų mainų ekosistema",
     title: "Kurkite savo",
     titleAccent: "autoritetą",
     subtitle: "Keiskitės nuorodomis su Alfred patikrintais svetainėmis. Kokybė garantuota, šiukšlės neįmanomos. Duok vieną, gauk vieną.",
@@ -2689,7 +2689,7 @@ const lt: ForgeTranslations = {
     ctaDashboard: "Mano valdymo skydelis"
   },
   stats: {
-    forgePoints: "Forge taškai",
+    forgePoints: "FORGE taškai",
     forgePointsDesc: "Uždirbkite taškų už kiekvieną mainus",
     giveOne: "Duok vieną, gauk vieną",
     giveOneDesc: "Jūs duodate nuorodą – gausite nuorodą atgal",
@@ -2702,7 +2702,7 @@ const lt: ForgeTranslations = {
   },
   directory: {
     kicker: "Katalogas",
-    title: "Patikrintos Forge svetainės",
+    title: "Patikrintos FORGE svetainės",
     empty: "Katalogas kol kas tuščias",
     emptyDesc: "Būkite pirmasis, pateikęs savo svetainę.",
     loading: "Katalogas kraunamas...",
@@ -2719,11 +2719,11 @@ const lt: ForgeTranslations = {
     descLabel: "Trumpas aprašymas",
     contentLabel: "Pagrindinis turinys",
     contentHint: "neprivaloma, padeda Alfred geriau analizuoti",
-    submitBtn: "Pateikti į NOXEL Forge",
+    submitBtn: "Pateikti į NOXEL FORGE",
     analyzing: "Analizuojama..."
   },
   pricing: {
-    kicker: "NOXEL Forge kainos",
+    kicker: "NOXEL FORGE kainos",
     title: "Kurkite savo",
     titleAccent: "autoritetų tinklą",
     subtitle: "Rodykite NOXEL ženklelį savo svetainėje ir atrakinkite išskirtines nuolaidas kiekviename plane.",
@@ -2739,7 +2739,7 @@ const lt: ForgeTranslations = {
   },
   badge: {
     kicker: "Rodykite savo svetainėje",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "ženkleliai",
     subtitle: "Nukopijuokite ir įklijuokite bet kurį ženklelį į savo svetainės poraštę.",
     copy: "Kopijuoti kodą",
@@ -2749,7 +2749,7 @@ const lt: ForgeTranslations = {
   },
   cta: {
     kicker: "Pasiruošę kurti?",
-    title: "Prisijunkite prie NOXEL Forge",
+    title: "Prisijunkite prie NOXEL FORGE",
     subtitle: "Pradėkite kurti savo patikrintą nuorodų tinklą jau šiandien."
   }
 };
@@ -2762,7 +2762,7 @@ const kg: ForgeTranslations = {
     badges: "Bibadge"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosisteme ya Kubadilishana Backlink",
+    kicker: "NOXEL FORGE - Ekosisteme ya Kubadilishana Backlink",
     title: "Buka",
     titleAccent: "mamlaka yako",
     subtitle: "Badilishana backlink na masaiti yakinifu yaliyochujwa na Alfred. Ubora wahakikishwa, spam haiwezekani. Pana moja, pata moja.",
@@ -2770,7 +2770,7 @@ const kg: ForgeTranslations = {
     ctaDashboard: "Tableau yangu ya bord"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Pata pointe kwa kila kubadilishana",
     giveOne: "Pana moja, pata moja",
     giveOneDesc: "Upana backlink moja, unapata moja",
@@ -2778,12 +2778,12 @@ const kg: ForgeTranslations = {
     alfredFiltersDesc: "Spam zero, content ya kawaida zero"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Kila saiti ipata pointe kati ya 100 kulingana na alama 6 za ubora"
   },
   directory: {
     kicker: "Saraka",
-    title: "Masaiti Yakinifu ya Forge",
+    title: "Masaiti Yakinifu ya FORGE",
     empty: "Saraka i tupu sasa hivi",
     emptyDesc: "Kuwa wa kwanza kutuma saiti yako.",
     loading: "Kupakia saraka...",
@@ -2800,11 +2800,11 @@ const kg: ForgeTranslations = {
     descLabel: "Maelezo mafupi",
     contentLabel: "Maudhui makuu",
     contentHint: "si lazima, inasaidia Alfred kuchambua vizuri zaidi",
-    submitBtn: "Tuma kwa NOXEL Forge",
+    submitBtn: "Tuma kwa NOXEL FORGE",
     analyzing: "Inachambua..."
   },
   pricing: {
-    kicker: "Mitengo ya NOXEL Forge",
+    kicker: "Mitengo ya NOXEL FORGE",
     title: "Jenga",
     titleAccent: "mtandao wa mamlaka yako",
     subtitle: "Onyesha badge ya NOXEL kwenye saiti yako na fungua punguzo maalum kwa kila ngazi.",
@@ -2820,7 +2820,7 @@ const kg: ForgeTranslations = {
   },
   badge: {
     kicker: "Onyesha kwenye saiti yako",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Bibadge",
     subtitle: "Nakili na ubandike badge yoyote kwenye footer ya saiti yako.",
     copy: "Nakili kipande",
@@ -2830,7 +2830,7 @@ const kg: ForgeTranslations = {
   },
   cta: {
     kicker: "Uko tayari kutengeneza?",
-    title: "Jiunge na NOXEL Forge",
+    title: "Jiunge na NOXEL FORGE",
     subtitle: "Anza kujenga mtandao wako wa backlink yakinifu leo."
   }
 };
@@ -2843,7 +2843,7 @@ const gv: ForgeTranslations = {
     badges: "Badgeyn"
   },
   hero: {
-    kicker: "NOXEL Forge - Ecosystem Coonrey Backlink",
+    kicker: "NOXEL FORGE - Ecosystem Coonrey Backlink",
     title: "Jeant dty",
     titleAccent: "ughthassys",
     subtitle: "Coonrey backlinkaghyn lesh ynnydyn prowalit er nyn lhiggey liorish Alfred. Caaill garantit, spam neu-phossible. Cur fer, fow fer.",
@@ -2851,7 +2851,7 @@ const gv: ForgeTranslations = {
     ctaDashboard: "My Daahboard"
   },
   stats: {
-    forgePoints: "Pointyn Forge",
+    forgePoints: "Pointyn FORGE",
     forgePointsDesc: "Cosne pointyn er dy chooilley coonrey",
     giveOne: "Cur fer, fow fer",
     giveOneDesc: "T'ou cur backlink, t'ou geddyn fer erash",
@@ -2859,12 +2859,12 @@ const gv: ForgeTranslations = {
     alfredFiltersDesc: "Spam erbee, cummey coontyssagh erbee"
   },
   trust: {
-    kicker: "Forge Scor Treishteil",
+    kicker: "FORGE Scor Treishteil",
     subtitle: "Ta dy chooilley ynnyd geddyn scor ass 100 er y steat jeh 6 cowraghyn caaill"
   },
   directory: {
     kicker: "Lioarlann",
-    title: "Ynnydyn Forge Prowalit",
+    title: "Ynnydyn FORGE Prowalit",
     empty: "Ta'n lioarlann follym ec y traa t'ayn",
     emptyDesc: "Bee yn chied fer dy chur stiagh dty ynnyd.",
     loading: "Kiartaghey lioarlann...",
@@ -2881,11 +2881,11 @@ const gv: ForgeTranslations = {
     descLabel: "Myn-insh giare",
     contentLabel: "Ard-chooid",
     contentHint: "reiht, cooney lesh Alfred jannoo bun-ronsaghey ny share",
-    submitBtn: "Cur stiagh gys NOXEL Forge",
+    submitBtn: "Cur stiagh gys NOXEL FORGE",
     analyzing: "Scrutaghey..."
   },
   pricing: {
-    kicker: "Priceil NOXEL Forge",
+    kicker: "Priceil NOXEL FORGE",
     title: "Trog dty",
     titleAccent: "lieen ughthassys",
     subtitle: "Soilshee badge NOXEL er dty ynnyd as feddyn lhiasaghyn ry-lhiassaghey er dy chooilley chast.",
@@ -2901,7 +2901,7 @@ const gv: ForgeTranslations = {
   },
   badge: {
     kicker: "Soilshee er dty ynnyd",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Badgeyn",
     subtitle: "Coip as cur stiagh badge erbee ayns bun-choshee dty ynnyd.",
     copy: "Coip myr-shen",
@@ -2911,7 +2911,7 @@ const gv: ForgeTranslations = {
   },
   cta: {
     kicker: "Aarloo dy jeant?",
-    title: "Gow ayrn ayns NOXEL Forge",
+    title: "Gow ayrn ayns NOXEL FORGE",
     subtitle: "Toshiaght troggal dty lieen backlink prowalit jiu."
   }
 };
@@ -2924,7 +2924,7 @@ const qu: ForgeTranslations = {
     badges: "Señalkuna"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink Aynaynin Ecosystem",
+    kicker: "NOXEL FORGE - Backlink Aynaynin Ecosystem",
     title: "Ruway kikiyki",
     titleAccent: "autoridad",
     subtitle: "Aynaykuy backlinkkunata Alfred llajtachiski sitiokunawan. Kalidad suyasqa, spam mana atikuqchu. Huqta quy, huqta chasqiy.",
@@ -2932,7 +2932,7 @@ const qu: ForgeTranslations = {
     ctaDashboard: "Ñuqa kamachiy panqay"
   },
   stats: {
-    forgePoints: "Forge Puntokuna",
+    forgePoints: "FORGE Puntokuna",
     forgePointsDesc: "Sapa aynaynimpi puntokunayta huñuy",
     giveOne: "Huqta quy, huqta chasqiy",
     giveOneDesc: "Huq backlink qunki, huqtam chasqinki",
@@ -2940,12 +2940,12 @@ const qu: ForgeTranslations = {
     alfredFiltersDesc: "Mana spam, mana sapan contenido"
   },
   trust: {
-    kicker: "Siq'i Qillqa Forge",
+    kicker: "Siq'i Qillqa FORGE",
     subtitle: "Sapa sitio 100 puntomanta qillqata chasqin 6 kallpa señalkunapi"
   },
   directory: {
     kicker: "Directorio",
-    title: "Llajtasqa Forge Sitiokuna",
+    title: "Llajtasqa FORGE Sitiokuna",
     empty: "Directorio kunanqa ch'usaqmi",
     emptyDesc: "Ñawpaqpi sitionkita apaykuy.",
     loading: "Directorio kargakuchkan...",
@@ -2962,11 +2962,11 @@ const qu: ForgeTranslations = {
     descLabel: "Pichqa willakuy",
     contentLabel: "Hatun contenido",
     contentHint: "mana munasqachu, Alfred aswan allinta qhaway atinampaq yanapan",
-    submitBtn: "NOXEL Forge nisqaman apaykuy",
+    submitBtn: "NOXEL FORGE nisqaman apaykuy",
     analyzing: "Lliwmi qhawakuchkan..."
   },
   pricing: {
-    kicker: "NOXEL Forge Chanin",
+    kicker: "NOXEL FORGE Chanin",
     title: "Ruway kikiyki",
     titleAccent: "autoridad red",
     subtitle: "NOXEL señalta sitionkipi rikuchiy ayllunmi sapa tipopin chanin allichaykukunata paschan.",
@@ -2982,7 +2982,7 @@ const qu: ForgeTranslations = {
   },
   badge: {
     kicker: "Sitionkipi rikuchiy",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Señalkuna",
     subtitle: "Mayqen señaltapas sitionkip chawpinpi copiaykuy churankitaq.",
     copy: "Snippet copiaykuy",
@@ -2992,7 +2992,7 @@ const qu: ForgeTranslations = {
   },
   cta: {
     kicker: "Ruwanapaqchu?,",
-    title: "NOXEL Forge nisqaman yapakuy",
+    title: "NOXEL FORGE nisqaman yapakuy",
     subtitle: "Kunanmi llajtasqa backlink redniykita ruwayta qallariy."
   }
 };
@@ -3005,7 +3005,7 @@ const sq: ForgeTranslations = {
     badges: "Distinktivët"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosistemi i Shkëmbimit të Backlink-ëve",
+    kicker: "NOXEL FORGE - Ekosistemi i Shkëmbimit të Backlink-ëve",
     title: "Forgo",
     titleAccent: "autoritetin tënd",
     subtitle: "Shkëmbe backlink-e me faqe të verifikuara të filtruara nga Alfred. Cilësia e garantuar, spam i pamundur. Jep një, merr një.",
@@ -3013,7 +3013,7 @@ const sq: ForgeTranslations = {
     ctaDashboard: "Paneli im"
   },
   stats: {
-    forgePoints: "Pikët e Forge",
+    forgePoints: "Pikët e FORGE",
     forgePointsDesc: "Fito pikë me çdo shkëmbim",
     giveOne: "Jep një, merr një",
     giveOneDesc: "Jep një backlink, merr një mbrapsht",
@@ -3021,12 +3021,12 @@ const sq: ForgeTranslations = {
     alfredFiltersDesc: "Zero spam, zero përmbajtje gjenerike"
   },
   trust: {
-    kicker: "Forge i Rezultatit të Besueshmërisë",
+    kicker: "FORGE i Rezultatit të Besueshmërisë",
     subtitle: "Çdo faqe merr një rezultat nga 100 bazuar në 6 sinjale cilësie"
   },
   directory: {
     kicker: "Drejtoria",
-    title: "Faqet e Verifikuara të Forge",
+    title: "Faqet e Verifikuara të FORGE",
     empty: "Drejtoria është bosh për momentin",
     emptyDesc: "Bëhu i pari që dërgon faqen tënde.",
     loading: "Po ngarkohet drejtoria...",
@@ -3043,11 +3043,11 @@ const sq: ForgeTranslations = {
     descLabel: "Përshkrim i shkurtër",
     contentLabel: "Përmbajtja kryesore",
     contentHint: "opsionale, ndihmon Alfred të analizojë më mirë",
-    submitBtn: "Dërgo në NOXEL Forge",
+    submitBtn: "Dërgo në NOXEL FORGE",
     analyzing: "Po analizohet..."
   },
   pricing: {
-    kicker: "Çmimet e NOXEL Forge",
+    kicker: "Çmimet e NOXEL FORGE",
     title: "Ndërto",
     titleAccent: "rrjetin tënd të autoritetit",
     subtitle: "Shfaq distinktivun NOXEL në faqen tënde dhe zhblloko zbritje ekskluzive në çdo nivel.",
@@ -3063,7 +3063,7 @@ const sq: ForgeTranslations = {
   },
   badge: {
     kicker: "Shfaq në faqen tënde",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Distinktivët",
     subtitle: "Kopjo dhe ngjit çdo distinktiv në fundin e faqes tënde.",
     copy: "Kopjo fragmentin",
@@ -3073,7 +3073,7 @@ const sq: ForgeTranslations = {
   },
   cta: {
     kicker: "Gati të forgoing?",
-    title: "Bashkohu me NOXEL Forge",
+    title: "Bashkohu me NOXEL FORGE",
     subtitle: "Fillo të ndërtosh rrjetin tënd të verifikuar të backlink-ëve sot."
   }
 };
@@ -3086,7 +3086,7 @@ const az: ForgeTranslations = {
     badges: "Nişanlar"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlinklərin Mübadiləsi Ekosistemi",
+    kicker: "NOXEL FORGE - Backlinklərin Mübadiləsi Ekosistemi",
     title: "Avtoritetinizi",
     titleAccent: "formalaşdırın",
     subtitle: "Alfred tərəfindən filtrlənmiş yoxlanılmış saytlarla backlinkləri mübadilə edin. Keyfiyyət təmin edilir, spam mümkün deyil. Birini ver, birini al.",
@@ -3094,7 +3094,7 @@ const az: ForgeTranslations = {
     ctaDashboard: "Mənim İdarə panelim"
   },
   stats: {
-    forgePoints: "Forge Xalları",
+    forgePoints: "FORGE Xalları",
     forgePointsDesc: "Hər mübadilədə xal qazanın",
     giveOne: "Birini ver, birini al",
     giveOneDesc: "Bir backlink verirsiniz, bir backlink alırsınız",
@@ -3107,7 +3107,7 @@ const az: ForgeTranslations = {
   },
   directory: {
     kicker: "Kataloq",
-    title: "Yoxlanılmış Forge Saytları",
+    title: "Yoxlanılmış FORGE Saytları",
     empty: "Kataloq hələlik boşdur",
     emptyDesc: "Saytınızı ilk təqdim edən siz olun.",
     loading: "Kataloq yüklənir...",
@@ -3124,11 +3124,11 @@ const az: ForgeTranslations = {
     descLabel: "Qısa təsvir",
     contentLabel: "Əsas məzmun",
     contentHint: "isteğe bağlı, Alfred-in daha yaxşı təhlil etməsinə kömək edir",
-    submitBtn: "NOXEL Forge-a təqdim et",
+    submitBtn: "NOXEL FORGE-a təqdim et",
     analyzing: "Təhlil edilir..."
   },
   pricing: {
-    kicker: "NOXEL Forge Qiymətləri",
+    kicker: "NOXEL FORGE Qiymətləri",
     title: "Avtoritet",
     titleAccent: "şəbəkənizi qurun",
     subtitle: "Saytınızda NOXEL nişanını nümayiş etdirin və hər səviyyədə eksklüziv endirimlərin kilidini açın.",
@@ -3144,7 +3144,7 @@ const az: ForgeTranslations = {
   },
   badge: {
     kicker: "Saytınızda nümayiş etdirin",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Nişanları",
     subtitle: "İstənilən nişanı saytınızın altbilgisinə kopyalayıb yapışdırın.",
     copy: "Kodu kopyala",
@@ -3154,7 +3154,7 @@ const az: ForgeTranslations = {
   },
   cta: {
     kicker: "Formalaşdırmağa hazırsınız?",
-    title: "NOXEL Forge-a qoşulun",
+    title: "NOXEL FORGE-a qoşulun",
     subtitle: "Bu gün yoxlanılmış backlink şəbəkənizi qurmağa başlayın."
   }
 };
@@ -3167,7 +3167,7 @@ const nd: ForgeTranslations = {
     badges: "Izibaxa"
   },
   hero: {
-    kicker: "NOXEL Forge - Indawo yokushintshanisa izikhonkwane",
+    kicker: "NOXEL FORGE - Indawo yokushintshanisa izikhonkwane",
     title: "Akha",
     titleAccent: "igunya lakho",
     subtitle: "Shintshanisa izikhonkwane nezizinda eziqinisekisiwe ezihlaziywa ngu-Alfred. Ikhwalithi iqinisekisiwe, uSPAM kawukwenzeki. Nika elinye, thola elinye.",
@@ -3205,11 +3205,11 @@ const nd: ForgeTranslations = {
     descLabel: "Incazelo emfitshane",
     contentLabel: "Okuqukethwe okuyinhloko",
     contentHint: "akudingangi, kusiza u-Alfred ukuhlaziya kangcono",
-    submitBtn: "Thumela ku-NOXEL Forge",
+    submitBtn: "Thumela ku-NOXEL FORGE",
     analyzing: "Iyahlaziya..."
   },
   pricing: {
-    kicker: "Amanani e-NOXEL Forge",
+    kicker: "Amanani e-NOXEL FORGE",
     title: "Akha",
     titleAccent: "inethiwekhi yegunya lakho",
     subtitle: "Bonisa ibheji le-NOXEL esizindeni sakho futhi uvule izaphulelo ezikhethekile kumazinga onke.",
@@ -3225,7 +3225,7 @@ const nd: ForgeTranslations = {
   },
   badge: {
     kicker: "Bonisa esizindeni sakho",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Izibaxa",
     subtitle: "Kopisha bese ubeka noma iyiphi ibheji okhoneni wesizinda sakho.",
     copy: "Kopisha ingxenye yekodi",
@@ -3235,7 +3235,7 @@ const nd: ForgeTranslations = {
   },
   cta: {
     kicker: "Ulungele ukwakha?",
-    title: "Joyina i-NOXEL Forge",
+    title: "Joyina i-NOXEL FORGE",
     subtitle: "Qala ukwakha inethiwekhi yakho yezikhonkwane eziQinisekisiwe namuhla."
   }
 };
@@ -3248,7 +3248,7 @@ const lu: ForgeTranslations = {
     badges: "Bilauri"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosisteme ya Kubadilishana Viungo",
+    kicker: "NOXEL FORGE - Ekosisteme ya Kubadilishana Viungo",
     title: "Jenga",
     titleAccent: "mamlaka yako",
     subtitle: "Badilishana viungo na tovuti zilizothibitishwa zilizochujwa na Alfred. Ubora umehakikishwa, taka haiwezekani. Toa kimoja, pata kimoja.",
@@ -3256,7 +3256,7 @@ const lu: ForgeTranslations = {
     ctaDashboard: "Dashibodi yangu"
   },
   stats: {
-    forgePoints: "Pointe za Forge",
+    forgePoints: "Pointe za FORGE",
     forgePointsDesc: "Pata pointe kwa kila ubadilishano",
     giveOne: "Toa kimoja, pata kimoja",
     giveOneDesc: "Unatoa kiungo, unapata kimoja kurudi",
@@ -3264,12 +3264,12 @@ const lu: ForgeTranslations = {
     alfredFiltersDesc: "Hapana taka, hapana maudhui ya kawaida"
   },
   trust: {
-    kicker: "Alama ya Uaminifu wa Forge",
+    kicker: "Alama ya Uaminifu wa FORGE",
     subtitle: "Kila tovuti inapata alama kati ya 100 kulingana na ishara 6 za ubora"
   },
   directory: {
     kicker: "Saraka",
-    title: "Tovuti za Forge Zilizothibitishwa",
+    title: "Tovuti za FORGE Zilizothibitishwa",
     empty: "Saraka iko tupu kwa sasa",
     emptyDesc: "Kuwa wa kwanza kutuma tovuti yako.",
     loading: "Inapakia saraka...",
@@ -3286,11 +3286,11 @@ const lu: ForgeTranslations = {
     descLabel: "Maelezo mafupi",
     contentLabel: "Maudhui makuu",
     contentHint: "si lazima, inasaidia Alfred kuchambua vizuri zaidi",
-    submitBtn: "Tuma kwa NOXEL Forge",
+    submitBtn: "Tuma kwa NOXEL FORGE",
     analyzing: "Inachambua..."
   },
   pricing: {
-    kicker: "Bei za NOXEL Forge",
+    kicker: "Bei za NOXEL FORGE",
     title: "Jenga",
     titleAccent: "mtandao wako wa mamlaka",
     subtitle: "Onyesha beji ya NOXEL kwenye tovuti yako na ufungue punguzo la kipekee kwa kila ngazi.",
@@ -3306,7 +3306,7 @@ const lu: ForgeTranslations = {
   },
   badge: {
     kicker: "Onyesha kwenye tovuti yako",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Bilauri",
     subtitle: "Nakili na ubandike beji yoyote kwenye kijachini cha tovuti yako.",
     copy: "Nakili kipande",
@@ -3316,7 +3316,7 @@ const lu: ForgeTranslations = {
   },
   cta: {
     kicker: "Uko tayari kuunda?",
-    title: "Jiunge na NOXEL Forge",
+    title: "Jiunge na NOXEL FORGE",
     subtitle: "Anza kujenga mtandao wako wa viungo vilivyothibitishwa leo."
   }
 };
@@ -3329,7 +3329,7 @@ const tn: ForgeTranslations = {
     badges: "Dibetšo"
   },
   hero: {
-    kicker: "NOXEL Forge - Tikologo ya Phetiso ya Backlink",
+    kicker: "NOXEL FORGE - Tikologo ya Phetiso ya Backlink",
     title: "Bopa",
     titleAccent: "taolo ya gago",
     subtitle: "Fetisana ka ditshupo tsa backlink le disaete tse ikemetseng tse hlahlobiwa ke Alfred. Boleng bo netefadiwa, spam ga e kake ya nna teng. Naya e nngwe, bona e nngwe.",
@@ -3337,7 +3337,7 @@ const tn: ForgeTranslations = {
     ctaDashboard: "Dashboard ya Me"
   },
   stats: {
-    forgePoints: "Dipoyente tsa Forge",
+    forgePoints: "Dipoyente tsa FORGE",
     forgePointsDesc: "Huma dipoyente mo phetisong nngwe le nngwe",
     giveOne: "Naya e nngwe, bona e nngwe",
     giveOneDesc: "O naya backlink e nngwe, o bona e nngwe",
@@ -3345,12 +3345,12 @@ const tn: ForgeTranslations = {
     alfredFiltersDesc: "Ga go spam, ga go diteng tse tlwaelegileng"
   },
   trust: {
-    kicker: "Forge ya Sekao sa Tumelo",
+    kicker: "FORGE ya Sekao sa Tumelo",
     subtitle: "Saete nngwe le nngwe e amogela sekao se se fetang 100 go ya ka mabaka a a tshelela a boleng"
   },
   directory: {
     kicker: "Tlhagiso",
-    title: "Disaete tsa Forge tse Netefaditsweng",
+    title: "Disaete tsa FORGE tse Netefaditsweng",
     empty: "Tlhagiso ga e na sepe gone jaanong",
     emptyDesc: "Nna wa ntlha go romela saete ya gago.",
     loading: "E a laola tlhagiso...",
@@ -3367,11 +3367,11 @@ const tn: ForgeTranslations = {
     descLabel: "Tlhaloso e khutshwane",
     contentLabel: "Diteng tse dikgolo",
     contentHint: "ga e a tlhokega, e thusa Alfred go sekaseka sentle",
-    submitBtn: "Romela go NOXEL Forge",
+    submitBtn: "Romela go NOXEL FORGE",
     analyzing: "E a sekaseka..."
   },
   pricing: {
-    kicker: "Ditheko tsa NOXEL Forge",
+    kicker: "Ditheko tsa NOXEL FORGE",
     title: "Aga",
     titleAccent: "netiweke ya taolo",
     subtitle: "Bontsha letshwao la NOXEL mo saeteng ya gago mme o bule phokotso e e ikgethileng mo segateng sengwe le sengwe.",
@@ -3387,7 +3387,7 @@ const tn: ForgeTranslations = {
   },
   badge: {
     kicker: "Bontsha mo saeteng ya gago",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Dibetšo",
     subtitle: "Kopa le go kena letshwao lefe kapa lefe mo footer ya saete ya gago.",
     copy: "Kopa sengwe",
@@ -3397,7 +3397,7 @@ const tn: ForgeTranslations = {
   },
   cta: {
     kicker: "O itokisitse go bopa?",
-    title: "Tsena mo NOXEL Forge",
+    title: "Tsena mo NOXEL FORGE",
     subtitle: "Simolola go aga netiweke ya gago ya backlink e e netefaditsweng gompieno."
   }
 };
@@ -3410,7 +3410,7 @@ const he: ForgeTranslations = {
     badges: "תגים"
   },
   hero: {
-    kicker: "NOXEL Forge - מערכת אקוסיסטם להחלפת קישורים נכנסים",
+    kicker: "NOXEL FORGE - מערכת אקוסיסטם להחלפת קישורים נכנסים",
     title: "זייף את",
     titleAccent: "הסמכות שלך",
     subtitle: "החלף קישורים נכנסים עם אתרים מאומתים שסוננו על ידי Alfred. איכות מובטחת, ספאם בלתי אפשרי. תן אחד, קבל אחד.",
@@ -3418,7 +3418,7 @@ const he: ForgeTranslations = {
     ctaDashboard: "לוח הבקרה שלי"
   },
   stats: {
-    forgePoints: "נקודות Forge",
+    forgePoints: "נקודות FORGE",
     forgePointsDesc: "צבור נקודות בכל החלפה",
     giveOne: "תן אחד, קבל אחד",
     giveOneDesc: "אתה נותן קישור נכנס, אתה מקבל אחד בחזרה",
@@ -3426,12 +3426,12 @@ const he: ForgeTranslations = {
     alfredFiltersDesc: "אפס ספאם, אפס תוכן גנרי"
   },
   trust: {
-    kicker: "ציון אמון Forge",
+    kicker: "ציון אמון FORGE",
     subtitle: "כל אתר מקבל ציון מתוך 100 על בסיס 6 אותות איכות"
   },
   directory: {
     kicker: "ספרייה",
-    title: "אתרי Forge מאומתים",
+    title: "אתרי FORGE מאומתים",
     empty: "הספרייה ריקה כרגע",
     emptyDesc: "היה הראשון לשלוח את האתר שלך.",
     loading: "טוען ספרייה...",
@@ -3448,11 +3448,11 @@ const he: ForgeTranslations = {
     descLabel: "תיאור קצר",
     contentLabel: "תוכן ראשי",
     contentHint: "אופציונלי, עוזר ל-Alfred לנתח טוב יותר",
-    submitBtn: "שלח ל-NOXEL Forge",
+    submitBtn: "שלח ל-NOXEL FORGE",
     analyzing: "מנתח..."
   },
   pricing: {
-    kicker: "תמחור NOXEL Forge",
+    kicker: "תמחור NOXEL FORGE",
     title: "בנה את",
     titleAccent: "רשת הסמכות שלך",
     subtitle: "הצג את תג NOXEL באתרך ופתח הנחות בלעדיות בכל רמה.",
@@ -3468,7 +3468,7 @@ const he: ForgeTranslations = {
   },
   badge: {
     kicker: "הצג באתרך",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "תגים",
     subtitle: "העתק והדבק תג כלשהו בתחתית האתר שלך.",
     copy: "העתק קוד",
@@ -3478,7 +3478,7 @@ const he: ForgeTranslations = {
   },
   cta: {
     kicker: "מוכן לזייף?",
-    title: "הצטרף ל-NOXEL Forge",
+    title: "הצטרף ל-NOXEL FORGE",
     subtitle: "התחל לבנות את רשת הקישורים הנכנסים המאומתת שלך היום."
   }
 };
@@ -3491,7 +3491,7 @@ const kk: ForgeTranslations = {
     badges: "Белгілер"
   },
   hero: {
-    kicker: "NOXEL Forge - Кері сілтеме алмасу экожүйесі",
+    kicker: "NOXEL FORGE - Кері сілтеме алмасу экожүйесі",
     title: "Өз",
     titleAccent: "беделіңізді қалыптастырыңыз",
     subtitle: "Alfred сүзген тексерілген сайттармен кері сілтемелер алмасыңыз. Сапа кепілдендірілген, спам мүмкін емес. Біреуін беріңіз, біреуін алыңыз.",
@@ -3499,7 +3499,7 @@ const kk: ForgeTranslations = {
     ctaDashboard: "Менің басқару тақтам"
   },
   stats: {
-    forgePoints: "Forge ұпайлары",
+    forgePoints: "FORGE ұпайлары",
     forgePointsDesc: "Әр алмасуда ұпай жинаңыз",
     giveOne: "Біреуін беріңіз, біреуін алыңыз",
     giveOneDesc: "Сіз кері сілтеме бересіз, бір кері сілтеме аласыз",
@@ -3512,7 +3512,7 @@ const kk: ForgeTranslations = {
   },
   directory: {
     kicker: "Каталог",
-    title: "Тексерілген Forge сайттары",
+    title: "Тексерілген FORGE сайттары",
     empty: "Каталог әзірше бос",
     emptyDesc: "Сайтыңызды бірінші болып жіберіңіз.",
     loading: "Каталог жүктелуде...",
@@ -3529,11 +3529,11 @@ const kk: ForgeTranslations = {
     descLabel: "Қысқаша сипаттама",
     contentLabel: "Негізгі мазмұн",
     contentHint: "міндетті емес, Alfred-ке жақсырақ талдауға көмектеседі",
-    submitBtn: "NOXEL Forge-ке жіберу",
+    submitBtn: "NOXEL FORGE-ке жіберу",
     analyzing: "Талданып жатыр..."
   },
   pricing: {
-    kicker: "NOXEL Forge бағалары",
+    kicker: "NOXEL FORGE бағалары",
     title: "Өзіңіздің",
     titleAccent: "беделді желіңізді құрыңыз",
     subtitle: "Сайтыңызда NOXEL белгісін орналастырыңыз және әр деңгейде эксклюзивті жеңілдіктер алыңыз.",
@@ -3549,7 +3549,7 @@ const kk: ForgeTranslations = {
   },
   badge: {
     kicker: "Сайтыңызда орналастырыңыз",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Белгілері",
     subtitle: "Кез келген белгіні сайтыңыздың төменгі колонтитулына көшіріп қойыңыз.",
     copy: "Кодты көшіру",
@@ -3559,7 +3559,7 @@ const kk: ForgeTranslations = {
   },
   cta: {
     kicker: "Қалыптастыруға дайынсыз ба?",
-    title: "NOXEL Forge-ке қосылыңыз",
+    title: "NOXEL FORGE-ке қосылыңыз",
     subtitle: "Бүгін тексерілген кері сілтеме желісін құруды бастаңыз."
   }
 };
@@ -3572,7 +3572,7 @@ const sr: ForgeTranslations = {
     badges: "Značke"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosistem razmene backlinkova",
+    kicker: "NOXEL FORGE - Ekosistem razmene backlinkova",
     title: "Iskujte svoj",
     titleAccent: "autoritet",
     subtitle: "Razmenjujte backlinkove sa verifikovanim sajtovima koje filtrira Alfred. Kvalitet zagarantovan, spam nemoguć. Daj jedan, dobij jedan.",
@@ -3580,7 +3580,7 @@ const sr: ForgeTranslations = {
     ctaDashboard: "Moja kontrolna tabla"
   },
   stats: {
-    forgePoints: "Forge Poeni",
+    forgePoints: "FORGE Poeni",
     forgePointsDesc: "Zarađujte poene na svakoj razmeni",
     giveOne: "Daj jedan, dobij jedan",
     giveOneDesc: "Dajete backlink, dobijate jedan nazad",
@@ -3593,7 +3593,7 @@ const sr: ForgeTranslations = {
   },
   directory: {
     kicker: "Direktorijum",
-    title: "Verifikovani Forge sajtovi",
+    title: "Verifikovani FORGE sajtovi",
     empty: "Direktorijum je trenutno prazan",
     emptyDesc: "Budite prvi koji će poslati svoj sajt.",
     loading: "Učitavanje direktorijuma...",
@@ -3610,11 +3610,11 @@ const sr: ForgeTranslations = {
     descLabel: "Kratak opis",
     contentLabel: "Glavni sadržaj",
     contentHint: "opciono, pomaže Alfredu da bolje analizira",
-    submitBtn: "Pošalji u NOXEL Forge",
+    submitBtn: "Pošalji u NOXEL FORGE",
     analyzing: "Analiziranje..."
   },
   pricing: {
-    kicker: "NOXEL Forge cene",
+    kicker: "NOXEL FORGE cene",
     title: "Izgradite svoju",
     titleAccent: "mrežu autoriteta",
     subtitle: "Prikažite NOXEL značku na svom sajtu i otključajte ekskluzivne popuste na svakom nivou.",
@@ -3630,7 +3630,7 @@ const sr: ForgeTranslations = {
   },
   badge: {
     kicker: "Prikažite na svom sajtu",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Značke",
     subtitle: "Kopirajte i nalepite bilo koju značku u podnožje svog sajta.",
     copy: "Kopiraj kod",
@@ -3640,7 +3640,7 @@ const sr: ForgeTranslations = {
   },
   cta: {
     kicker: "Spremni za kovanje?",
-    title: "Pridružite se NOXEL Forge",
+    title: "Pridružite se NOXEL FORGE",
     subtitle: "Počnite danas da gradite svoju verifikovanu mrežu backlinkova."
   }
 };
@@ -3653,7 +3653,7 @@ const rn: ForgeTranslations = {
     badges: "Ibimenyetso"
   },
   hero: {
-    kicker: "NOXEL Forge - Uburyo bwo guhana amalink",
+    kicker: "NOXEL FORGE - Uburyo bwo guhana amalink",
     title: "Ubake",
     titleAccent: "ububasha bwawe",
     subtitle: "Hana amalink na za site zemejwe zisuzumwa na Alfred. Ubuziranenge bwishingiwe, spam ntishoboka. Tanga rimwe, ubone rimwe.",
@@ -3661,7 +3661,7 @@ const rn: ForgeTranslations = {
     ctaDashboard: "Ikibaho cyanje"
   },
   stats: {
-    forgePoints: "Amanota ya Forge",
+    forgePoints: "Amanota ya FORGE",
     forgePointsDesc: "Ungura amanota ku guhana kuri buri gihe",
     giveOne: "Tanga rimwe, ubone rimwe",
     giveOneDesc: "Utanga link imwe, uhabwa link imwe",
@@ -3669,12 +3669,12 @@ const rn: ForgeTranslations = {
     alfredFiltersDesc: "Nta spam, nta bishingiye"
   },
   trust: {
-    kicker: "Forge y'Amanota y'Icizere",
+    kicker: "FORGE y'Amanota y'Icizere",
     subtitle: "Buri site ihabwa amanota kuri 100 bishingiye ku bimenyetso 6 by'ubuziranenge"
   },
   directory: {
     kicker: "Ububiko",
-    title: "Za Site Zemejwe za Forge",
+    title: "Za Site Zemejwe za FORGE",
     empty: "Ububiko buracyuzuye none",
     emptyDesc: "Banza wohereze site yawe.",
     loading: "Gushakura ububiko...",
@@ -3691,11 +3691,11 @@ const rn: ForgeTranslations = {
     descLabel: "Ibisobanuro bigufi",
     contentLabel: "Ibiri mu nyandiko",
     contentHint: "si ngombwa, bifasha Alfred gusesengura neza",
-    submitBtn: "Ohereza kuri NOXEL Forge",
+    submitBtn: "Ohereza kuri NOXEL FORGE",
     analyzing: "Gusesengura..."
   },
   pricing: {
-    kicker: "Ibiciro bya NOXEL Forge",
+    kicker: "Ibiciro bya NOXEL FORGE",
     title: "Ubake",
     titleAccent: "urwego rwawe rw'ububasha",
     subtitle: "Erekana ikimenyetso cya NOXEL ku site yawe ubone amangarike y'umwihariko ku rwego ruri rwose.",
@@ -3711,7 +3711,7 @@ const rn: ForgeTranslations = {
   },
   badge: {
     kicker: "Erekana ku site yawe",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Ibimenyetso",
     subtitle: "Kopi hanyuma wishyire ikimenyetso icyo aricyo cyose mu footer ya site yawe.",
     copy: "Kopi kode",
@@ -3721,7 +3721,7 @@ const rn: ForgeTranslations = {
   },
   cta: {
     kicker: "Witeguye kubaka?",
-    title: "Injira muri NOXEL Forge",
+    title: "Injira muri NOXEL FORGE",
     subtitle: "Tangira kubaka urwego rwawe rw'amalink yemejwe uyu munsi."
   }
 };
@@ -3734,7 +3734,7 @@ const el: ForgeTranslations = {
     badges: "Σήματα"
   },
   hero: {
-    kicker: "NOXEL Forge - Οικοσύστημα Ανταλλαγής Backlink",
+    kicker: "NOXEL FORGE - Οικοσύστημα Ανταλλαγής Backlink",
     title: "Σφυρηλάτησε την",
     titleAccent: "αυθεντία σου",
     subtitle: "Ανταλλάξτε backlinks με επαληθευμένους ιστότοπους φιλτραρισμένους από τον Alfred. Εγγυημένη ποιότητα, το spam είναι αδύνατο. Δώσε ένα, πάρε ένα.",
@@ -3742,7 +3742,7 @@ const el: ForgeTranslations = {
     ctaDashboard: "Ο Πίνακάς μου"
   },
   stats: {
-    forgePoints: "Πόντοι Forge",
+    forgePoints: "Πόντοι FORGE",
     forgePointsDesc: "Κερδίστε πόντους σε κάθε ανταλλαγή",
     giveOne: "Δώσε ένα, πάρε ένα",
     giveOneDesc: "Δίνεις ένα backlink, παίρνεις ένα πίσω",
@@ -3750,12 +3750,12 @@ const el: ForgeTranslations = {
     alfredFiltersDesc: "Μηδέν spam, μηδέν γενικό περιεχόμενο"
   },
   trust: {
-    kicker: "Βαθμολογία Εμπιστοσύνης Forge",
+    kicker: "Βαθμολογία Εμπιστοσύνης FORGE",
     subtitle: "Κάθε ιστότοπος λαμβάνει βαθμολογία από το 100 βάσει 6 σημάτων ποιότητας"
   },
   directory: {
     kicker: "Κατάλογος",
-    title: "Επαληθευμένοι Ιστότοποι Forge",
+    title: "Επαληθευμένοι Ιστότοποι FORGE",
     empty: "Ο κατάλογος είναι προς το παρόν κενός",
     emptyDesc: "Γίνε ο πρώτος που υποβάλλει τον ιστότοπό του.",
     loading: "Φόρτωση καταλόγου...",
@@ -3772,11 +3772,11 @@ const el: ForgeTranslations = {
     descLabel: "Σύντομη περιγραφή",
     contentLabel: "Κύριο περιεχόμενο",
     contentHint: "προαιρετικό, βοηθά τον Alfred να αναλύσει καλύτερα",
-    submitBtn: "Υποβολή στο NOXEL Forge",
+    submitBtn: "Υποβολή στο NOXEL FORGE",
     analyzing: "Ανάλυση..."
   },
   pricing: {
-    kicker: "Τιμολόγηση NOXEL Forge",
+    kicker: "Τιμολόγηση NOXEL FORGE",
     title: "Χτίσε το",
     titleAccent: "δίκτυο αυθεντίας σου",
     subtitle: "Εμφάνισε το σήμα NOXEL στον ιστότοπό σου και ξεκλείδωσε αποκλειστικές εκπτώσεις σε κάθε βαθμίδα.",
@@ -3792,7 +3792,7 @@ const el: ForgeTranslations = {
   },
   badge: {
     kicker: "Εμφάνισε στον ιστότοπό σου",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Σήματα",
     subtitle: "Αντιγράψτε και επικολλήστε οποιοδήποτε σήμα στο υποσέλιδο του ιστότοπού σας.",
     copy: "Αντιγραφή κώδικα",
@@ -3802,7 +3802,7 @@ const el: ForgeTranslations = {
   },
   cta: {
     kicker: "Έτοιμος να σφυρηλατήσεις;",
-    title: "Γίνε μέλος του NOXEL Forge",
+    title: "Γίνε μέλος του NOXEL FORGE",
     subtitle: "Ξεκινήστε να χτίζετε το επαληθευμένο δίκτυο backlink σας σήμερα."
   }
 };
@@ -3815,7 +3815,7 @@ const lv: ForgeTranslations = {
     badges: "Nozīmītes"
   },
   hero: {
-    kicker: "NOXEL Forge - Saišu apmaiņas ekosistēma",
+    kicker: "NOXEL FORGE - Saišu apmaiņas ekosistēma",
     title: "Kaldiniet savu",
     titleAccent: "autoritāti",
     subtitle: "Apmainiet atpakaļsaites ar Alfred pārbaudītām vietnēm. Kvalitāte garantēta, surogātpasts neiespējams. Dod vienu, saņem vienu.",
@@ -3823,7 +3823,7 @@ const lv: ForgeTranslations = {
     ctaDashboard: "Mans vadības panelis"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Pelniet punktus par katru apmaiņu",
     giveOne: "Dod vienu, saņem vienu",
     giveOneDesc: "Jūs dodat atpakaļsaiti, jūs saņemat vienu atpakaļ",
@@ -3836,7 +3836,7 @@ const lv: ForgeTranslations = {
   },
   directory: {
     kicker: "Direktorijs",
-    title: "Pārbaudītās Forge vietnes",
+    title: "Pārbaudītās FORGE vietnes",
     empty: "Direktorijs pagaidām ir tukšs",
     emptyDesc: "Esiet pirmais, kas iesniedz savu vietni.",
     loading: "Ielādē direktoriju...",
@@ -3853,11 +3853,11 @@ const lv: ForgeTranslations = {
     descLabel: "Īss apraksts",
     contentLabel: "Galvenais saturs",
     contentHint: "neobligāts, palīdz Alfred labāk analizēt",
-    submitBtn: "Iesniegt NOXEL Forge",
+    submitBtn: "Iesniegt NOXEL FORGE",
     analyzing: "Analizē..."
   },
   pricing: {
-    kicker: "NOXEL Forge cenas",
+    kicker: "NOXEL FORGE cenas",
     title: "Veidojiet savu",
     titleAccent: "autoritātes tīklu",
     subtitle: "Rādiet NOXEL nozīmīti savā vietnē un atbloķējiet ekskluzīvas atlaides katrā līmenī.",
@@ -3873,7 +3873,7 @@ const lv: ForgeTranslations = {
   },
   badge: {
     kicker: "Rādiet savā vietnē",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Nozīmītes",
     subtitle: "Kopējiet un ielīmējiet jebkuru nozīmīti savas vietnes kājenē.",
     copy: "Kopēt fragmentu",
@@ -3883,7 +3883,7 @@ const lv: ForgeTranslations = {
   },
   cta: {
     kicker: "Gatavs kaldināt?",
-    title: "Pievienojieties NOXEL Forge",
+    title: "Pievienojieties NOXEL FORGE",
     subtitle: "Sāciet veidot savu pārbaudīto atpakaļsaišu tīklu jau šodien."
   }
 };
@@ -3896,7 +3896,7 @@ const be: ForgeTranslations = {
     badges: "Значкі"
   },
   hero: {
-    kicker: "NOXEL Forge - Экасістэма абмену бэклінкамі",
+    kicker: "NOXEL FORGE - Экасістэма абмену бэклінкамі",
     title: "Выкуйце свой",
     titleAccent: "аўтарытэт",
     subtitle: "Абменьвайцеся бэклінкамі з верыфікаванымі сайтамі, адфільтраванымі Alfred. Якасць гарантавана, спам немагчымы. Дайце адзін — атрымайце адзін.",
@@ -3904,7 +3904,7 @@ const be: ForgeTranslations = {
     ctaDashboard: "Мая панэль"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Зарабляйце балы за кожны абмен",
     giveOne: "Дайце адзін, атрымайце адзін",
     giveOneDesc: "Вы даяце бэклінк — вы атрымліваеце яго назад",
@@ -3917,7 +3917,7 @@ const be: ForgeTranslations = {
   },
   directory: {
     kicker: "Каталог",
-    title: "Верыфікаваныя сайты Forge",
+    title: "Верыфікаваныя сайты FORGE",
     empty: "Каталог пакуль пусты",
     emptyDesc: "Будзьце першым, хто дадасць свой сайт.",
     loading: "Загрузка каталога...",
@@ -3934,11 +3934,11 @@ const be: ForgeTranslations = {
     descLabel: "Кароткае апісанне",
     contentLabel: "Асноўны кантэнт",
     contentHint: "неабавязкова, дапамагае Alfred лепш аналізаваць",
-    submitBtn: "Дадаць у NOXEL Forge",
+    submitBtn: "Дадаць у NOXEL FORGE",
     analyzing: "Аналіз..."
   },
   pricing: {
-    kicker: "Цэны NOXEL Forge",
+    kicker: "Цэны NOXEL FORGE",
     title: "Пабудуйце сваю",
     titleAccent: "сетку аўтарытэту",
     subtitle: "Разместзіце значок NOXEL на сваім сайце і атрымайце эксклюзіўныя зніжкі на кожным узроўні.",
@@ -3954,7 +3954,7 @@ const be: ForgeTranslations = {
   },
   badge: {
     kicker: "Разместзіце на сваім сайце",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Значкі",
     subtitle: "Скапіруйце і ўстаўце любы значок у ніжні калонтытул вашага сайта.",
     copy: "Скапіраваць код",
@@ -3964,7 +3964,7 @@ const be: ForgeTranslations = {
   },
   cta: {
     kicker: "Гатовы каваць?",
-    title: "Далучайцеся да NOXEL Forge",
+    title: "Далучайцеся да NOXEL FORGE",
     subtitle: "Пачніце будаваць сваю верыфікаваную сетку бэклінкаў сёння."
   }
 };
@@ -3977,7 +3977,7 @@ const hi: ForgeTranslations = {
     badges: "बैज"
   },
   hero: {
-    kicker: "NOXEL Forge - बैकलिंक एक्सचेंज इकोसिस्टम",
+    kicker: "NOXEL FORGE - बैकलिंक एक्सचेंज इकोसिस्टम",
     title: "अपनी",
     titleAccent: "अथॉरिटी",
     subtitle: "Alfred द्वारा फ़िल्टर किए गए सत्यापित साइटों के साथ बैकलिंक एक्सचेंज करें। गुणवत्ता की गारंटी, स्पैम असंभव। एक दें, एक पाएं।",
@@ -4015,11 +4015,11 @@ const hi: ForgeTranslations = {
     descLabel: "संक्षिप्त विवरण",
     contentLabel: "मुख्य सामग्री",
     contentHint: "वैकल्पिक, Alfred को बेहतर विश्लेषण करने में मदद करता है",
-    submitBtn: "NOXEL Forge में सबमिट करें",
+    submitBtn: "NOXEL FORGE में सबमिट करें",
     analyzing: "विश्लेषण हो रहा है..."
   },
   pricing: {
-    kicker: "NOXEL Forge मूल्य निर्धारण",
+    kicker: "NOXEL FORGE मूल्य निर्धारण",
     title: "अपना",
     titleAccent: "अथॉरिटी नेटवर्क बनाएं",
     subtitle: "अपनी साइट पर NOXEL बैज प्रदर्शित करें और हर टियर पर विशेष छूट अनलॉक करें।",
@@ -4035,7 +4035,7 @@ const hi: ForgeTranslations = {
   },
   badge: {
     kicker: "अपनी साइट पर प्रदर्शित करें",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "बैज",
     subtitle: "अपनी साइट के फूटर में कोई भी बैज कॉपी और पेस्ट करें।",
     copy: "स्निपेट कॉपी करें",
@@ -4045,7 +4045,7 @@ const hi: ForgeTranslations = {
   },
   cta: {
     kicker: "फोर्ज करने के लिए तैयार हैं?",
-    title: "NOXEL Forge से जुड़ें",
+    title: "NOXEL FORGE से जुड़ें",
     subtitle: "आज ही अपना सत्यापित बैकलिंक नेटवर्क बनाना शुरू करें।"
   }
 };
@@ -4058,7 +4058,7 @@ const ro: ForgeTranslations = {
     badges: "Insigne"
   },
   hero: {
-    kicker: "NOXEL Forge - Ecosistem de schimb de backlink-uri",
+    kicker: "NOXEL FORGE - Ecosistem de schimb de backlink-uri",
     title: "Forjează-ți",
     titleAccent: "autoritatea",
     subtitle: "Schimbă backlink-uri cu site-uri verificate filtrate de Alfred. Calitate garantată, spam imposibil. Dai unul, primești unul.",
@@ -4066,7 +4066,7 @@ const ro: ForgeTranslations = {
     ctaDashboard: "Panoul meu de control"
   },
   stats: {
-    forgePoints: "Puncte Forge",
+    forgePoints: "Puncte FORGE",
     forgePointsDesc: "Câștigă puncte la fiecare schimb",
     giveOne: "Dai unul, primești unul",
     giveOneDesc: "Dai un backlink, primești unul înapoi",
@@ -4074,12 +4074,12 @@ const ro: ForgeTranslations = {
     alfredFiltersDesc: "Zero spam, zero conținut generic"
   },
   trust: {
-    kicker: "Scorul de încredere Forge",
+    kicker: "Scorul de încredere FORGE",
     subtitle: "Fiecare site primește un scor din 100 bazat pe 6 semnale de calitate"
   },
   directory: {
     kicker: "Director",
-    title: "Site-uri Forge verificate",
+    title: "Site-uri FORGE verificate",
     empty: "Directorul este momentan gol",
     emptyDesc: "Fii primul care își trimite site-ul.",
     loading: "Se încarcă directorul...",
@@ -4096,11 +4096,11 @@ const ro: ForgeTranslations = {
     descLabel: "Scurtă descriere",
     contentLabel: "Conținut principal",
     contentHint: "opțional, ajută Alfred să analizeze mai bine",
-    submitBtn: "Trimite la NOXEL Forge",
+    submitBtn: "Trimite la NOXEL FORGE",
     analyzing: "Se analizează..."
   },
   pricing: {
-    kicker: "Prețuri NOXEL Forge",
+    kicker: "Prețuri NOXEL FORGE",
     title: "Construiește-ți",
     titleAccent: "rețeaua de autoritate",
     subtitle: "Afișează insigna NOXEL pe site-ul tău și deblochează reduceri exclusive pentru fiecare nivel.",
@@ -4116,7 +4116,7 @@ const ro: ForgeTranslations = {
   },
   badge: {
     kicker: "Afișează pe site-ul tău",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Insigne",
     subtitle: "Copiază și lipește orice insignă în subsolul site-ului tău.",
     copy: "Copiază codul",
@@ -4126,7 +4126,7 @@ const ro: ForgeTranslations = {
   },
   cta: {
     kicker: "Gata să forjezi?",
-    title: "Alătură-te la NOXEL Forge",
+    title: "Alătură-te la NOXEL FORGE",
     subtitle: "Începe să îți construiești rețeaua de backlink-uri verificate astăzi."
   }
 };
@@ -4139,7 +4139,7 @@ const to: ForgeTranslations = {
     badges: "Ngaahi Pale"
   },
   hero: {
-    kicker: "NOXEL Forge - Ngaahi Fetongi Backlink",
+    kicker: "NOXEL FORGE - Ngaahi Fetongi Backlink",
     title: "Taa ho",
     titleAccent: "mafai",
     subtitle: "Fetongi ngaahi backlink mo e ngaahi saiti kuo fakamo'oni'i 'aia 'oku sivi'i 'e Alfred. 'Oku fakapapau'i 'a e lelei, 'oku 'ikai lava 'o hoko 'a e spam. Foaki 'e taha, ma'u 'e taha.",
@@ -4147,7 +4147,7 @@ const to: ForgeTranslations = {
     ctaDashboard: "Hoku Papa Fakahinohino"
   },
   stats: {
-    forgePoints: "Ngaahi Poini Forge",
+    forgePoints: "Ngaahi Poini FORGE",
     forgePointsDesc: "Ma'u ngaahi poini 'i he fetongi kotoa",
     giveOne: "Foaki 'e taha, ma'u 'e taha",
     giveOneDesc: "Ko ho'o foaki ha backlink, pea ke ma'u ha taha",
@@ -4155,12 +4155,12 @@ const to: ForgeTranslations = {
     alfredFiltersDesc: "Noa'ia 'a e spam, noa'ia 'a e ngaahi me'a fakasaiene"
   },
   trust: {
-    kicker: "Poini Falala Forge",
+    kicker: "Poini Falala FORGE",
     subtitle: "Ko e saiti kotoa 'oku ma'u ha poini mei he 100 'o 'oku 'i ai ha ngaahi faka'ilonga lelei 'e 6"
   },
   directory: {
     kicker: "Lisi",
-    title: "Ngaahi Saiti Forge Kuo Fakamo'oni'i",
+    title: "Ngaahi Saiti FORGE Kuo Fakamo'oni'i",
     empty: "Ko e lisi 'oku ta'ekoloa he taimi ni",
     emptyDesc: "Ko koe 'a e ma'u'anga ki he tukuange ho'o saiti.",
     loading: "Lolotonga hiki 'a e lisi...",
@@ -4177,11 +4177,11 @@ const to: ForgeTranslations = {
     descLabel: "Fakamatala nounou",
     contentLabel: "Ngaahi me'a lahi",
     contentHint: "fakakatoa, tokoni ki he 'analaiso 'a Alfred",
-    submitBtn: "Tukuange ki NOXEL Forge",
+    submitBtn: "Tukuange ki NOXEL FORGE",
     analyzing: "Lolotonga 'analaiso..."
   },
   pricing: {
-    kicker: "Totongi NOXEL Forge",
+    kicker: "Totongi NOXEL FORGE",
     title: "Langa ho'o",
     titleAccent: "netiweki mafai",
     subtitle: "Fakahaa'i 'a e pale NOXEL 'i ho'o saiti pea hu ki he ngaahi fakato'okosi fakafo'ituitui 'i he ta'u kotoa.",
@@ -4197,7 +4197,7 @@ const to: ForgeTranslations = {
   },
   badge: {
     kicker: "Fakahaa'i 'i ho'o saiti",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Ngaahi Pale",
     subtitle: "Hiki pea tau ha pale 'i he fasi 'o ho'o saiti.",
     copy: "Kopi 'a e snippet",
@@ -4207,7 +4207,7 @@ const to: ForgeTranslations = {
   },
   cta: {
     kicker: "Kuo ke 'i ai ke taa?",
-    title: "Kau ki NOXEL Forge",
+    title: "Kau ki NOXEL FORGE",
     subtitle: "Kamata langa ho'o netiweki backlink kuo fakamo'oni'i 'i he 'aho ni."
   }
 };
@@ -4220,7 +4220,7 @@ const kl: ForgeTranslations = {
     badges: "Nalunaarsorpassuit"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink Allanotinneqarsinnaanissarmut Ekosystemi",
+    kicker: "NOXEL FORGE - Backlink Allanotinneqarsinnaanissarmut Ekosystemi",
     title: "Piumasarivaatit",
     titleAccent: "naliginnaanngitsumik malinnaassineq",
     subtitle: "Backlinkkit allanngorsinnaavat Alfred pillugit nalilersorneqarsinnaasumik sitertitsisoqarsinnaasumik. Kvaliteti nalunngissumik, spam-it naleqqinngilaq. Ataqqinninneqassasoq ataqqinneqassasoq.",
@@ -4228,7 +4228,7 @@ const kl: ForgeTranslations = {
     ctaDashboard: "Nalunaarsuiffiit"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Points-it amerlaneqassapput allanotinneqarumaarnerani",
     giveOne: "Ataqqinninneqassasoq ataqqinneqassasoq",
     giveOneDesc: "Backlink ataaseq tunnissavatit, ataaseqlu tigummissavarpit",
@@ -4236,12 +4236,12 @@ const kl: ForgeTranslations = {
     alfredFiltersDesc: "Spam naleqqinngilaq, nalunngitsumik atugarissaatit naleqqinngillat"
   },
   trust: {
-    kicker: "Nalilersorneq Kisitsisit Forge",
+    kicker: "Nalilersorneq Kisitsisit FORGE",
     subtitle: "Nassatarisassaq ataatsimiittarfimmut 100-imut naapertoqqissaarneqassasoq kissaatissarsiorfigineqartariaqarpoq 6-nik kvaliteti nalunaarsorpassuinni"
   },
   directory: {
     kicker: "Nalunaarsuiffiit",
-    title: "Nalilersorneqarsinnaasumik Forge Sitertitsisoqarsinnaasumit",
+    title: "Nalilersorneqarsinnaasumik FORGE Sitertitsisoqarsinnaasumit",
     empty: "Nalunaarsuiffiit sumiiffillu sumiiffillu",
     emptyDesc: "Siorniortitsissapput nassatarisassaq inatsikkit.",
     loading: "Nalunaarsuiffiit nalinginnaasumik...",
@@ -4258,11 +4258,11 @@ const kl: ForgeTranslations = {
     descLabel: "Kissaatigineqartariaqarpoq nalunaarsorneq",
     contentLabel: "Pingaaruteqartumik atugarissaat",
     contentHint: "kissaatissarsiorfigineqarsinnaanngilaq, Alfred kissaatigineqartariaqarpoq nalilersorneqassasoq",
-    submitBtn: "NOXEL Forge-mut inatsit",
+    submitBtn: "NOXEL FORGE-mut inatsit",
     analyzing: "Nalilersorneqassasoq..."
   },
   pricing: {
-    kicker: "NOXEL Forge Akissorsaat",
+    kicker: "NOXEL FORGE Akissorsaat",
     title: "Piumasarivaatit",
     titleAccent: "naliginnaanngitsumik malinnaassineq neqatigiiffigineqassasoq",
     subtitle: "NOXEL nalunaarsorpassuit nassatarisassaminni nalunaarsorpakkit aamma kissaatissarsiorfigineqarsinnaasumik allanngortitsissineqarsinnaapput.",
@@ -4278,7 +4278,7 @@ const kl: ForgeTranslations = {
   },
   badge: {
     kicker: "Nassatarisassaminni nalunaarsorpakkit",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Nalunaarsorpassuit",
     subtitle: "Nalunaarsorpassuit nassatarisassaminni kissaatigineqartariaqarpoq.",
     copy: "Kissaatigineqartariaqarpoq",
@@ -4288,7 +4288,7 @@ const kl: ForgeTranslations = {
   },
   cta: {
     kicker: "Piumasarivaatit aallartissavarpit?",
-    title: "NOXEL Forge-mut isigassavat",
+    title: "NOXEL FORGE-mut isigassavat",
     subtitle: "Nalilersorneqarsinnaasumik backlink neqatigiiffigineqassasoq ulloriartoortinneqassasoq."
   }
 };
@@ -4301,7 +4301,7 @@ const ss: ForgeTranslations = {
     badges: "Tichibi"
   },
   hero: {
-    kicker: "NOXEL Forge - Inhlelo yekushintshanisa Backlink",
+    kicker: "NOXEL FORGE - Inhlelo yekushintshanisa Backlink",
     title: "Akha",
     titleAccent: "ligunya lakho",
     subtitle: "Shintshanisa tikhonkhetho ngetisayithi leticondzisiwe letihloliwe ngu Alfred. Ikhwalithi icinisekisiwe, sipaму asinakwenteka. Nipa sinye, utfole sinye.",
@@ -4309,7 +4309,7 @@ const ss: ForgeTranslations = {
     ctaDashboard: "Ikhasi lami lekuphatha"
   },
   stats: {
-    forgePoints: "Tintfo ta Forge",
+    forgePoints: "Tintfo ta FORGE",
     forgePointsDesc: "Hola ematfuba kuyo yonkhe imphendvulo",
     giveOne: "Nipa sinye, utfole sinye",
     giveOneDesc: "Unika ikhonkhetho, uphindze utfole sinye",
@@ -4322,7 +4322,7 @@ const ss: ForgeTranslations = {
   },
   directory: {
     kicker: "Uhlu",
-    title: "Tisayithi ta Forge leticondzisiwe",
+    title: "Tisayithi ta FORGE leticondzisiwe",
     empty: "Uhlu luhamba lungenalutfo",
     emptyDesc: "Yiba wekucala kutfulatela isayithi sakho.",
     loading: "Kulayisha uhlu...",
@@ -4339,11 +4339,11 @@ const ss: ForgeTranslations = {
     descLabel: "Incazelo lefishane",
     contentLabel: "Sikhungo lesiyinhloko",
     contentHint: "kungatfukeki, kusita Alfred ukuhlola ngcono",
-    submitBtn: "Tfulatela ku NOXEL Forge",
+    submitBtn: "Tfulatela ku NOXEL FORGE",
     analyzing: "Kuhlola..."
   },
   pricing: {
-    kicker: "Intengo ya NOXEL Forge",
+    kicker: "Intengo ya NOXEL FORGE",
     title: "Akha",
     titleAccent: "inethiwekhi yeligunya",
     subtitle: "Bonisa ichibi la NOXEL esayithini sakho uphinde uvule tisaphulelo letizimaphiko kuyo yonkhe inhlelo.",
@@ -4359,7 +4359,7 @@ const ss: ForgeTranslations = {
   },
   badge: {
     kicker: "Bonisa esayithini sakho",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Tichibi",
     subtitle: "Kopisha uphinde ubeke noma yiliphi ichibi esineni sesayithi sakho.",
     copy: "Kopisha ingcenye",
@@ -4369,7 +4369,7 @@ const ss: ForgeTranslations = {
   },
   cta: {
     kicker: "Ulungele ukwakha?",
-    title: "Joyina NOXEL Forge",
+    title: "Joyina NOXEL FORGE",
     subtitle: "Cala ukwakha inethiwekhi yakho yetikhonkhetho leticondzisiwe lamuhla."
   }
 };
@@ -4382,7 +4382,7 @@ const hr: ForgeTranslations = {
     badges: "Značke"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosustav razmjene povratnih veza",
+    kicker: "NOXEL FORGE - Ekosustav razmjene povratnih veza",
     title: "Izgradi svoj",
     titleAccent: "autoritet",
     subtitle: "Razmjenjujte povratne veze s verificiranim stranicama filtriranim od strane Alfreda. Kvaliteta zajamčena, spam nemoguć. Daj jednu, dobij jednu.",
@@ -4390,7 +4390,7 @@ const hr: ForgeTranslations = {
     ctaDashboard: "Moja nadzorna ploča"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Zarađujte bodove na svakoj razmjeni",
     giveOne: "Daj jednu, dobij jednu",
     giveOneDesc: "Daš povratnu vezu, dobiješ jednu natrag",
@@ -4398,12 +4398,12 @@ const hr: ForgeTranslations = {
     alfredFiltersDesc: "Nula spama, nula generičkog sadržaja"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Svaka stranica dobiva ocjenu od 100 na temelju 6 signala kvalitete"
   },
   directory: {
     kicker: "Imenik",
-    title: "Verificirane Forge stranice",
+    title: "Verificirane FORGE stranice",
     empty: "Imenik je trenutno prazan",
     emptyDesc: "Budite prvi koji će poslati svoju stranicu.",
     loading: "Učitavanje imenika...",
@@ -4420,11 +4420,11 @@ const hr: ForgeTranslations = {
     descLabel: "Kratki opis",
     contentLabel: "Glavni sadržaj",
     contentHint: "neobavezno, pomaže Alfredu da bolje analizira",
-    submitBtn: "Pošalji na NOXEL Forge",
+    submitBtn: "Pošalji na NOXEL FORGE",
     analyzing: "Analiziranje..."
   },
   pricing: {
-    kicker: "NOXEL Forge cijene",
+    kicker: "NOXEL FORGE cijene",
     title: "Izgradi svoju",
     titleAccent: "mrežu autoriteta",
     subtitle: "Prikaži NOXEL značku na svojoj stranici i otključaj ekskluzivne popuste na svakoj razini.",
@@ -4440,7 +4440,7 @@ const hr: ForgeTranslations = {
   },
   badge: {
     kicker: "Prikaži na svojoj stranici",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Značke",
     subtitle: "Kopirajte i zalijepite bilo koju značku u podnožje svoje stranice.",
     copy: "Kopiraj isječak",
@@ -4463,7 +4463,7 @@ const nl: ForgeTranslations = {
     badges: "Badges"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink Uitwisselingsecosysteem",
+    kicker: "NOXEL FORGE - Backlink Uitwisselingsecosysteem",
     title: "Smeed jouw",
     titleAccent: "autoriteit",
     subtitle: "Wissel backlinks uit met geverifieerde sites gefilterd door Alfred. Kwaliteit gegarandeerd, spam onmogelijk. Geef één, ontvang één.",
@@ -4471,7 +4471,7 @@ const nl: ForgeTranslations = {
     ctaDashboard: "Mijn Dashboard"
   },
   stats: {
-    forgePoints: "Forge Punten",
+    forgePoints: "FORGE Punten",
     forgePointsDesc: "Verdien punten bij elke uitwisseling",
     giveOne: "Geef één, ontvang één",
     giveOneDesc: "Jij geeft een backlink, jij krijgt er één terug",
@@ -4479,12 +4479,12 @@ const nl: ForgeTranslations = {
     alfredFiltersDesc: "Nul spam, nul generieke inhoud"
   },
   trust: {
-    kicker: "Vertrouwensscore Forge",
+    kicker: "Vertrouwensscore FORGE",
     subtitle: "Elke site ontvangt een score op 100 op basis van 6 kwaliteitssignalen"
   },
   directory: {
     kicker: "Directory",
-    title: "Geverifieerde Forge Sites",
+    title: "Geverifieerde FORGE Sites",
     empty: "De directory is voorlopig leeg",
     emptyDesc: "Wees de eerste om jouw site in te dienen.",
     loading: "Directory laden...",
@@ -4501,11 +4501,11 @@ const nl: ForgeTranslations = {
     descLabel: "Korte beschrijving",
     contentLabel: "Hoofdinhoud",
     contentHint: "optioneel, helpt Alfred beter te analyseren",
-    submitBtn: "Indienen bij NOXEL Forge",
+    submitBtn: "Indienen bij NOXEL FORGE",
     analyzing: "Analyseren..."
   },
   pricing: {
-    kicker: "NOXEL Forge Prijzen",
+    kicker: "NOXEL FORGE Prijzen",
     title: "Bouw jouw",
     titleAccent: "autoriteitsnetwerk",
     subtitle: "Toon de NOXEL badge op jouw site en ontgrendel exclusieve kortingen op elk niveau.",
@@ -4521,7 +4521,7 @@ const nl: ForgeTranslations = {
   },
   badge: {
     kicker: "Toon op jouw site",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Badges",
     subtitle: "Kopieer en plak een badge in de voettekst van jouw site.",
     copy: "Fragment kopiëren",
@@ -4531,7 +4531,7 @@ const nl: ForgeTranslations = {
   },
   cta: {
     kicker: "Klaar om te smeden?",
-    title: "Sluit je aan bij NOXEL Forge",
+    title: "Sluit je aan bij NOXEL FORGE",
     subtitle: "Begin vandaag nog met het opbouwen van jouw geverifieerde backlinknetwerk."
   }
 };
@@ -4544,7 +4544,7 @@ const bg: ForgeTranslations = {
     badges: "Значки"
   },
   hero: {
-    kicker: "NOXEL Forge - Екосистема за обмен на обратни връзки",
+    kicker: "NOXEL FORGE - Екосистема за обмен на обратни връзки",
     title: "Изградете своя",
     titleAccent: "авторитет",
     subtitle: "Обменяйте обратни връзки с верифицирани сайтове, филтрирани от Alfred. Гарантирано качество, спамът е невъзможен. Дай една, получи една.",
@@ -4552,7 +4552,7 @@ const bg: ForgeTranslations = {
     ctaDashboard: "Моето табло"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Спечелвайте точки при всеки обмен",
     giveOne: "Дай една, получи една",
     giveOneDesc: "Давате обратна връзка, получавате такава в замяна",
@@ -4560,12 +4560,12 @@ const bg: ForgeTranslations = {
     alfredFiltersDesc: "Нула спам, нула общо съдържание"
   },
   trust: {
-    kicker: "Оценка на доверие Forge",
+    kicker: "Оценка на доверие FORGE",
     subtitle: "Всеки сайт получава оценка от 100 въз основа на 6 сигнала за качество"
   },
   directory: {
     kicker: "Директория",
-    title: "Верифицирани Forge сайтове",
+    title: "Верифицирани FORGE сайтове",
     empty: "Директорията е засега празна",
     emptyDesc: "Бъдете първият, който изпраща своя сайт.",
     loading: "Зареждане на директорията...",
@@ -4582,11 +4582,11 @@ const bg: ForgeTranslations = {
     descLabel: "Кратко описание",
     contentLabel: "Основно съдържание",
     contentHint: "незадължително, помага на Alfred да анализира по-добре",
-    submitBtn: "Изпрати в NOXEL Forge",
+    submitBtn: "Изпрати в NOXEL FORGE",
     analyzing: "Анализиране..."
   },
   pricing: {
-    kicker: "Цени на NOXEL Forge",
+    kicker: "Цени на NOXEL FORGE",
     title: "Изградете своята",
     titleAccent: "мрежа от авторитет",
     subtitle: "Показвайте значката на NOXEL на своя сайт и отключете ексклузивни отстъпки за всеки план.",
@@ -4602,7 +4602,7 @@ const bg: ForgeTranslations = {
   },
   badge: {
     kicker: "Покажете на вашия сайт",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Значки",
     subtitle: "Копирайте и поставете произволна значка в долния колонтитул на вашия сайт.",
     copy: "Копирай кода",
@@ -4612,7 +4612,7 @@ const bg: ForgeTranslations = {
   },
   cta: {
     kicker: "Готови ли сте да кове?",
-    title: "Присъединете се към NOXEL Forge",
+    title: "Присъединете се към NOXEL FORGE",
     subtitle: "Започнете да изграждате своята верифицирана мрежа от обратни връзки още днес."
   }
 };
@@ -4625,7 +4625,7 @@ const ru: ForgeTranslations = {
     badges: "Значки"
   },
   hero: {
-    kicker: "NOXEL Forge - Экосистема обмена обратными ссылками",
+    kicker: "NOXEL FORGE - Экосистема обмена обратными ссылками",
     title: "Кузница вашего",
     titleAccent: "авторитета",
     subtitle: "Обменивайтесь обратными ссылками с проверенными сайтами, отфильтрованными Alfred. Качество гарантировано, спам невозможен. Дай одну — получи одну.",
@@ -4633,7 +4633,7 @@ const ru: ForgeTranslations = {
     ctaDashboard: "Моя панель управления"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Зарабатывайте очки за каждый обмен",
     giveOne: "Дай одну — получи одну",
     giveOneDesc: "Вы даёте обратную ссылку — получаете одну в ответ",
@@ -4641,12 +4641,12 @@ const ru: ForgeTranslations = {
     alfredFiltersDesc: "Никакого спама, никакого шаблонного контента"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Каждый сайт получает оценку из 100 баллов на основе 6 показателей качества"
   },
   directory: {
     kicker: "Каталог",
-    title: "Проверенные сайты Forge",
+    title: "Проверенные сайты FORGE",
     empty: "Каталог пока пуст",
     emptyDesc: "Будьте первым, кто добавит свой сайт.",
     loading: "Загрузка каталога...",
@@ -4663,11 +4663,11 @@ const ru: ForgeTranslations = {
     descLabel: "Краткое описание",
     contentLabel: "Основной контент",
     contentHint: "необязательно, помогает Alfred лучше анализировать",
-    submitBtn: "Отправить в NOXEL Forge",
+    submitBtn: "Отправить в NOXEL FORGE",
     analyzing: "Анализ..."
   },
   pricing: {
-    kicker: "Цены NOXEL Forge",
+    kicker: "Цены NOXEL FORGE",
     title: "Создайте свою",
     titleAccent: "сеть авторитетных сайтов",
     subtitle: "Разместите значок NOXEL на своём сайте и получайте эксклюзивные скидки на каждом тарифе.",
@@ -4683,7 +4683,7 @@ const ru: ForgeTranslations = {
   },
   badge: {
     kicker: "Разместите на своём сайте",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Значки",
     subtitle: "Скопируйте и вставьте любой значок в подвал вашего сайта.",
     copy: "Скопировать код",
@@ -4693,7 +4693,7 @@ const ru: ForgeTranslations = {
   },
   cta: {
     kicker: "Готовы ковать?",
-    title: "Присоединяйтесь к NOXEL Forge",
+    title: "Присоединяйтесь к NOXEL FORGE",
     subtitle: "Начните создавать вашу сеть проверенных обратных ссылок уже сегодня."
   }
 };
@@ -4706,7 +4706,7 @@ const et: ForgeTranslations = {
     badges: "Märgid"
   },
   hero: {
-    kicker: "NOXEL Forge - Tagasilingi vahetuse ökosüsteem",
+    kicker: "NOXEL FORGE - Tagasilingi vahetuse ökosüsteem",
     title: "Sepista oma",
     titleAccent: "autoriteet",
     subtitle: "Vaheta tagasilinke Alfred'i poolt kontrollitud saitidega. Kvaliteet garanteeritud, rämpspost võimatu. Anna üks, saa üks.",
@@ -4714,7 +4714,7 @@ const et: ForgeTranslations = {
     ctaDashboard: "Minu töölaud"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Teeni punkte iga vahetuse eest",
     giveOne: "Anna üks, saa üks",
     giveOneDesc: "Annad tagasilingi, saad tagasilingi",
@@ -4722,12 +4722,12 @@ const et: ForgeTranslations = {
     alfredFiltersDesc: "Null rämpsposti, null üldist sisu"
   },
   trust: {
-    kicker: "Usaldusskoor Forge",
+    kicker: "Usaldusskoor FORGE",
     subtitle: "Iga sait saab 100-pallisel skaalal hinde, mis põhineb 6 kvaliteedisignaalil"
   },
   directory: {
     kicker: "Kataloog",
-    title: "Kontrollitud Forge'i saidid",
+    title: "Kontrollitud FORGE'i saidid",
     empty: "Kataloog on hetkel tühi",
     emptyDesc: "Ole esimene, kes oma saidi esitab.",
     loading: "Laadin kataloogi...",
@@ -4744,11 +4744,11 @@ const et: ForgeTranslations = {
     descLabel: "Lühikirjeldus",
     contentLabel: "Põhisisu",
     contentHint: "vabatahtlik, aitab Alfred'il paremini analüüsida",
-    submitBtn: "Esita NOXEL Forge'ile",
+    submitBtn: "Esita NOXEL FORGE'ile",
     analyzing: "Analüüsin..."
   },
   pricing: {
-    kicker: "NOXEL Forge hinnad",
+    kicker: "NOXEL FORGE hinnad",
     title: "Ehita oma",
     titleAccent: "autoriteedivõrgustik",
     subtitle: "Kuva oma saidil NOXEL märki ja ava eksklusiivsed allahindlused kõigil tasemetel.",
@@ -4764,7 +4764,7 @@ const et: ForgeTranslations = {
   },
   badge: {
     kicker: "Kuva oma saidil",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Märgid",
     subtitle: "Kopeeri ja kleebi suvaline märk oma saidi jalusesse.",
     copy: "Kopeeri kood",
@@ -4774,7 +4774,7 @@ const et: ForgeTranslations = {
   },
   cta: {
     kicker: "Valmis sepistama?",
-    title: "Liitu NOXEL Forge'iga",
+    title: "Liitu NOXEL FORGE'iga",
     subtitle: "Alusta oma kontrollitud tagasilinkide võrgustiku loomist juba täna."
   }
 };
@@ -4787,7 +4787,7 @@ const tr: ForgeTranslations = {
     badges: "Rozetler"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink Değişim Ekosistemi",
+    kicker: "NOXEL FORGE - Backlink Değişim Ekosistemi",
     title: "Otoritenizi",
     titleAccent: "güçlendirin",
     subtitle: "Alfred tarafından filtrelenmiş doğrulanmış sitelerle backlink değişimi yapın. Kalite garantili, spam imkansız. Bir verin, bir alın.",
@@ -4795,7 +4795,7 @@ const tr: ForgeTranslations = {
     ctaDashboard: "Kontrol Panelim"
   },
   stats: {
-    forgePoints: "Forge Puanları",
+    forgePoints: "FORGE Puanları",
     forgePointsDesc: "Her değişimde puan kazanın",
     giveOne: "Bir verin, bir alın",
     giveOneDesc: "Bir backlink verirsiniz, bir backlink alırsınız",
@@ -4803,12 +4803,12 @@ const tr: ForgeTranslations = {
     alfredFiltersDesc: "Sıfır spam, sıfır genel içerik"
   },
   trust: {
-    kicker: "Güven Skoru Forge",
+    kicker: "Güven Skoru FORGE",
     subtitle: "Her site, 6 kalite sinyaline göre 100 üzerinden bir puan alır"
   },
   directory: {
     kicker: "Dizin",
-    title: "Doğrulanmış Forge Siteleri",
+    title: "Doğrulanmış FORGE Siteleri",
     empty: "Dizin şu an boş",
     emptyDesc: "Sitenizi ilk gönderen siz olun.",
     loading: "Dizin yükleniyor...",
@@ -4825,11 +4825,11 @@ const tr: ForgeTranslations = {
     descLabel: "Kısa açıklama",
     contentLabel: "Ana içerik",
     contentHint: "isteğe bağlı, Alfred'in daha iyi analiz etmesine yardımcı olur",
-    submitBtn: "NOXEL Forge'a Gönder",
+    submitBtn: "NOXEL FORGE'a Gönder",
     analyzing: "Analiz ediliyor..."
   },
   pricing: {
-    kicker: "NOXEL Forge Fiyatlandırması",
+    kicker: "NOXEL FORGE Fiyatlandırması",
     title: "Otorite",
     titleAccent: "ağınızı kurun",
     subtitle: "Sitenizde NOXEL rozetini gösterin ve her planda özel indirimlerden yararlanın.",
@@ -4845,7 +4845,7 @@ const tr: ForgeTranslations = {
   },
   badge: {
     kicker: "Sitenizde görüntüleyin",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Rozetleri",
     subtitle: "Herhangi bir rozeti kopyalayıp sitenizin altbilgisine yapıştırın.",
     copy: "Kodu kopyala",
@@ -4854,8 +4854,8 @@ const tr: ForgeTranslations = {
     infoDesc: "Herhangi bir rozeti sitenizin altbilgisine site genelinde yerleştirin. Alfred her başvuruda altbilginizi tarar. Gümüş %10, Altın %15, Platin %20, Elmas %25."
   },
   cta: {
-    kicker: "Forge'a hazır mısınız?",
-    title: "NOXEL Forge'a Katılın",
+    kicker: "FORGE'a hazır mısınız?",
+    title: "NOXEL FORGE'a Katılın",
     subtitle: "Doğrulanmış backlink ağınızı bugün oluşturmaya başlayın."
   }
 };
@@ -4868,7 +4868,7 @@ const mg: ForgeTranslations = {
     badges: "Famantarana"
   },
   hero: {
-    kicker: "NOXEL Forge - Tambajotra fifanakalozana backlink",
+    kicker: "NOXEL FORGE - Tambajotra fifanakalozana backlink",
     title: "Ataovy mafy ny",
     titleAccent: "fahefanao",
     subtitle: "Fifanakalozana backlink amin'ny tranokala voamarina nefa notsaraina an'i Alfred. Kalitao voatohtohy, spam tsy mety. Omeo iray, azao iray.",
@@ -4876,7 +4876,7 @@ const mg: ForgeTranslations = {
     ctaDashboard: "Ny Dashboard"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Mahazo vata amin'ny fifanakalozana rehetra",
     giveOne: "Omeo iray, azao iray",
     giveOneDesc: "Omeo backlink iray, azo backlink iray",
@@ -4884,12 +4884,12 @@ const mg: ForgeTranslations = {
     alfredFiltersDesc: "Tsy misy spam, tsy misy votoatiny tsy izy"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Ny tranokala tsirairay dia mahazo marika amin'ny 100 mifototra amin'ny famantarana kalitao 6"
   },
   directory: {
     kicker: "Lisitr'adiresy",
-    title: "Tranokala Forge voamarina",
+    title: "Tranokala FORGE voamarina",
     empty: "Ny lisitr'adiresy dia foana amin'izao fotoana izao",
     emptyDesc: "Aoka ho izy ianao voalohany handefa ny tranokala.",
     loading: "Enti-miseho ny lisitr'adiresy...",
@@ -4906,11 +4906,11 @@ const mg: ForgeTranslations = {
     descLabel: "Famaritana fohy",
     contentLabel: "Votoatiny lehibe",
     contentHint: "tsy voatery, manampy an'i Alfred hanadihadiana tsara kokoa",
-    submitBtn: "Alefa amin'ny NOXEL Forge",
+    submitBtn: "Alefa amin'ny NOXEL FORGE",
     analyzing: "Eo am-panadihadiana..."
   },
   pricing: {
-    kicker: "Vidiny NOXEL Forge",
+    kicker: "Vidiny NOXEL FORGE",
     title: "Manaova ny",
     titleAccent: "tambajotra fahefana",
     subtitle: "Asehoy ny famantarana NOXEL amin'ny tranokala ary manokatra fihenam-bidy manokana amin'ny ambaratonga rehetra.",
@@ -4926,7 +4926,7 @@ const mg: ForgeTranslations = {
   },
   badge: {
     kicker: "Asehoy amin'ny tranokala",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Famantarana",
     subtitle: "Adikao sy asiana famantarana iray amin'ny footer ny tranokala.",
     copy: "Adikao ny snippet",
@@ -4936,7 +4936,7 @@ const mg: ForgeTranslations = {
   },
   cta: {
     kicker: "Vonona hampiasa?",
-    title: "Hiditra ao amin'ny NOXEL Forge",
+    title: "Hiditra ao amin'ny NOXEL FORGE",
     subtitle: "Atombohy ny fananganana ny tambajotra backlink voamarinao androany."
   }
 };
@@ -4949,7 +4949,7 @@ const nn: ForgeTranslations = {
     badges: "Merke"
   },
   hero: {
-    kicker: "NOXEL Forge - Økosystem for lenkeutveksling",
+    kicker: "NOXEL FORGE - Økosystem for lenkeutveksling",
     title: "Smi din",
     titleAccent: "autoritet",
     subtitle: "Byt lenkjer med verifiserte sider filtrerte av Alfred. Kvalitet garantert, spam umogeleg. Gje éi, få éi.",
@@ -4957,7 +4957,7 @@ const nn: ForgeTranslations = {
     ctaDashboard: "Mitt dashbord"
   },
   stats: {
-    forgePoints: "Forge-poeng",
+    forgePoints: "FORGE-poeng",
     forgePointsDesc: "Tjen poeng på kvar utveksling",
     giveOne: "Gje éi, få éi",
     giveOneDesc: "Du gjev ei lenkje, du får ei tilbake",
@@ -4970,7 +4970,7 @@ const nn: ForgeTranslations = {
   },
   directory: {
     kicker: "Katalog",
-    title: "Verifiserte Forge-sider",
+    title: "Verifiserte FORGE-sider",
     empty: "Katalogen er tom førebels",
     emptyDesc: "Ver den første til å senda inn sida di.",
     loading: "Lastar katalog...",
@@ -4987,11 +4987,11 @@ const nn: ForgeTranslations = {
     descLabel: "Kort skildring",
     contentLabel: "Hovudinnhald",
     contentHint: "valfritt, hjelper Alfred å analysera betre",
-    submitBtn: "Send inn til NOXEL Forge",
+    submitBtn: "Send inn til NOXEL FORGE",
     analyzing: "Analyserer..."
   },
   pricing: {
-    kicker: "NOXEL Forge prisar",
+    kicker: "NOXEL FORGE prisar",
     title: "Bygg ditt",
     titleAccent: "autoritetsnett",
     subtitle: "Vis NOXEL-merket på sida di og lås opp eksklusive rabattar på kvart nivå.",
@@ -5007,7 +5007,7 @@ const nn: ForgeTranslations = {
   },
   badge: {
     kicker: "Vis på sida di",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Merke",
     subtitle: "Kopier og lim inn eit merke i botnteksten på sida di.",
     copy: "Kopier kode",
@@ -5017,7 +5017,7 @@ const nn: ForgeTranslations = {
   },
   cta: {
     kicker: "Klar til å smia?",
-    title: "Bli med i NOXEL Forge",
+    title: "Bli med i NOXEL FORGE",
     subtitle: "Byrja å byggja ditt verifiserte lenkjenett i dag."
   }
 };
@@ -5030,7 +5030,7 @@ const ht: ForgeTranslations = {
     badges: "Badj"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosistèm Echanj Backlink",
+    kicker: "NOXEL FORGE - Ekosistèm Echanj Backlink",
     title: "Fòje",
     titleAccent: "otorite",
     subtitle: "Echanje backlink ak sit verifye filtre pa Alfred. Kalite garanti, spam enposib. Bay youn, resevwa youn.",
@@ -5068,11 +5068,11 @@ const ht: ForgeTranslations = {
     descLabel: "Deskripsyon kout",
     contentLabel: "Kontni prensipal",
     contentHint: "opsyonèl, ede Alfred analize pi byen",
-    submitBtn: "Soumèt nan NOXEL Forge",
+    submitBtn: "Soumèt nan NOXEL FORGE",
     analyzing: "Analiz ap fèt..."
   },
   pricing: {
-    kicker: "Pri NOXEL Forge",
+    kicker: "Pri NOXEL FORGE",
     title: "Bati",
     titleAccent: "rezo otorite ou",
     subtitle: "Afiche badj NOXEL sou sit ou epi debloke rabè eksklizif sou chak nivo.",
@@ -5088,7 +5088,7 @@ const ht: ForgeTranslations = {
   },
   badge: {
     kicker: "Afiche sou sit ou",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Badj",
     subtitle: "Kopye epi kole nenpòt badj nan pyepaj sit ou.",
     copy: "Kopye kòd",
@@ -5098,7 +5098,7 @@ const ht: ForgeTranslations = {
   },
   cta: {
     kicker: "Prè pou fòje?",
-    title: "Rejwenn NOXEL Forge",
+    title: "Rejwenn NOXEL FORGE",
     subtitle: "Kòmanse bati rezo backlink verifye ou jodi a."
   }
 };
@@ -5111,7 +5111,7 @@ const bi: ForgeTranslations = {
     badges: "Badges"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosistem blong Eksaenj Backlink",
+    kicker: "NOXEL FORGE - Ekosistem blong Eksaenj Backlink",
     title: "Fojem",
     titleAccent: "otorite blong yu",
     subtitle: "Eksaenj backlink wetem ol saet we Alfred i verifae finis. Kwaliti i garantim, spam i no posibel. Givim wan, kisim wan bak.",
@@ -5119,7 +5119,7 @@ const bi: ForgeTranslations = {
     ctaDashboard: "Dashboard blong mi"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Ёnem ol poen long evri eksaenj",
     giveOne: "Givim wan, kisim wan bak",
     giveOneDesc: "Yu givim wan backlink, yu kisim wan bak",
@@ -5127,12 +5127,12 @@ const bi: ForgeTranslations = {
     alfredFiltersDesc: "Nating spam, nating jeneral konten"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Evri saet i kasem skoa long 100 we i kamaot long 6 saenal blong kwaliti"
   },
   directory: {
     kicker: "Direktori",
-    title: "Ol Saet blong Forge we i Verifae Finis",
+    title: "Ol Saet blong FORGE we i Verifae Finis",
     empty: "Direktori i empty nao",
     emptyDesc: "Be nambawan blong sanem saet blong yu.",
     loading: "Loding direktori...",
@@ -5149,11 +5149,11 @@ const bi: ForgeTranslations = {
     descLabel: "Sot diskripsen",
     contentLabel: "Konten prinsip",
     contentHint: "opsonal, i helpem Alfred blong analysen blong hem i go betta",
-    submitBtn: "Sanem long NOXEL Forge",
+    submitBtn: "Sanem long NOXEL FORGE",
     analyzing: "Analysen i stap..."
   },
   pricing: {
-    kicker: "Praes blong NOXEL Forge",
+    kicker: "Praes blong NOXEL FORGE",
     title: "Bildim",
     titleAccent: "netwok blong otorite blong yu",
     subtitle: "Soem NOXEL badge long saet blong yu mo openem ol diskaont eksklisiv long evri tia.",
@@ -5169,7 +5169,7 @@ const bi: ForgeTranslations = {
   },
   badge: {
     kicker: "Soem long saet blong yu",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Badges",
     subtitle: "Kopio mo peitem eni badge long futa blong saet blong yu.",
     copy: "Kopio snippet",
@@ -5179,7 +5179,7 @@ const bi: ForgeTranslations = {
   },
   cta: {
     kicker: "Yu redi blong fojem?",
-    title: "Joinim NOXEL Forge",
+    title: "Joinim NOXEL FORGE",
     subtitle: "Statem bildim netwok blong ol backlink verifae blong yu tede."
   }
 };
@@ -5192,7 +5192,7 @@ const st: ForgeTranslations = {
     badges: "Dibetšo"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosisteme ea Phetiso ea Backlink",
+    kicker: "NOXEL FORGE - Ekosisteme ea Phetiso ea Backlink",
     title: "Haha",
     titleAccent: "bolaodi ba hao",
     subtitle: "Fetisana li-backlink le lisaete tse netefatsweng tse hlolwa ke Alfred. Boleng bo netefaliswa, spam ha e khonehe. Fa e le nngwe, fumana e le nngwe.",
@@ -5200,7 +5200,7 @@ const st: ForgeTranslations = {
     ctaDashboard: "Setafolwana sa Ka"
   },
   stats: {
-    forgePoints: "Lintlha tsa Forge",
+    forgePoints: "Lintlha tsa FORGE",
     forgePointsDesc: "Fumana lintlha ho phetiso e nngwe le e nngwe",
     giveOne: "Fa e le nngwe, fumana e le nngwe",
     giveOneDesc: "O fa backlink e le nngwe, o fumana e le nngwe",
@@ -5213,7 +5213,7 @@ const st: ForgeTranslations = {
   },
   directory: {
     kicker: "Bukana",
-    title: "Lisaete tse Netefatsweng tsa Forge",
+    title: "Lisaete tse Netefatsweng tsa FORGE",
     empty: "Bukana ha e na letho hona joale",
     emptyDesc: "Ba ea pele ho romela saete ea hao.",
     loading: "E laola bukana...",
@@ -5230,11 +5230,11 @@ const st: ForgeTranslations = {
     descLabel: "Tlhaloso e khutšoane",
     contentLabel: "Litaba tsa mantlha",
     contentHint: "ha e hlokahale, e thusa Alfred ho hlahlobo e betere",
-    submitBtn: "Romela ho NOXEL Forge",
+    submitBtn: "Romela ho NOXEL FORGE",
     analyzing: "E hlahloба..."
   },
   pricing: {
-    kicker: "Litheko tsa NOXEL Forge",
+    kicker: "Litheko tsa NOXEL FORGE",
     title: "Haha",
     titleAccent: "marang-rang a bolaodi",
     subtitle: "Bonts'a letšoao la NOXEL saeteng ea hao mme u bulele lientlelo tsa ikgethelo ho mochato o mong le o mong.",
@@ -5250,7 +5250,7 @@ const st: ForgeTranslations = {
   },
   badge: {
     kicker: "Bonts'a saeteng ea hao",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Dibetšo",
     subtitle: "Kopa le ho kenya letšoao lefe kapa lefe fateng la saete ea hao.",
     copy: "Kopa sengolwa",
@@ -5260,7 +5260,7 @@ const st: ForgeTranslations = {
   },
   cta: {
     kicker: "U lukile ho haha?",
-    title: "Kenela NOXEL Forge",
+    title: "Kenela NOXEL FORGE",
     subtitle: "Qala ho haha marang-rang a hao a li-backlink tse netefatsweng kajeno."
   }
 };
@@ -5273,7 +5273,7 @@ const eu: ForgeTranslations = {
     badges: "Txapak"
   },
   hero: {
-    kicker: "NOXEL Forge - Esteka-truke Ekosistema",
+    kicker: "NOXEL FORGE - Esteka-truke Ekosistema",
     title: "Forjatu zure",
     titleAccent: "agintea",
     subtitle: "Trukatu estekak Alfred-ek iragazitako egiaztutako guneekin. Kalitatea bermatuta, spama ezinezkoa. Bat eman, bat jaso.",
@@ -5281,7 +5281,7 @@ const eu: ForgeTranslations = {
     ctaDashboard: "Nire Panela"
   },
   stats: {
-    forgePoints: "Forge Puntuak",
+    forgePoints: "FORGE Puntuak",
     forgePointsDesc: "Irabazi puntuak truke bakoitzean",
     giveOne: "Bat eman, bat jaso",
     giveOneDesc: "Esteka bat ematen duzu, eta bat jasotzen duzu",
@@ -5289,12 +5289,12 @@ const eu: ForgeTranslations = {
     alfredFiltersDesc: "Zero spam, zero eduki generiko"
   },
   trust: {
-    kicker: "Fidagarritasun Puntuazioa Forge",
+    kicker: "Fidagarritasun Puntuazioa FORGE",
     subtitle: "Gune bakoitzak 100etik puntuazio bat jasotzen du 6 kalitate-seinale oinarrituta"
   },
   directory: {
     kicker: "Direktorioa",
-    title: "Egiaztutako Forge Guneak",
+    title: "Egiaztutako FORGE Guneak",
     empty: "Direktorioa hutsik dago oraingoz",
     emptyDesc: "Izan zaitez lehena zure gunea bidaltzean.",
     loading: "Direktorioa kargatzen...",
@@ -5311,11 +5311,11 @@ const eu: ForgeTranslations = {
     descLabel: "Deskripzio laburra",
     contentLabel: "Eduki nagusia",
     contentHint: "aukerakoa, Alfred-i hobeto analizatzen laguntzen dio",
-    submitBtn: "Bidali NOXEL Forge-ra",
+    submitBtn: "Bidali NOXEL FORGE-ra",
     analyzing: "Analizatzen..."
   },
   pricing: {
-    kicker: "NOXEL Forge Prezioak",
+    kicker: "NOXEL FORGE Prezioak",
     title: "Eraiki zure",
     titleAccent: "aginte sarea",
     subtitle: "Erakutsi NOXEL txapa zure gunean eta desblokeatu deskontu esklusiboak maila guztietan.",
@@ -5331,7 +5331,7 @@ const eu: ForgeTranslations = {
   },
   badge: {
     kicker: "Erakutsi zure gunean",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Txapak",
     subtitle: "Kopiatu eta itsatsi edozein txapa zure gunearen oinean.",
     copy: "Kopiatu zatia",
@@ -5341,7 +5341,7 @@ const eu: ForgeTranslations = {
   },
   cta: {
     kicker: "Prest forjatzeko?",
-    title: "Sartu NOXEL Forge-n",
+    title: "Sartu NOXEL FORGE-n",
     subtitle: "Hasi zure egiaztutako esteka-sarea eraikitzen gaur."
   }
 };
@@ -5354,7 +5354,7 @@ const rw: ForgeTranslations = {
     badges: "Impeti"
   },
   hero: {
-    kicker: "NOXEL Forge - Uburyo bwo Guhana Backlink",
+    kicker: "NOXEL FORGE - Uburyo bwo Guhana Backlink",
     title: "Fora",
     titleAccent: "ubuhamya bwawe",
     subtitle: "Hana backlink n'imbuga zemejwe zisuzumwa na Alfred. Ubuziranenge bugizwe intangarugero, spam ntishoboka. Tanga imwe, ubone imwe.",
@@ -5362,7 +5362,7 @@ const rw: ForgeTranslations = {
     ctaDashboard: "Ikibaho cyanjye"
   },
   stats: {
-    forgePoints: "Amanota ya Forge",
+    forgePoints: "Amanota ya FORGE",
     forgePointsDesc: "Unguke amanota buri gihe uhana",
     giveOne: "Tanga imwe, ubone imwe",
     giveOneDesc: "Utanga backlink imwe, unabone imwe",
@@ -5370,12 +5370,12 @@ const rw: ForgeTranslations = {
     alfredFiltersDesc: "Nta spam, nta ibintu bisanzwe"
   },
   trust: {
-    kicker: "Forge y'Amanota y'Icyizere",
+    kicker: "FORGE y'Amanota y'Icyizere",
     subtitle: "Buri rubuga ruhabwa amanota kuri 100 hashingiwe ku byitegererezo 6 by'ubuziranenge"
   },
   directory: {
     kicker: "Ububiko",
-    title: "Imbuga za Forge Zemejwe",
+    title: "Imbuga za FORGE Zemejwe",
     empty: "Ububiko nta na kimwe kirimo ubu",
     emptyDesc: "Banza wohereze urubuga rwawe.",
     loading: "Gutegura ububiko...",
@@ -5392,11 +5392,11 @@ const rw: ForgeTranslations = {
     descLabel: "Ibugufi ry'ibisobanuro",
     contentLabel: "Ibiri mu rubuga",
     contentHint: "si ngombwa, bifasha Alfred gusuzuma neza",
-    submitBtn: "Ohereza kuri NOXEL Forge",
+    submitBtn: "Ohereza kuri NOXEL FORGE",
     analyzing: "Gusuzuma..."
   },
   pricing: {
-    kicker: "Ibiciro bya NOXEL Forge",
+    kicker: "Ibiciro bya NOXEL FORGE",
     title: "Ubaka",
     titleAccent: "iyongereza ry'ubuhamya bwawe",
     subtitle: "Erekana ikimenyetso cya NOXEL ku rubuga rwawe kandi ubone amanusura yihariye kuri buri rwego.",
@@ -5412,7 +5412,7 @@ const rw: ForgeTranslations = {
   },
   badge: {
     kicker: "Erekana ku rubuga rwawe",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Impeti",
     subtitle: "Kopi ushyire ikimenyetso icyo aricyo cyose mu maguru y'urubuga rwawe.",
     copy: "Kopi agace",
@@ -5422,7 +5422,7 @@ const rw: ForgeTranslations = {
   },
   cta: {
     kicker: "Witeguye gutera imbere?",
-    title: "Injira kuri NOXEL Forge",
+    title: "Injira kuri NOXEL FORGE",
     subtitle: "Tangira kubaka iyongereza ry'backlink zemejwe uyu munsi."
   }
 };
@@ -5435,15 +5435,15 @@ const mh: ForgeTranslations = {
     badges: "Badges"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink Exchange Ecosystem",
-    title: "Forge am",
+    kicker: "NOXEL FORGE - Backlink Exchange Ecosystem",
+    title: "FORGE am",
     titleAccent: "māntin",
     subtitle: "Kallib backlinks ippān site korej verified eo Alfred ear filter. Qualiti guaranteed, spam ejjeļọk. Leļọk juon, bōk juon.",
     ctaSubmit: "Jibwe au site",
     ctaDashboard: "Au Dashboard"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Bōk points ilo exchange ninja",
     giveOne: "Leļọk juon, bōk juon",
     giveOneDesc: "Kwō leļọk juon backlink, kwō bōk juon",
@@ -5451,12 +5451,12 @@ const mh: ForgeTranslations = {
     alfredFiltersDesc: "Ejjeļọk spam, ejjeļọk content ko rejjab ṃōṇōṇō"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Site eo im eo rej bōk score jen 100 ilo iaan 6 signal ko rej kwaliti"
   },
   directory: {
     kicker: "Directory",
-    title: "Site ko Verified Forge",
+    title: "Site ko Verified FORGE",
     empty: "Directory en ejjeļọk men ilo jinoin",
     emptyDesc: "Kwō naaj kar jijet im jibwe am site ippān ro jet.",
     loading: "Ṃōkaj directory...",
@@ -5473,11 +5473,11 @@ const mh: ForgeTranslations = {
     descLabel: "Kọọt description",
     contentLabel: "Content pein",
     contentHint: "ejjelọk aikuij, kōjparok Alfred bwe en analyze wōt āinwōt ej ṃōkaj",
-    submitBtn: "Jibwe ñan NOXEL Forge",
+    submitBtn: "Jibwe ñan NOXEL FORGE",
     analyzing: "Ej analyze..."
   },
   pricing: {
-    kicker: "NOXEL Forge Wōnāān",
+    kicker: "NOXEL FORGE Wōnāān",
     title: "Kōṃṃan am",
     titleAccent: "authority network",
     subtitle: "Kwaḷọk NOXEL badge ilo am site im bōk discounts ko rej exclusive ilo tier ninja.",
@@ -5493,7 +5493,7 @@ const mh: ForgeTranslations = {
   },
   badge: {
     kicker: "Kwaḷọk ilo am site",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Badges",
     subtitle: "Copy im paste badge eo kwō kōnan ilo footer am site.",
     copy: "Copy snippet",
@@ -5503,7 +5503,7 @@ const mh: ForgeTranslations = {
   },
   cta: {
     kicker: "Kwō kōṃṃan bwe en forge?",
-    title: "Itok ñan NOXEL Forge",
+    title: "Itok ñan NOXEL FORGE",
     subtitle: "Jinoin kōṃṃan am verified backlink network rainin."
   }
 };
@@ -5516,7 +5516,7 @@ const no: ForgeTranslations = {
     badges: "Merker"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink-utvekslingsøkosystem",
+    kicker: "NOXEL FORGE - Backlink-utvekslingsøkosystem",
     title: "Smidd din",
     titleAccent: "autoritet",
     subtitle: "Utveksle backlenker med verifiserte nettsteder filtrert av Alfred. Kvalitet garantert, søppelpost umulig. Gi én, få én.",
@@ -5524,7 +5524,7 @@ const no: ForgeTranslations = {
     ctaDashboard: "Min oversikt"
   },
   stats: {
-    forgePoints: "Forge-poeng",
+    forgePoints: "FORGE-poeng",
     forgePointsDesc: "Tjen poeng ved hver utveksling",
     giveOne: "Gi én, få én",
     giveOneDesc: "Du gir en backlenkk, du får én tilbake",
@@ -5537,7 +5537,7 @@ const no: ForgeTranslations = {
   },
   directory: {
     kicker: "Katalog",
-    title: "Verifiserte Forge-nettsteder",
+    title: "Verifiserte FORGE-nettsteder",
     empty: "Katalogen er tom foreløpig",
     emptyDesc: "Vær den første til å sende inn nettstedet ditt.",
     loading: "Laster katalog...",
@@ -5554,11 +5554,11 @@ const no: ForgeTranslations = {
     descLabel: "Kort beskrivelse",
     contentLabel: "Hovedinnhold",
     contentHint: "valgfritt, hjelper Alfred å analysere bedre",
-    submitBtn: "Send inn til NOXEL Forge",
+    submitBtn: "Send inn til NOXEL FORGE",
     analyzing: "Analyserer..."
   },
   pricing: {
-    kicker: "NOXEL Forge-priser",
+    kicker: "NOXEL FORGE-priser",
     title: "Bygg ditt",
     titleAccent: "autoritetsnettverk",
     subtitle: "Vis NOXEL-merket på nettstedet ditt og lås opp eksklusive rabatter på alle nivåer.",
@@ -5574,7 +5574,7 @@ const no: ForgeTranslations = {
   },
   badge: {
     kicker: "Vis på nettstedet ditt",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Merker",
     subtitle: "Kopier og lim inn et merke i bunnteksten på nettstedet ditt.",
     copy: "Kopier kode",
@@ -5584,7 +5584,7 @@ const no: ForgeTranslations = {
   },
   cta: {
     kicker: "Klar til å smi?",
-    title: "Bli med i NOXEL Forge",
+    title: "Bli med i NOXEL FORGE",
     subtitle: "Begynn å bygge ditt verifiserte backlenknettverk i dag."
   }
 };
@@ -5597,7 +5597,7 @@ const ts: ForgeTranslations = {
     badges: "Tibheji"
   },
   hero: {
-    kicker: "NOXEL Forge - Xifumo xa Ku Hlanganisa Tikhonekelo",
+    kicker: "NOXEL FORGE - Xifumo xa Ku Hlanganisa Tikhonekelo",
     title: "Aka",
     titleAccent: "vululami bya wena",
     subtitle: "Hlanganisa tikhonekelo na matsalwa lawa ya pfuxiwa hi Alfred. Ndlelo wa ntiyiso, spam a yi koteki. Nyika yin'we, amukela yin'we.",
@@ -5605,7 +5605,7 @@ const ts: ForgeTranslations = {
     ctaDashboard: "Sesheni ya Mina"
   },
   stats: {
-    forgePoints: "Tintlawa ta Forge",
+    forgePoints: "Tintlawa ta FORGE",
     forgePointsDesc: "Hola tintlawa eka ku hlanganisa kun'wana ni kun'wana",
     giveOne: "Nyika yin'we, amukela yin'we",
     giveOneDesc: "U nyika khonekelo, u amukela yin'we ku tlhelela",
@@ -5618,7 +5618,7 @@ const ts: ForgeTranslations = {
   },
   directory: {
     kicker: "Tatelani",
-    title: "Matsalwa ya Forge lawa ya Pfuxiweke",
+    title: "Matsalwa ya FORGE lawa ya Pfuxiweke",
     empty: "Tatelani a yi na nchumu sweswi",
     emptyDesc: "Va wa u rhanga ku nyikela saiti ya wena.",
     loading: "Ku rhwala tatelani...",
@@ -5635,11 +5635,11 @@ const ts: ForgeTranslations = {
     descLabel: "Vunweti lebyi fupfhi",
     contentLabel: "Ndhawu ya Ntlawa",
     contentHint: "a yi laveki, yi pfuna Alfred ku xopaxopa kahle",
-    submitBtn: "Nyikela eka NOXEL Forge",
+    submitBtn: "Nyikela eka NOXEL FORGE",
     analyzing: "Ku xopaxopa..."
   },
   pricing: {
-    kicker: "Mitengo ya NOXEL Forge",
+    kicker: "Mitengo ya NOXEL FORGE",
     title: "Aka",
     titleAccent: "xifumo xa vululami",
     subtitle: "Kombisa bheji ya NOXEL eka saiti ya wena naswona u pfula tikhombo ta nkoka eka nhlayo yin'wana ni yin'wana.",
@@ -5655,7 +5655,7 @@ const ts: ForgeTranslations = {
   },
   badge: {
     kicker: "Kombisa eka saiti ya wena",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Tibheji",
     subtitle: "Kopela naswona u khomela bheji yin'wana na yin'wana eka nhlayo ya saiti ya wena.",
     copy: "Kopela xichopetelo",
@@ -5665,7 +5665,7 @@ const ts: ForgeTranslations = {
   },
   cta: {
     kicker: "U lunghile ku aka?",
-    title: "Nghena eka NOXEL Forge",
+    title: "Nghena eka NOXEL FORGE",
     subtitle: "Sungula ku aka xifumo xa tikhonekelo leti pfuxiweke namuntlha."
   }
 };
@@ -5678,7 +5678,7 @@ const sv: ForgeTranslations = {
     badges: "Märken"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosystem för länkutbyte",
+    kicker: "NOXEL FORGE - Ekosystem för länkutbyte",
     title: "Smid din",
     titleAccent: "auktoritet",
     subtitle: "Utbyt bakåtlänkar med verifierade sajter filtrerade av Alfred. Kvalitet garanterad, spam omöjligt. Ge en, få en.",
@@ -5686,7 +5686,7 @@ const sv: ForgeTranslations = {
     ctaDashboard: "Min instrumentpanel"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Tjäna poäng på varje utbyte",
     giveOne: "Ge en, få en",
     giveOneDesc: "Du ger en bakåtlänk, du får en tillbaka",
@@ -5694,12 +5694,12 @@ const sv: ForgeTranslations = {
     alfredFiltersDesc: "Noll spam, noll generiskt innehåll"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Varje sajt får ett poäng av 100 baserat på 6 kvalitetssignaler"
   },
   directory: {
     kicker: "Katalog",
-    title: "Verifierade Forge-sajter",
+    title: "Verifierade FORGE-sajter",
     empty: "Katalogen är tom för tillfället",
     emptyDesc: "Bli den första att skicka in din sajt.",
     loading: "Laddar katalog...",
@@ -5716,11 +5716,11 @@ const sv: ForgeTranslations = {
     descLabel: "Kort beskrivning",
     contentLabel: "Huvudinnehåll",
     contentHint: "valfritt, hjälper Alfred att analysera bättre",
-    submitBtn: "Skicka in till NOXEL Forge",
+    submitBtn: "Skicka in till NOXEL FORGE",
     analyzing: "Analyserar..."
   },
   pricing: {
-    kicker: "NOXEL Forge Priser",
+    kicker: "NOXEL FORGE Priser",
     title: "Bygg ditt",
     titleAccent: "auktoritetsnätverk",
     subtitle: "Visa NOXEL-märket på din sajt och lås upp exklusiva rabatter på varje nivå.",
@@ -5736,7 +5736,7 @@ const sv: ForgeTranslations = {
   },
   badge: {
     kicker: "Visa på din sajt",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Märken",
     subtitle: "Kopiera och klistra in valfritt märke i din sajts sidfot.",
     copy: "Kopiera kodavsnitt",
@@ -5746,7 +5746,7 @@ const sv: ForgeTranslations = {
   },
   cta: {
     kicker: "Redo att smida?",
-    title: "Gå med i NOXEL Forge",
+    title: "Gå med i NOXEL FORGE",
     subtitle: "Börja bygga ditt verifierade bakåtlänksnätverk idag."
   }
 };
@@ -5759,7 +5759,7 @@ const hu: ForgeTranslations = {
     badges: "Jelvények"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlinkcsere-ökoszisztéma",
+    kicker: "NOXEL FORGE - Backlinkcsere-ökoszisztéma",
     title: "Kovácsold meg",
     titleAccent: "tekintélyedet",
     subtitle: "Cserélje backlinkjeit Alfred által szűrt, ellenőrzött oldalakkal. Minőség garantálva, spam lehetetlen. Adj egyet, kapj egyet.",
@@ -5767,7 +5767,7 @@ const hu: ForgeTranslations = {
     ctaDashboard: "Irányítópultom"
   },
   stats: {
-    forgePoints: "Forge Pontok",
+    forgePoints: "FORGE Pontok",
     forgePointsDesc: "Pontokat szerzel minden cserével",
     giveOne: "Adj egyet, kapj egyet",
     giveOneDesc: "Adsz egy backlinket, kapsz egyet cserébe",
@@ -5775,12 +5775,12 @@ const hu: ForgeTranslations = {
     alfredFiltersDesc: "Nulla spam, nulla általános tartalom"
   },
   trust: {
-    kicker: "Megbízhatósági Pontszám Forge",
+    kicker: "Megbízhatósági Pontszám FORGE",
     subtitle: "Minden oldal 100-ból kap pontszámot 6 minőségi jelzés alapján"
   },
   directory: {
     kicker: "Könyvtár",
-    title: "Ellenőrzött Forge Oldalak",
+    title: "Ellenőrzött FORGE Oldalak",
     empty: "A könyvtár egyelőre üres",
     emptyDesc: "Légy az első, aki beküldi az oldalát.",
     loading: "Könyvtár betöltése...",
@@ -5797,11 +5797,11 @@ const hu: ForgeTranslations = {
     descLabel: "Rövid leírás",
     contentLabel: "Fő tartalom",
     contentHint: "opcionális, segít Alfrednek jobb elemzést végezni",
-    submitBtn: "Beküldés a NOXEL Forge-ba",
+    submitBtn: "Beküldés a NOXEL FORGE-ba",
     analyzing: "Elemzés folyamatban..."
   },
   pricing: {
-    kicker: "NOXEL Forge Árak",
+    kicker: "NOXEL FORGE Árak",
     title: "Építsd fel",
     titleAccent: "tekintélyhálózatodat",
     subtitle: "Jelenítsd meg a NOXEL jelvényt az oldaladon, és oldd fel az exkluzív kedvezményeket minden szinten.",
@@ -5817,7 +5817,7 @@ const hu: ForgeTranslations = {
   },
   badge: {
     kicker: "Jelenítsd meg az oldaladon",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Jelvények",
     subtitle: "Másold be bármelyik jelvényt az oldalad láblécébe.",
     copy: "Kód másolása",
@@ -5827,7 +5827,7 @@ const hu: ForgeTranslations = {
   },
   cta: {
     kicker: "Készen állsz a kovácsolásra?",
-    title: "Csatlakozz a NOXEL Forge-hoz",
+    title: "Csatlakozz a NOXEL FORGE-hoz",
     subtitle: "Kezdd el építeni az ellenőrzött backlinkjeid hálózatát még ma."
   }
 };
@@ -5840,7 +5840,7 @@ const bn: ForgeTranslations = {
     badges: "ব্যাজ"
   },
   hero: {
-    kicker: "NOXEL Forge - ব্যাকলিংক এক্সচেঞ্জ ইকোসিস্টেম",
+    kicker: "NOXEL FORGE - ব্যাকলিংক এক্সচেঞ্জ ইকোসিস্টেম",
     title: "আপনার",
     titleAccent: "কর্তৃত্ব",
     subtitle: "Alfred দ্বারা যাচাইকৃত সাইটগুলির সাথে ব্যাকলিংক বিনিময় করুন। গুণমান নিশ্চিত, স্প্যাম অসম্ভব। একটি দিন, একটি পান।",
@@ -5848,7 +5848,7 @@ const bn: ForgeTranslations = {
     ctaDashboard: "আমার ড্যাশবোর্ড"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "প্রতিটি বিনিময়ে পয়েন্ট অর্জন করুন",
     giveOne: "একটি দিন, একটি পান",
     giveOneDesc: "আপনি একটি ব্যাকলিংক দিন, একটি ফেরত পান",
@@ -5856,12 +5856,12 @@ const bn: ForgeTranslations = {
     alfredFiltersDesc: "শূন্য স্প্যাম, শূন্য সাধারণ কন্টেন্ট"
   },
   trust: {
-    kicker: "ট্রাস্ট স্কোর Forge",
+    kicker: "ট্রাস্ট স্কোর FORGE",
     subtitle: "প্রতিটি সাইট ৬টি গুণমান সংকেতের ভিত্তিতে ১০০ এর মধ্যে একটি স্কোর পায়"
   },
   directory: {
     kicker: "ডিরেক্টরি",
-    title: "যাচাইকৃত Forge সাইটসমূহ",
+    title: "যাচাইকৃত FORGE সাইটসমূহ",
     empty: "ডিরেক্টরি এখন খালি",
     emptyDesc: "আপনার সাইট জমা দিতে প্রথম হন।",
     loading: "ডিরেক্টরি লোড হচ্ছে...",
@@ -5878,11 +5878,11 @@ const bn: ForgeTranslations = {
     descLabel: "সংক্ষিপ্ত বিবরণ",
     contentLabel: "মূল কন্টেন্ট",
     contentHint: "ঐচ্ছিক, Alfred কে আরও ভালো বিশ্লেষণ করতে সাহায্য করে",
-    submitBtn: "NOXEL Forge এ জমা দিন",
+    submitBtn: "NOXEL FORGE এ জমা দিন",
     analyzing: "বিশ্লেষণ করা হচ্ছে..."
   },
   pricing: {
-    kicker: "NOXEL Forge মূল্য নির্ধারণ",
+    kicker: "NOXEL FORGE মূল্য নির্ধারণ",
     title: "আপনার",
     titleAccent: "অথরিটি নেটওয়ার্ক",
     subtitle: "আপনার সাইটে NOXEL ব্যাজ প্রদর্শন করুন এবং প্রতিটি স্তরে একচেটিয়া ছাড় আনলক করুন।",
@@ -5898,7 +5898,7 @@ const bn: ForgeTranslations = {
   },
   badge: {
     kicker: "আপনার সাইটে প্রদর্শন করুন",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "ব্যাজ",
     subtitle: "যেকোনো ব্যাজ কপি করে আপনার সাইটের ফুটারে পেস্ট করুন।",
     copy: "স্নিপেট কপি করুন",
@@ -5907,8 +5907,8 @@ const bn: ForgeTranslations = {
     infoDesc: "আপনার সাইটের ফুটারে সাইটব্যাপী যেকোনো ব্যাজ রাখুন। Alfred প্রতিটি জমার সময় আপনার ফুটার স্ক্যান করে। সিলভার ১০%, গোল্ড ১৫%, প্লাটিনাম ২০%, ডায়মন্ড ২৫%।"
   },
   cta: {
-    kicker: "Forge করতে প্রস্তুত?",
-    title: "NOXEL Forge এ যোগ দিন",
+    kicker: "FORGE করতে প্রস্তুত?",
+    title: "NOXEL FORGE এ যোগ দিন",
     subtitle: "আজই আপনার যাচাইকৃত ব্যাকলিংক নেটওয়ার্ক তৈরি শুরু করুন।"
   }
 };
@@ -5921,7 +5921,7 @@ const sg: ForgeTranslations = {
     badges: "Badges"
   },
   hero: {
-    kicker: "NOXEL Forge - Système na Lege ti Backlink",
+    kicker: "NOXEL FORGE - Système na Lege ti Backlink",
     title: "Sango ni",
     titleAccent: "atoriti",
     subtitle: "Lege backlinks na sites vérifiés na Alfred. Kalité garantie, spam possible ala. Fa môndô, sô môndô.",
@@ -5929,7 +5929,7 @@ const sg: ForgeTranslations = {
     ctaDashboard: "Tableau de bord ti mi"
   },
   stats: {
-    forgePoints: "Points ti Forge",
+    forgePoints: "Points ti FORGE",
     forgePointsDesc: "Hinga points na lege niënga niënga",
     giveOne: "Fa môndô, sô môndô",
     giveOneDesc: "Fa backlink môndô, hinga môndô pekô",
@@ -5937,12 +5937,12 @@ const sg: ForgeTranslations = {
     alfredFiltersDesc: "Spam ala, contenu générique ala"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Site niënga niënga hinga score na 100 na signaux ti kalité 6"
   },
   directory: {
     kicker: "Répertoire",
-    title: "Sites ti Forge vérifiés",
+    title: "Sites ti FORGE vérifiés",
     empty: "Répertoire nda li ahûnzi sêse",
     emptyDesc: "Wâ mbï tongana site ti mo.",
     loading: "Répertoire li tî na...",
@@ -5959,11 +5959,11 @@ const sg: ForgeTranslations = {
     descLabel: "Description peke",
     contentLabel: "Contenu principal",
     contentHint: "optionnel, d'ûte Alfred analyser nzïânî",
-    submitBtn: "Tongana na NOXEL Forge",
+    submitBtn: "Tongana na NOXEL FORGE",
     analyzing: "Analyse li tî na..."
   },
   pricing: {
-    kicker: "Mbongo ti NOXEL Forge",
+    kicker: "Mbongo ti NOXEL FORGE",
     title: "Sango ni",
     titleAccent: "réseau ti atoriti",
     subtitle: "Veke badge ti NOXEL na site ti mo sô réductions exclusives na tier niënga niënga.",
@@ -5979,7 +5979,7 @@ const sg: ForgeTranslations = {
   },
   badge: {
     kicker: "Veke na site ti mo",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Badges",
     subtitle: "Copie na colle badge niënga na footer ti site ti mo.",
     copy: "Copie snippet",
@@ -5989,7 +5989,7 @@ const sg: ForgeTranslations = {
   },
   cta: {
     kicker: "Prêt na forger?",
-    title: "Kûmbï NOXEL Forge",
+    title: "Kûmbï NOXEL FORGE",
     subtitle: "Dëngbi sango ni réseau ti backlinks vérifiés ti mo sêse."
   }
 };
@@ -6002,7 +6002,7 @@ const ko: ForgeTranslations = {
     badges: "배지"
   },
   hero: {
-    kicker: "NOXEL Forge - 백링크 교환 생태계",
+    kicker: "NOXEL FORGE - 백링크 교환 생태계",
     title: "당신의",
     titleAccent: "권위",
     subtitle: "Alfred가 필터링한 검증된 사이트와 백링크를 교환하세요. 품질 보장, 스팸 불가. 하나 주고, 하나 받기.",
@@ -6040,11 +6040,11 @@ const ko: ForgeTranslations = {
     descLabel: "간단한 설명",
     contentLabel: "주요 콘텐츠",
     contentHint: "선택 사항, Alfred의 분석에 도움이 됩니다",
-    submitBtn: "NOXEL Forge에 제출하기",
+    submitBtn: "NOXEL FORGE에 제출하기",
     analyzing: "분석 중..."
   },
   pricing: {
-    kicker: "NOXEL Forge 요금제",
+    kicker: "NOXEL FORGE 요금제",
     title: "당신의",
     titleAccent: "권위 네트워크 구축",
     subtitle: "사이트에 NOXEL 배지를 표시하고 모든 등급에서 독점 할인을 받으세요.",
@@ -6060,7 +6060,7 @@ const ko: ForgeTranslations = {
   },
   badge: {
     kicker: "사이트에 표시하기",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "배지",
     subtitle: "사이트 푸터에 배지를 복사하여 붙여넣으세요.",
     copy: "코드 복사",
@@ -6070,7 +6070,7 @@ const ko: ForgeTranslations = {
   },
   cta: {
     kicker: "포징할 준비가 되셨나요?",
-    title: "NOXEL Forge에 참여하세요",
+    title: "NOXEL FORGE에 참여하세요",
     subtitle: "오늘부터 검증된 백링크 네트워크를 구축하세요."
   }
 };
@@ -6083,7 +6083,7 @@ const fa: ForgeTranslations = {
     badges: "نشان‌ها"
   },
   hero: {
-    kicker: "NOXEL Forge - اکوسیستم تبادل بک‌لینک",
+    kicker: "NOXEL FORGE - اکوسیستم تبادل بک‌لینک",
     title: "اعتبار خود را",
     titleAccent: "آهنگری کنید",
     subtitle: "بک‌لینک را با سایت‌های تأییدشده فیلترشده توسط Alfred تبادل کنید. کیفیت تضمین‌شده، اسپم غیرممکن. یکی بده، یکی بگیر.",
@@ -6091,7 +6091,7 @@ const fa: ForgeTranslations = {
     ctaDashboard: "داشبورد من"
   },
   stats: {
-    forgePoints: "امتیازات Forge",
+    forgePoints: "امتیازات FORGE",
     forgePointsDesc: "در هر تبادل امتیاز کسب کنید",
     giveOne: "یکی بده، یکی بگیر",
     giveOneDesc: "یک بک‌لینک می‌دهید، یک بک‌لینک دریافت می‌کنید",
@@ -6099,12 +6099,12 @@ const fa: ForgeTranslations = {
     alfredFiltersDesc: "صفر اسپم، صفر محتوای عمومی"
   },
   trust: {
-    kicker: "امتیاز اعتماد Forge",
+    kicker: "امتیاز اعتماد FORGE",
     subtitle: "هر سایت بر اساس ۶ سیگنال کیفیتی امتیازی از ۱۰۰ دریافت می‌کند"
   },
   directory: {
     kicker: "دایرکتوری",
-    title: "سایت‌های تأییدشده Forge",
+    title: "سایت‌های تأییدشده FORGE",
     empty: "دایرکتوری فعلاً خالی است",
     emptyDesc: "اولین نفری باشید که سایتش را ارسال می‌کند.",
     loading: "در حال بارگذاری دایرکتوری...",
@@ -6121,11 +6121,11 @@ const fa: ForgeTranslations = {
     descLabel: "توضیح کوتاه",
     contentLabel: "محتوای اصلی",
     contentHint: "اختیاری، به Alfred کمک می‌کند بهتر تحلیل کند",
-    submitBtn: "ارسال به NOXEL Forge",
+    submitBtn: "ارسال به NOXEL FORGE",
     analyzing: "در حال تحلیل..."
   },
   pricing: {
-    kicker: "قیمت‌گذاری NOXEL Forge",
+    kicker: "قیمت‌گذاری NOXEL FORGE",
     title: "شبکه",
     titleAccent: "اعتبار خود را بسازید",
     subtitle: "نشان NOXEL را در سایت خود نمایش دهید و تخفیف‌های انحصاری در هر سطح را باز کنید.",
@@ -6141,7 +6141,7 @@ const fa: ForgeTranslations = {
   },
   badge: {
     kicker: "در سایت خود نمایش دهید",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "نشان‌ها",
     subtitle: "هر نشان را کپی کرده و در فوتر سایت خود قرار دهید.",
     copy: "کپی کد",
@@ -6151,7 +6151,7 @@ const fa: ForgeTranslations = {
   },
   cta: {
     kicker: "آماده آهنگری هستید؟",
-    title: "به NOXEL Forge بپیوندید",
+    title: "به NOXEL FORGE بپیوندید",
     subtitle: "همین امروز شبکه بک‌لینک تأییدشده خود را بسازید."
   }
 };
@@ -6164,7 +6164,7 @@ const uk: ForgeTranslations = {
     badges: "Бейджі"
   },
   hero: {
-    kicker: "NOXEL Forge - Екосистема обміну зворотними посиланнями",
+    kicker: "NOXEL FORGE - Екосистема обміну зворотними посиланнями",
     title: "Куйте свій",
     titleAccent: "авторитет",
     subtitle: "Обмінюйтесь зворотними посиланнями з перевіреними сайтами, відфільтрованими Alfred. Якість гарантована, спам неможливий. Дай одне — отримай одне.",
@@ -6172,7 +6172,7 @@ const uk: ForgeTranslations = {
     ctaDashboard: "Моя панель керування"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Заробляйте бали за кожен обмін",
     giveOne: "Дай одне — отримай одне",
     giveOneDesc: "Ви даєте зворотне посилання — отримуєте одне у відповідь",
@@ -6180,12 +6180,12 @@ const uk: ForgeTranslations = {
     alfredFiltersDesc: "Нуль спаму, нуль загального контенту"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Кожен сайт отримує оцінку зі 100 на основі 6 сигналів якості"
   },
   directory: {
     kicker: "Каталог",
-    title: "Перевірені сайти Forge",
+    title: "Перевірені сайти FORGE",
     empty: "Каталог поки що порожній",
     emptyDesc: "Будьте першим, хто додасть свій сайт.",
     loading: "Завантаження каталогу...",
@@ -6202,11 +6202,11 @@ const uk: ForgeTranslations = {
     descLabel: "Короткий опис",
     contentLabel: "Основний контент",
     contentHint: "необов'язково, допомагає Alfred краще аналізувати",
-    submitBtn: "Надіслати до NOXEL Forge",
+    submitBtn: "Надіслати до NOXEL FORGE",
     analyzing: "Аналізується..."
   },
   pricing: {
-    kicker: "Ціни NOXEL Forge",
+    kicker: "Ціни NOXEL FORGE",
     title: "Будуйте свою",
     titleAccent: "мережу авторитету",
     subtitle: "Розмістіть бейдж NOXEL на своєму сайті та отримайтеексклюзивні знижки на кожному рівні.",
@@ -6222,7 +6222,7 @@ const uk: ForgeTranslations = {
   },
   badge: {
     kicker: "Розмістіть на своєму сайті",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Бейджі",
     subtitle: "Скопіюйте та вставте будь-який бейдж у футер свого сайту.",
     copy: "Копіювати код",
@@ -6232,7 +6232,7 @@ const uk: ForgeTranslations = {
   },
   cta: {
     kicker: "Готові кувати?",
-    title: "Приєднуйтесь до NOXEL Forge",
+    title: "Приєднуйтесь до NOXEL FORGE",
     subtitle: "Почніть будувати свою перевірену мережу зворотних посилань вже сьогодні."
   }
 };
@@ -6245,7 +6245,7 @@ const mi: ForgeTranslations = {
     badges: "Tohu"
   },
   hero: {
-    kicker: "NOXEL Forge - Punaha Whakawhiti Hononga Tūāhononga",
+    kicker: "NOXEL FORGE - Punaha Whakawhiti Hononga Tūāhononga",
     title: "Hangaia tō",
     titleAccent: "mana",
     subtitle: "Whakawhitia ngā hononga tūāhononga me ngā pae i tirohia e Alfred. Ko te kounga i whakatinanahia, kāore e taea te tūkino. Homai kotahi, whiwhi kotahi.",
@@ -6253,7 +6253,7 @@ const mi: ForgeTranslations = {
     ctaDashboard: "Taku Papatohu"
   },
   stats: {
-    forgePoints: "Ngā Tohu Forge",
+    forgePoints: "Ngā Tohu FORGE",
     forgePointsDesc: "Whiwhi tohu i ia whakawhitinga",
     giveOne: "Homai kotahi, whiwhi kotahi",
     giveOneDesc: "Ka homai koe i tētahi hononga, ka whiwhi koe i tētahi anō",
@@ -6261,12 +6261,12 @@ const mi: ForgeTranslations = {
     alfredFiltersDesc: "Kore tūkino, kore ihirangi noa"
   },
   trust: {
-    kicker: "Tohu Whakapono Forge",
+    kicker: "Tohu Whakapono FORGE",
     subtitle: "Ka whiwhi ia pae i tētahi kaute o raro i te 100 i runga i ngā tohu kounga e 6"
   },
   directory: {
     kicker: "Rārangi Ingoa",
-    title: "Ngā Pae Forge Kua Tirohia",
+    title: "Ngā Pae FORGE Kua Tirohia",
     empty: "Kei te kau te rārangi ingoa i tēnei wā",
     emptyDesc: "Ko koe te mea tuatahi ki te tuku i tō pae.",
     loading: "Kei te uta te rārangi ingoa...",
@@ -6283,11 +6283,11 @@ const mi: ForgeTranslations = {
     descLabel: "Whakaahuatanga poto",
     contentLabel: "Ihirangi matua",
     contentHint: "ārahina, āwhina ana ia Alfred ki te tātari pai ake",
-    submitBtn: "Tukua ki NOXEL Forge",
+    submitBtn: "Tukua ki NOXEL FORGE",
     analyzing: "Kei te tātari..."
   },
   pricing: {
-    kicker: "Utu NOXEL Forge",
+    kicker: "Utu NOXEL FORGE",
     title: "Hangaia tō",
     titleAccent: "whatunga mana",
     subtitle: "Whakaaturia te tohu NOXEL ki tō pae me te whakatuwhera i ngā whakaheke motuhake ki ia paepae.",
@@ -6303,7 +6303,7 @@ const mi: ForgeTranslations = {
   },
   badge: {
     kicker: "Whakaaturia ki tō pae",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Ngā Tohu",
     subtitle: "Tāruatia, pēhia hoki tētahi tohu ki raro o tō pae.",
     copy: "Tāruatia te māpura",
@@ -6313,7 +6313,7 @@ const mi: ForgeTranslations = {
   },
   cta: {
     kicker: "Kua rite ki te hanga?",
-    title: "Hono ki NOXEL Forge",
+    title: "Hono ki NOXEL FORGE",
     subtitle: "Tīmata te hanga i tō whatunga hononga tūāhononga kua tirohia i tēnei rā."
   }
 };
@@ -6326,7 +6326,7 @@ const sw: ForgeTranslations = {
     badges: "Beji"
   },
   hero: {
-    kicker: "NOXEL Forge - Mfumo wa Kubadilishana Viungo",
+    kicker: "NOXEL FORGE - Mfumo wa Kubadilishana Viungo",
     title: "Jenga",
     titleAccent: "mamlaka yako",
     subtitle: "Badilishana viungo na tovuti zilizothibitishwa zilizochujwa na Alfred. Ubora unahakikishiwa, taka haiwezekani. Toa moja, pata moja.",
@@ -6334,7 +6334,7 @@ const sw: ForgeTranslations = {
     ctaDashboard: "Dashibodi Yangu"
   },
   stats: {
-    forgePoints: "Pointi za Forge",
+    forgePoints: "Pointi za FORGE",
     forgePointsDesc: "Pata pointi kwa kila ubadilishanaji",
     giveOne: "Toa moja, pata moja",
     giveOneDesc: "Unatoa kiungo, unapata kimoja kurudi",
@@ -6342,12 +6342,12 @@ const sw: ForgeTranslations = {
     alfredFiltersDesc: "Bila taka, bila maudhui ya kawaida"
   },
   trust: {
-    kicker: "Alama ya Uaminifu ya Forge",
+    kicker: "Alama ya Uaminifu ya FORGE",
     subtitle: "Kila tovuti inapata alama kati ya 100 kulingana na ishara 6 za ubora"
   },
   directory: {
     kicker: "Saraka",
-    title: "Tovuti Zilizothibitishwa za Forge",
+    title: "Tovuti Zilizothibitishwa za FORGE",
     empty: "Saraka iko tupu kwa sasa",
     emptyDesc: "Kuwa wa kwanza kuwasilisha tovuti yako.",
     loading: "Inapakia saraka...",
@@ -6364,11 +6364,11 @@ const sw: ForgeTranslations = {
     descLabel: "Maelezo mafupi",
     contentLabel: "Maudhui makuu",
     contentHint: "si lazima, husaidia Alfred kuchambua vizuri zaidi",
-    submitBtn: "Wasilisha kwa NOXEL Forge",
+    submitBtn: "Wasilisha kwa NOXEL FORGE",
     analyzing: "Inachambua..."
   },
   pricing: {
-    kicker: "Bei za NOXEL Forge",
+    kicker: "Bei za NOXEL FORGE",
     title: "Jenga",
     titleAccent: "mtandao wako wa mamlaka",
     subtitle: "Onyesha beji ya NOXEL kwenye tovuti yako na fungua punguzo za kipekee kwa kila ngazi.",
@@ -6384,7 +6384,7 @@ const sw: ForgeTranslations = {
   },
   badge: {
     kicker: "Onyesha kwenye tovuti yako",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Beji",
     subtitle: "Nakili na ubandike beji yoyote kwenye sehemu ya chini ya tovuti yako.",
     copy: "Nakili msimbo",
@@ -6394,7 +6394,7 @@ const sw: ForgeTranslations = {
   },
   cta: {
     kicker: "Uko tayari kuunda?",
-    title: "Jiunge na NOXEL Forge",
+    title: "Jiunge na NOXEL FORGE",
     subtitle: "Anza kujenga mtandao wako wa viungo vilivyothibitishwa leo."
   }
 };
@@ -6407,7 +6407,7 @@ const bs: ForgeTranslations = {
     badges: "Značke"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosistem razmjene backlinkova",
+    kicker: "NOXEL FORGE - Ekosistem razmjene backlinkova",
     title: "Izgradite svoj",
     titleAccent: "autoritet",
     subtitle: "Razmjenjujte backlinkove s verificiranim stranicama filtriranim od strane Alfreda. Kvalitet zagarantovan, spam nemoguć. Daj jedan, dobij jedan.",
@@ -6415,7 +6415,7 @@ const bs: ForgeTranslations = {
     ctaDashboard: "Moja kontrolna tabla"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Zarađujte bodove na svakoj razmjeni",
     giveOne: "Daj jedan, dobij jedan",
     giveOneDesc: "Dajete backlink, dobijate jedan nazad",
@@ -6423,12 +6423,12 @@ const bs: ForgeTranslations = {
     alfredFiltersDesc: "Nula spama, nula generičkog sadržaja"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Svaka stranica dobiva ocjenu od 100 na osnovu 6 signala kvaliteta"
   },
   directory: {
     kicker: "Direktorij",
-    title: "Verificirane Forge stranice",
+    title: "Verificirane FORGE stranice",
     empty: "Direktorij je za sada prazan",
     emptyDesc: "Budite prvi koji će poslati svoju stranicu.",
     loading: "Učitavanje direktorija...",
@@ -6445,11 +6445,11 @@ const bs: ForgeTranslations = {
     descLabel: "Kratki opis",
     contentLabel: "Glavni sadržaj",
     contentHint: "opcionalno, pomaže Alfredu da bolje analizira",
-    submitBtn: "Pošalji na NOXEL Forge",
+    submitBtn: "Pošalji na NOXEL FORGE",
     analyzing: "Analiziranje..."
   },
   pricing: {
-    kicker: "NOXEL Forge Cijene",
+    kicker: "NOXEL FORGE Cijene",
     title: "Izgradite svoju",
     titleAccent: "mrežu autoriteta",
     subtitle: "Prikažite NOXEL značku na svojoj stranici i otključajte ekskluzivne popuste na svakom nivou.",
@@ -6465,7 +6465,7 @@ const bs: ForgeTranslations = {
   },
   badge: {
     kicker: "Prikažite na svojoj stranici",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Značke",
     subtitle: "Kopirajte i zalijepite bilo koju značku u podnožje svoje stranice.",
     copy: "Kopiraj kod",
@@ -6475,7 +6475,7 @@ const bs: ForgeTranslations = {
   },
   cta: {
     kicker: "Spremni za kovanje?",
-    title: "Pridružite se NOXEL Forge",
+    title: "Pridružite se NOXEL FORGE",
     subtitle: "Počnite graditi svoju verificiranu mrežu backlinkova danas."
   }
 };
@@ -6488,7 +6488,7 @@ const nr: ForgeTranslations = {
     badges: "Izibaxa"
   },
   hero: {
-    kicker: "NOXEL Forge - Indawo yokushintshana kwezikhonkwane",
+    kicker: "NOXEL FORGE - Indawo yokushintshana kwezikhonkwane",
     title: "Akha",
     titleAccent: "igunya lakho",
     subtitle: "Shintshanisa izikhonkwane nezizinda eziqinisekisiwe ezihlungwa yi-Alfred. Ikhwalithi iqinisekisiwe, ugcwele ukukhohlisa akukwenzeki. Nika elilodwa, thola elilodwa.",
@@ -6526,11 +6526,11 @@ const nr: ForgeTranslations = {
     descLabel: "Incazelo emfushane",
     contentLabel: "Okuqukethwe okukhulu",
     contentHint: "okukhethekile, kusiza i-Alfred ukuhlaziya kangcono",
-    submitBtn: "Thumela ku-NOXEL Forge",
+    submitBtn: "Thumela ku-NOXEL FORGE",
     analyzing: "Iyahlaziya..."
   },
   pricing: {
-    kicker: "Amanani we-NOXEL Forge",
+    kicker: "Amanani we-NOXEL FORGE",
     title: "Akha",
     titleAccent: "inethiwekhi yakho yegunya",
     subtitle: "Bonisa ibaxa le-NOXEL esizindeni sakho futhi uvule izaphulelo ezikhethekile kumazinga wonke.",
@@ -6546,7 +6546,7 @@ const nr: ForgeTranslations = {
   },
   badge: {
     kicker: "Bonisa esizindeni sakho",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Izibaxa",
     subtitle: "Kopisha bese ufaka noma yiliphi ibaxa ekhasini lemvelo lesizinda sakho.",
     copy: "Kopisha ucezu",
@@ -6556,7 +6556,7 @@ const nr: ForgeTranslations = {
   },
   cta: {
     kicker: "Ulungele ukwakha?",
-    title: "Joyina i-NOXEL Forge",
+    title: "Joyina i-NOXEL FORGE",
     subtitle: "Qala ukwakha inethiwekhi yakho yezikhonkwane eziQinisekisiwe namuhla."
   }
 };
@@ -6569,7 +6569,7 @@ const ca: ForgeTranslations = {
     badges: "Insígnies"
   },
   hero: {
-    kicker: "NOXEL Forge - Ecosistema d'Intercanvi de Backlinks",
+    kicker: "NOXEL FORGE - Ecosistema d'Intercanvi de Backlinks",
     title: "Forja la teva",
     titleAccent: "autoritat",
     subtitle: "Intercanvia backlinks amb llocs verificats filtrats per Alfred. Qualitat garantida, spam impossible. Dona'n un, rep-ne un.",
@@ -6577,7 +6577,7 @@ const ca: ForgeTranslations = {
     ctaDashboard: "El meu Tauler"
   },
   stats: {
-    forgePoints: "Punts Forge",
+    forgePoints: "Punts FORGE",
     forgePointsDesc: "Guanya punts en cada intercanvi",
     giveOne: "Dona'n un, rep-ne un",
     giveOneDesc: "Dones un backlink, en reps un de tornada",
@@ -6585,12 +6585,12 @@ const ca: ForgeTranslations = {
     alfredFiltersDesc: "Zero spam, zero contingut genèric"
   },
   trust: {
-    kicker: "Puntuació de Confiança Forge",
+    kicker: "Puntuació de Confiança FORGE",
     subtitle: "Cada lloc rep una puntuació sobre 100 basada en 6 senyals de qualitat"
   },
   directory: {
     kicker: "Directori",
-    title: "Llocs Forge Verificats",
+    title: "Llocs FORGE Verificats",
     empty: "El directori és buit de moment",
     emptyDesc: "Sigues el primer a enviar el teu lloc.",
     loading: "Carregant el directori...",
@@ -6607,11 +6607,11 @@ const ca: ForgeTranslations = {
     descLabel: "Descripció breu",
     contentLabel: "Contingut principal",
     contentHint: "opcional, ajuda Alfred a analitzar millor",
-    submitBtn: "Enviar a NOXEL Forge",
+    submitBtn: "Enviar a NOXEL FORGE",
     analyzing: "Analitzant..."
   },
   pricing: {
-    kicker: "Preus de NOXEL Forge",
+    kicker: "Preus de NOXEL FORGE",
     title: "Construeix la teva",
     titleAccent: "xarxa d'autoritat",
     subtitle: "Mostra la insígnia NOXEL al teu lloc i desbloqueja descomptes exclusius en cada nivell.",
@@ -6627,7 +6627,7 @@ const ca: ForgeTranslations = {
   },
   badge: {
     kicker: "Mostra-la al teu lloc",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Insígnies",
     subtitle: "Copia i enganxa qualsevol insígnia al peu del teu lloc.",
     copy: "Copiar fragment",
@@ -6637,7 +6637,7 @@ const ca: ForgeTranslations = {
   },
   cta: {
     kicker: "A punt per forjar?",
-    title: "Uneix-te a NOXEL Forge",
+    title: "Uneix-te a NOXEL FORGE",
     subtitle: "Comença a construir la teva xarxa de backlinks verificats avui mateix."
   }
 };
@@ -6650,7 +6650,7 @@ const ff: ForgeTranslations = {
     badges: "Kawritaaji"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosisteem Cambital Backlink",
+    kicker: "NOXEL FORGE - Ekosisteem Cambital Backlink",
     title: "Solf",
     titleAccent: " authority maa",
     subtitle: "Cambitu backlinks e geɗe confirtaaɗe filtiraaɗe Alfred. Liggal moƴƴal garantitiima, spam haɗaama. Haw go'o, heɓ go'o.",
@@ -6658,7 +6658,7 @@ const ff: ForgeTranslations = {
     ctaDashboard: "Deftere am"
   },
   stats: {
-    forgePoints: "Piiji Forge",
+    forgePoints: "Piiji FORGE",
     forgePointsDesc: "Heɓ piiji to cambital kala",
     giveOne: "Haw go'o, heɓ go'o",
     giveOneDesc: "Nattii backlink go'o, heɓaa go'o",
@@ -6671,7 +6671,7 @@ const ff: ForgeTranslations = {
   },
   directory: {
     kicker: "Limooje",
-    title: "Geɗe Forge Confirtaaɗe",
+    title: "Geɗe FORGE Confirtaaɗe",
     empty: "Limooje ndee feewnitaako jooni",
     emptyDesc: "Ƴam hiisa nattude geɗal maa.",
     loading: "Limooje ndee lodata...",
@@ -6688,11 +6688,11 @@ const ff: ForgeTranslations = {
     descLabel: "Firoore dogoore",
     contentLabel: "Jaaynde mawnde",
     contentHint: "waɗaani tiɗtunde, wallitotoo Alfred anndude moƴƴo",
-    submitBtn: "Natt to NOXEL Forge",
+    submitBtn: "Natt to NOXEL FORGE",
     analyzing: "Etaama..."
   },
   pricing: {
-    kicker: "Njaru NOXEL Forge",
+    kicker: "Njaru NOXEL FORGE",
     title: "Solf",
     titleAccent: "netwoorku authority maa",
     subtitle: "Hollu kawrital NOXEL to geɗal maa e uddit tiifannooji keeriiɗi to kala keerol.",
@@ -6708,7 +6708,7 @@ const ff: ForgeTranslations = {
   },
   badge: {
     kicker: "Hollu to geɗal maa",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Kawritaaji",
     subtitle: "Natto e kuɓɓitu kawrital kala to bowre geɗal maa.",
     copy: "Natto snippet",
@@ -6718,7 +6718,7 @@ const ff: ForgeTranslations = {
   },
   cta: {
     kicker: "Aɗa moƴƴi forge?",
-    title: "Naatu NOXEL Forge",
+    title: "Naatu NOXEL FORGE",
     subtitle: "Fuɗɗit solfude netwoorku backlink confirtaangal maa hannde."
   }
 };
@@ -6731,7 +6731,7 @@ const mk: ForgeTranslations = {
     badges: "Значки"
   },
   hero: {
-    kicker: "NOXEL Forge - Екосистем за размена на бекlinks",
+    kicker: "NOXEL FORGE - Екосистем за размена на бекlinks",
     title: "Изгради го својот",
     titleAccent: "авторитет",
     subtitle: "Разменувај бекlinks со верифицирани сајтови филтрирани од Alfred. Квалитетот е загарантиран, спамот е невозможен. Дај еден, добиј еден.",
@@ -6739,7 +6739,7 @@ const mk: ForgeTranslations = {
     ctaDashboard: "Мојата контролна табла"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Заработи поени на секоја размена",
     giveOne: "Дај еден, добиј еден",
     giveOneDesc: "Даваш бекlink, добиваш еден назад",
@@ -6747,12 +6747,12 @@ const mk: ForgeTranslations = {
     alfredFiltersDesc: "Нула спам, нула генеричка содржина"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Секој сајт добива оценка од 100 врз основа на 6 сигнали за квалитет"
   },
   directory: {
     kicker: "Директориум",
-    title: "Верифицирани Forge сајтови",
+    title: "Верифицирани FORGE сајтови",
     empty: "Директориумот е засега празен",
     emptyDesc: "Биди прв кој ќе го поднесе својот сајт.",
     loading: "Се вчитува директориумот...",
@@ -6769,11 +6769,11 @@ const mk: ForgeTranslations = {
     descLabel: "Кратко опишување",
     contentLabel: "Главна содржина",
     contentHint: "опционално, помага Alfred да анализира подобро",
-    submitBtn: "Поднеси до NOXEL Forge",
+    submitBtn: "Поднеси до NOXEL FORGE",
     analyzing: "Се анализира..."
   },
   pricing: {
-    kicker: "NOXEL Forge Цени",
+    kicker: "NOXEL FORGE Цени",
     title: "Изгради ја својата",
     titleAccent: "мрежа на авторитет",
     subtitle: "Прикажи го NOXEL значката на твојот сајт и отклучи ексклузивни попусти на секое ниво.",
@@ -6789,7 +6789,7 @@ const mk: ForgeTranslations = {
   },
   badge: {
     kicker: "Прикажи на твојот сајт",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Значки",
     subtitle: "Копирај и залепи која било значка во подножјето на твојот сајт.",
     copy: "Копирај код",
@@ -6799,7 +6799,7 @@ const mk: ForgeTranslations = {
   },
   cta: {
     kicker: "Подготвен да градиш?",
-    title: "Придружи се на NOXEL Forge",
+    title: "Придружи се на NOXEL FORGE",
     subtitle: "Започни да ја градиш својата верифицирана мрежа на бекlinks денес."
   }
 };
@@ -6812,7 +6812,7 @@ const ur: ForgeTranslations = {
     badges: "بیجز"
   },
   hero: {
-    kicker: "NOXEL Forge - بیک لنک ایکسچینج ایکو سسٹم",
+    kicker: "NOXEL FORGE - بیک لنک ایکسچینج ایکو سسٹم",
     title: "اپنی",
     titleAccent: "اتھارٹی",
     subtitle: "Alfred کی طرف سے فلٹر کردہ تصدیق شدہ سائٹس کے ساتھ بیک لنکس کا تبادلہ کریں۔ معیار کی ضمانت، سپیم ناممکن۔ ایک دیں، ایک پائیں۔",
@@ -6850,11 +6850,11 @@ const ur: ForgeTranslations = {
     descLabel: "مختصر تفصیل",
     contentLabel: "مرکزی مواد",
     contentHint: "اختیاری، Alfred کو بہتر تجزیہ کرنے میں مدد کرتا ہے",
-    submitBtn: "NOXEL Forge میں جمع کروائیں",
+    submitBtn: "NOXEL FORGE میں جمع کروائیں",
     analyzing: "تجزیہ ہو رہا ہے..."
   },
   pricing: {
-    kicker: "NOXEL Forge قیمتیں",
+    kicker: "NOXEL FORGE قیمتیں",
     title: "اپنا",
     titleAccent: "اتھارٹی نیٹ ورک",
     subtitle: "اپنی سائٹ پر NOXEL بیج لگائیں اور ہر درجے پر خصوصی چھوٹ حاصل کریں۔",
@@ -6870,7 +6870,7 @@ const ur: ForgeTranslations = {
   },
   badge: {
     kicker: "اپنی سائٹ پر دکھائیں",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "بیجز",
     subtitle: "کوئی بھی بیج اپنی سائٹ کے فوٹر میں کاپی اور پیسٹ کریں۔",
     copy: "کوڈ کاپی کریں",
@@ -6880,7 +6880,7 @@ const ur: ForgeTranslations = {
   },
   cta: {
     kicker: "فورج کرنے کے لیے تیار ہیں؟",
-    title: "NOXEL Forge میں شامل ہوں",
+    title: "NOXEL FORGE میں شامل ہوں",
     subtitle: "آج ہی اپنا تصدیق شدہ بیک لنک نیٹ ورک بنانا شروع کریں۔"
   }
 };
@@ -6893,7 +6893,7 @@ const ku: ForgeTranslations = {
     badges: "نیشانەکان"
   },
   hero: {
-    kicker: "NOXEL Forge - ئیکۆسیستەمی گەڕاندنەوەی بەکلینک",
+    kicker: "NOXEL FORGE - ئیکۆسیستەمی گەڕاندنەوەی بەکلینک",
     title: "دەسەڵاتت",
     titleAccent: "بدرووست بکە",
     subtitle: "بەکلینک پێشکەش بکە بە ماڵپەڕە دروستکراوەکان کە لەلایەن Alfred فلتەر کراون. کوالیتی دڵنیابووە، سپام ناکرێت. یەکێک بدە، یەکێک وەربگرە.",
@@ -6901,7 +6901,7 @@ const ku: ForgeTranslations = {
     ctaDashboard: "داشبۆردەکەم"
   },
   stats: {
-    forgePoints: "خاڵەکانی Forge",
+    forgePoints: "خاڵەکانی FORGE",
     forgePointsDesc: "لە هەر گەڕاندنەوەیەک خاڵ بەدەست بهێنە",
     giveOne: "یەکێک بدە، یەکێک وەربگرە",
     giveOneDesc: "بەکلینکێک دەدەیت، بەکلینکێکی دیکە وەردەگرێت",
@@ -6914,7 +6914,7 @@ const ku: ForgeTranslations = {
   },
   directory: {
     kicker: "دیرەکتۆری",
-    title: "ماڵپەڕە دروستکراوەکانی Forge",
+    title: "ماڵپەڕە دروستکراوەکانی FORGE",
     empty: "دیرەکتۆری ئێستا خاڵییە",
     emptyDesc: "یەکەمین بە کە ماڵپەڕەکەت دەناردەیت.",
     loading: "دیرەکتۆری بارەکەی دەکات...",
@@ -6931,11 +6931,11 @@ const ku: ForgeTranslations = {
     descLabel: "پێناسەی کورت",
     contentLabel: "ناوەڕۆکی سەرەکی",
     contentHint: "ئەرەیی نییە، بەلام Alfred ی یارمەتی دەدات باشتر شیکاری بکات",
-    submitBtn: "بنێرە بۆ NOXEL Forge",
+    submitBtn: "بنێرە بۆ NOXEL FORGE",
     analyzing: "شیکاری دەکرێت..."
   },
   pricing: {
-    kicker: "نرخەکانی NOXEL Forge",
+    kicker: "نرخەکانی NOXEL FORGE",
     title: "تۆڕی",
     titleAccent: "دەسەڵاتەکەت بدرووست بکە",
     subtitle: "نیشانەی NOXEL لە ماڵپەڕەکەت پیشان بدە و داشکاندنی تایبەت لە هەر ئاستێک بکەرەوە.",
@@ -6951,7 +6951,7 @@ const ku: ForgeTranslations = {
   },
   badge: {
     kicker: "لە ماڵپەڕەکەت پیشان بدە",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "نیشانەکان",
     subtitle: "هەر نیشانەیەک کۆپی بکە و لە فووتەری ماڵپەڕەکەت جێگیر بکە.",
     copy: "کۆپی کردنی کۆد",
@@ -6961,7 +6961,7 @@ const ku: ForgeTranslations = {
   },
   cta: {
     kicker: "ئامادەی دروستکردنی؟",
-    title: "بەشداری NOXEL Forge بکە",
+    title: "بەشداری NOXEL FORGE بکە",
     subtitle: "ئەمڕۆ دەست بە دروستکردنی تۆڕی بەکلینکە دروستکراوەکەت بکە."
   }
 };
@@ -6974,7 +6974,7 @@ const ny: ForgeTranslations = {
     badges: "Zizindikiro"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosistemu ya Kusinthana Malinks",
+    kicker: "NOXEL FORGE - Ekosistemu ya Kusinthana Malinks",
     title: "Lembera",
     titleAccent: "ulamuliro wako",
     subtitle: "Sinthana malinks ndi masaiti otsimikiziridwa osazingidwa ndi Alfred. Ubwino wotsimikizika, spam nthawi zonse. Pereka imodzi, peza imodzi.",
@@ -6982,7 +6982,7 @@ const ny: ForgeTranslations = {
     ctaDashboard: "Dashibodi Yanga"
   },
   stats: {
-    forgePoints: "Mapointu a Forge",
+    forgePoints: "Mapointu a FORGE",
     forgePointsDesc: "Peza mapointu pa kusinthana kulikonse",
     giveOne: "Pereka imodzi, peza imodzi",
     giveOneDesc: "Upereka link, umapeza link",
@@ -6995,7 +6995,7 @@ const ny: ForgeTranslations = {
   },
   directory: {
     kicker: "Darekitori",
-    title: "Masaiti a Forge Otsimikiziridwa",
+    title: "Masaiti a FORGE Otsimikiziridwa",
     empty: "Darekitori ndi yopanda kanthu pa tsopano",
     emptyDesc: "Khala woyamba kutumiza saiti yako.",
     loading: "Kutsitsa darekitori...",
@@ -7012,11 +7012,11 @@ const ny: ForgeTranslations = {
     descLabel: "Mfundo yafupi",
     contentLabel: "Zomwe zili mkati",
     contentHint: "osafunikira, imathandiza Alfred kusanthula bwino",
-    submitBtn: "Tumiza ku NOXEL Forge",
+    submitBtn: "Tumiza ku NOXEL FORGE",
     analyzing: "Kukufikira..."
   },
   pricing: {
-    kicker: "Mitengo ya NOXEL Forge",
+    kicker: "Mitengo ya NOXEL FORGE",
     title: "Manga",
     titleAccent: "netiweki yako ya ulamuliro",
     subtitle: "Onetsa chizindikiro cha NOXEL pa saiti yako ndikutsegula diskawunti zapadera pa mlingo uliwonse.",
@@ -7032,7 +7032,7 @@ const ny: ForgeTranslations = {
   },
   badge: {
     kicker: "Onetsa pa saiti yako",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Zizindikiro",
     subtitle: "Kopira ndikumata chizindikiro chilichonse pa folder ya saiti yako.",
     copy: "Kopira snippet",
@@ -7042,7 +7042,7 @@ const ny: ForgeTranslations = {
   },
   cta: {
     kicker: "Wakonzeka kufanja?",
-    title: "Lowani ku NOXEL Forge",
+    title: "Lowani ku NOXEL FORGE",
     subtitle: "Yamba kumanga netiweki yako ya malinks otsimikiziridwa lero."
   }
 };
@@ -7055,7 +7055,7 @@ const hy: ForgeTranslations = {
     badges: "Կրծքանշաններ"
   },
   hero: {
-    kicker: "NOXEL Forge - Հետհղումների փոխանակման էկոհամակարգ",
+    kicker: "NOXEL FORGE - Հետհղումների փոխանակման էկոհամակարգ",
     title: "Կեղեք ձեր",
     titleAccent: "հեղինակությունը",
     subtitle: "Փոխանակեք հետհղումներ Alfred-ի կողմից ստուգված կայքերի հետ։ Որակը երաշխավորված է, սպամն անհնար է։ Տուր մեկ, ստացիր մեկ։",
@@ -7063,7 +7063,7 @@ const hy: ForgeTranslations = {
     ctaDashboard: "Իմ վահանակը"
   },
   stats: {
-    forgePoints: "Forge կետեր",
+    forgePoints: "FORGE կետեր",
     forgePointsDesc: "Վաստակեք կետեր յուրաքանչյուր փոխանակումից",
     giveOne: "Տուր մեկ, ստացիր մեկ",
     giveOneDesc: "Դուք տալիս եք հետհղում, ստանում եք հետ մեկը",
@@ -7076,7 +7076,7 @@ const hy: ForgeTranslations = {
   },
   directory: {
     kicker: "Տեղեկատու",
-    title: "Հաստատված Forge կայքեր",
+    title: "Հաստատված FORGE կայքեր",
     empty: "Տեղեկատուն առայժм դատարկ է",
     emptyDesc: "Եղեք առաջինը, ով կներկայացնի իր կայքը։",
     loading: "Տեղեկատուն բեռնվում է...",
@@ -7093,11 +7093,11 @@ const hy: ForgeTranslations = {
     descLabel: "Կարճ նկարագրություն",
     contentLabel: "Հիմնական բովանդակություն",
     contentHint: "կամընտիր, օգնում է Alfred-ին ավելի լավ վերլուծել",
-    submitBtn: "Ներկայացնել NOXEL Forge-ին",
+    submitBtn: "Ներկայացնել NOXEL FORGE-ին",
     analyzing: "Վերլուծվում է..."
   },
   pricing: {
-    kicker: "NOXEL Forge գնագոյացում",
+    kicker: "NOXEL FORGE գնագոյացում",
     title: "Կառուցեք ձեր",
     titleAccent: "հեղինակության ցանցը",
     subtitle: "Ցուցադրեք NOXEL կրծքանշանը ձեր կայքում և բացեք բացառիկ զեղչեր յուրաքանչյուր մակարդակում։",
@@ -7113,7 +7113,7 @@ const hy: ForgeTranslations = {
   },
   badge: {
     kicker: "Ցուցադրեք ձեր կայքում",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Կրծքանշաններ",
     subtitle: "Պատճենեք և տեղադրեք ցանկացած կրծքանշան ձեր կայքի ստորոտում։",
     copy: "Պատճենել հատվածը",
@@ -7123,7 +7123,7 @@ const hy: ForgeTranslations = {
   },
   cta: {
     kicker: "Պատրա՞ստ եք դարբնել։",
-    title: "Միացեք NOXEL Forge-ին",
+    title: "Միացեք NOXEL FORGE-ին",
     subtitle: "Սկսեք կառուցել ձեր հաստատված հետհղումների ցանցը այսօր։"
   }
 };
@@ -7136,7 +7136,7 @@ const fi: ForgeTranslations = {
     badges: "Merkit"
   },
   hero: {
-    kicker: "NOXEL Forge - Takalinkkien vaihtoekosysteemi",
+    kicker: "NOXEL FORGE - Takalinkkien vaihtoekosysteemi",
     title: "Rakenna",
     titleAccent: "auktoriteettisi",
     subtitle: "Vaihda takalinkkejä Alfреdin suodattamien vahvistettujen sivustojen kanssa. Laatu taattu, roskaposti mahdotonta. Anna yksi, saa yksi.",
@@ -7144,7 +7144,7 @@ const fi: ForgeTranslations = {
     ctaDashboard: "Oma hallintapaneeli"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Ansaitse pisteitä jokaisesta vaihdosta",
     giveOne: "Anna yksi, saa yksi",
     giveOneDesc: "Annat takalinkin, saat takalinkin takaisin",
@@ -7157,7 +7157,7 @@ const fi: ForgeTranslations = {
   },
   directory: {
     kicker: "Hakemisto",
-    title: "Vahvistetut Forge-sivustot",
+    title: "Vahvistetut FORGE-sivustot",
     empty: "Hakemisto on toistaiseksi tyhjä",
     emptyDesc: "Ole ensimmäinen, joka lähettää sivustosi.",
     loading: "Ladataan hakemistoa...",
@@ -7178,7 +7178,7 @@ const fi: ForgeTranslations = {
     analyzing: "Analysoidaan..."
   },
   pricing: {
-    kicker: "NOXEL Forge hinnoittelu",
+    kicker: "NOXEL FORGE hinnoittelu",
     title: "Rakenna oma",
     titleAccent: "auktoriteettiverkostosi",
     subtitle: "Näytä NOXEL-merkki sivustollasi ja avaa eksklusiiviset alennukset jokaisella tasolla.",
@@ -7194,7 +7194,7 @@ const fi: ForgeTranslations = {
   },
   badge: {
     kicker: "Näytä sivustollasi",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Merkit",
     subtitle: "Kopioi ja liitä mikä tahansa merkki sivustosi alatunnisteeseen.",
     copy: "Kopioi koodi",
@@ -7217,7 +7217,7 @@ const ch: ForgeTranslations = {
     badges: "Insignia"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosistema Tinuka' Backlink",
+    kicker: "NOXEL FORGE - Ekosistema Tinuka' Backlink",
     title: "Fatma' i",
     titleAccent: "aturidat-mu",
     subtitle: "Tulaika backlinks yan mañe'lu sitiyu ni ma'ma'ok ni Alfred. Kalidat garantisao, spam imposible. Na' un, na'i un.",
@@ -7225,7 +7225,7 @@ const ch: ForgeTranslations = {
     ctaDashboard: "Tableru-hu"
   },
   stats: {
-    forgePoints: "Puntos Forge",
+    forgePoints: "Puntos FORGE",
     forgePointsDesc: "Fahan puntos gi kada tulaika",
     giveOne: "Na' un, na'i un",
     giveOneDesc: "Un na' backlink, un na'i unu na backlink trabia",
@@ -7233,12 +7233,12 @@ const ch: ForgeTranslations = {
     alfredFiltersDesc: "Ånñai spam,ånñai kontenidu henerat"
   },
   trust: {
-    kicker: "Puntuasion Konfiansa Forge",
+    kicker: "Puntuasion Konfiansa FORGE",
     subtitle: "Kada sitiyu un-na'i puntuasion ginen 100 basao gi 6 na señat kalidat"
   },
   directory: {
     kicker: "Direktorio",
-    title: "Mañe'lu Sitiyu Forge ni Ma'ma'ok",
+    title: "Mañe'lu Sitiyu FORGE ni Ma'ma'ok",
     empty: "Basia i direktorio på'go",
     emptyDesc: "Sigi ya un tuge' i sitiyu-mu anites i todu.",
     loading: "Kargando direktorio...",
@@ -7255,11 +7255,11 @@ const ch: ForgeTranslations = {
     descLabel: "Discripsiñon Kadada",
     contentLabel: "Kontenidu Prinsipal",
     contentHint: "opsional, ayuda Alfred analisa mas maolek",
-    submitBtn: "Na'tuge' para NOXEL Forge",
+    submitBtn: "Na'tuge' para NOXEL FORGE",
     analyzing: "Analisando..."
   },
   pricing: {
-    kicker: "Presiu NOXEL Forge",
+    kicker: "Presiu NOXEL FORGE",
     title: "Fatma' i",
     titleAccent: "reti aturidat-mu",
     subtitle: "Na'lalå'la' i insignia NOXEL gi sitiyu-mu ya un abri diskuentos eksklusibu gi kada tiet.",
@@ -7275,7 +7275,7 @@ const ch: ForgeTranslations = {
   },
   badge: {
     kicker: "Na'lalå'la' gi sitiyu-mu",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Insignia",
     subtitle: "Koppiha ya un pega kuatkiera insignia gi footer i sitiyu-mu.",
     copy: "Koppiha snippet",
@@ -7285,7 +7285,7 @@ const ch: ForgeTranslations = {
   },
   cta: {
     kicker: "Listo para forha?",
-    title: "Fatchu NOXEL Forge",
+    title: "Fatchu NOXEL FORGE",
     subtitle: "Tutuhon fatma' i reti backlink ma'ma'ok-mu på'go."
   }
 };
@@ -7298,7 +7298,7 @@ const sk: ForgeTranslations = {
     badges: "Odznaky"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosystém výmeny spätných odkazov",
+    kicker: "NOXEL FORGE - Ekosystém výmeny spätných odkazov",
     title: "Vybudujte svoju",
     titleAccent: "autoritu",
     subtitle: "Vymieňajte spätné odkazy s overenými stránkami filtrovanými cez Alfred. Kvalita zaručená, spam nemožný. Daj jeden, dostaneš jeden.",
@@ -7306,7 +7306,7 @@ const sk: ForgeTranslations = {
     ctaDashboard: "Môj prehľad"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Získavajte body za každú výmenu",
     giveOne: "Daj jeden, dostaneš jeden",
     giveOneDesc: "Dáte spätný odkaz, dostanete jeden späť",
@@ -7314,12 +7314,12 @@ const sk: ForgeTranslations = {
     alfredFiltersDesc: "Nula spamu, nula generického obsahu"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Každá stránka dostane skóre zo 100 bodov na základe 6 signálov kvality"
   },
   directory: {
     kicker: "Adresár",
-    title: "Overené Forge stránky",
+    title: "Overené FORGE stránky",
     empty: "Adresár je zatiaľ prázdny",
     emptyDesc: "Buďte prvý, kto odošle svoju stránku.",
     loading: "Načítavam adresár...",
@@ -7336,11 +7336,11 @@ const sk: ForgeTranslations = {
     descLabel: "Krátky popis",
     contentLabel: "Hlavný obsah",
     contentHint: "voliteľné, pomáha Alfredovi lepšie analyzovať",
-    submitBtn: "Odoslať do NOXEL Forge",
+    submitBtn: "Odoslať do NOXEL FORGE",
     analyzing: "Analyzujem..."
   },
   pricing: {
-    kicker: "Cenník NOXEL Forge",
+    kicker: "Cenník NOXEL FORGE",
     title: "Budujte svoju",
     titleAccent: "sieť autority",
     subtitle: "Zobrazte odznak NOXEL na svojej stránke a odomknite exkluzívne zľavy na každej úrovni.",
@@ -7356,7 +7356,7 @@ const sk: ForgeTranslations = {
   },
   badge: {
     kicker: "Zobrazte na svojej stránke",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Odznaky",
     subtitle: "Skopírujte a vložte ľubovoľný odznak do päty svojej stránky.",
     copy: "Kopírovať kód",
@@ -7366,7 +7366,7 @@ const sk: ForgeTranslations = {
   },
   cta: {
     kicker: "Pripravení kovať?",
-    title: "Pridajte sa k NOXEL Forge",
+    title: "Pridajte sa k NOXEL FORGE",
     subtitle: "Začnite budovať svoju overenú sieť spätných odkazov ešte dnes."
   }
 };
@@ -7379,7 +7379,7 @@ const uz: ForgeTranslations = {
     badges: "Nishonlar"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink Almashinuv Ekotizimi",
+    kicker: "NOXEL FORGE - Backlink Almashinuv Ekotizimi",
     title: "O'z",
     titleAccent: "obro'ingizni",
     subtitle: "Alfred tomonidan filtrlangan tasdiqlangan saytlar bilan backlinklar almashing. Sifat kafolatlangan, spam imkonsiz. Birini bering, birini oling.",
@@ -7387,7 +7387,7 @@ const uz: ForgeTranslations = {
     ctaDashboard: "Mening boshqaruv panelim"
   },
   stats: {
-    forgePoints: "Forge Ballari",
+    forgePoints: "FORGE Ballari",
     forgePointsDesc: "Har bir almashinuvda ball to'plang",
     giveOne: "Birini bering, birini oling",
     giveOneDesc: "Siz backlink berasiz, o'zingiz ham bitta olasiz",
@@ -7395,12 +7395,12 @@ const uz: ForgeTranslations = {
     alfredFiltersDesc: "Nol spam, nol umumiy kontent"
   },
   trust: {
-    kicker: "Ishonch Ballari Forge",
+    kicker: "Ishonch Ballari FORGE",
     subtitle: "Har bir sayt 6 ta sifat ko'rsatkichi asosida 100 ballik tizimda baholanadi"
   },
   directory: {
     kicker: "Katalog",
-    title: "Tasdiqlangan Forge Saytlari",
+    title: "Tasdiqlangan FORGE Saytlari",
     empty: "Katalog hozircha bo'sh",
     emptyDesc: "Saytingizni birinchi bo'lib yuboring.",
     loading: "Katalog yuklanmoqda...",
@@ -7417,11 +7417,11 @@ const uz: ForgeTranslations = {
     descLabel: "Qisqa tavsif",
     contentLabel: "Asosiy kontent",
     contentHint: "ixtiyoriy, Alfredga yaxshiroq tahlil qilishda yordam beradi",
-    submitBtn: "NOXEL Forge ga yuborish",
+    submitBtn: "NOXEL FORGE ga yuborish",
     analyzing: "Tahlil qilinmoqda..."
   },
   pricing: {
-    kicker: "NOXEL Forge Narxlari",
+    kicker: "NOXEL FORGE Narxlari",
     title: "O'z",
     titleAccent: "obro' tarmog'ingizni",
     subtitle: "Saytingizda NOXEL nishonini ko'rsating va har bir tarifda eksklyuziv chegirmalarni oching.",
@@ -7437,7 +7437,7 @@ const uz: ForgeTranslations = {
   },
   badge: {
     kicker: "Saytingizda ko'rsating",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Nishonlari",
     subtitle: "Istalgan nishon kodini saytingizning pastki qismiga nusxa ko'chiring va joylashtiring.",
     copy: "Kodni nusxalash",
@@ -7447,7 +7447,7 @@ const uz: ForgeTranslations = {
   },
   cta: {
     kicker: "Boshlashga tayyormisiz?",
-    title: "NOXEL Forge ga qo'shiling",
+    title: "NOXEL FORGE ga qo'shiling",
     subtitle: "Bugun tasdiqlangan backlink tarmog'ingizni qurishni boshlang."
   }
 };
@@ -7460,7 +7460,7 @@ const oc: ForgeTranslations = {
     badges: "Insignas"
   },
   hero: {
-    kicker: "NOXEL Forge - Eicosistèma d'escambi de backlinks",
+    kicker: "NOXEL FORGE - Eicosistèma d'escambi de backlinks",
     title: "Forgatz vòstra",
     titleAccent: "autoritat",
     subtitle: "Escambiètz backlinks amb sites verificats filtrats per Alfred. Qualitat garantida, spam impossible. Donatz un, recebètz un.",
@@ -7468,7 +7468,7 @@ const oc: ForgeTranslations = {
     ctaDashboard: "Mon taulièr de bòrd"
   },
   stats: {
-    forgePoints: "Ponts de Forge",
+    forgePoints: "Ponts de FORGE",
     forgePointsDesc: "Ganhar ponts a cada escambi",
     giveOne: "Donatz un, recebètz un",
     giveOneDesc: "Donatz un backlink, recebètz un en retorn",
@@ -7476,12 +7476,12 @@ const oc: ForgeTranslations = {
     alfredFiltersDesc: "Zero spam, zero contengut generic"
   },
   trust: {
-    kicker: "Escòr de Confiança Forge",
+    kicker: "Escòr de Confiança FORGE",
     subtitle: "Cada site recep un escòr sus 100 basat sus 6 sinhals de qualitat"
   },
   directory: {
     kicker: "Annuari",
-    title: "Sites Forge Verificats",
+    title: "Sites FORGE Verificats",
     empty: "L'annuari es per ara vuèg",
     emptyDesc: "Sètz lo primièr a soumetre vòstre site.",
     loading: "Cargament de l'annuari...",
@@ -7498,11 +7498,11 @@ const oc: ForgeTranslations = {
     descLabel: "Descripcion curta",
     contentLabel: "Contengut principal",
     contentHint: "facultatiu, ajuda Alfred a analysar melhor",
-    submitBtn: "Soumetre a NOXEL Forge",
+    submitBtn: "Soumetre a NOXEL FORGE",
     analyzing: "Analisi en cors..."
   },
   pricing: {
-    kicker: "Tarifs de NOXEL Forge",
+    kicker: "Tarifs de NOXEL FORGE",
     title: "Bastissètz vòstre",
     titleAccent: "ret d'autoritat",
     subtitle: "Affichat l'insigana NOXEL sus vòstre site e desverrolhatz remesas exclusivas sus cada nívèl.",
@@ -7518,7 +7518,7 @@ const oc: ForgeTranslations = {
   },
   badge: {
     kicker: "Affichat sus vòstre site",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Insignas",
     subtitle: "Copiatz e colatz quina insigana que siá al pèd de pagina de vòstre site.",
     copy: "Copiar l'extrait",
@@ -7528,7 +7528,7 @@ const oc: ForgeTranslations = {
   },
   cta: {
     kicker: "Prest a forjar?",
-    title: "Rejonh NOXEL Forge",
+    title: "Rejonh NOXEL FORGE",
     subtitle: "Començatz a bastir vòstre ret de backlinks verificats uèi."
   }
 };
@@ -7541,7 +7541,7 @@ const id: ForgeTranslations = {
     badges: "Lencana"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosistem Pertukaran Backlink",
+    kicker: "NOXEL FORGE - Ekosistem Pertukaran Backlink",
     title: "Tempa",
     titleAccent: "otoritasmu",
     subtitle: "Tukar backlink dengan situs terverifikasi yang disaring oleh Alfred. Kualitas terjamin, spam tidak mungkin terjadi. Beri satu, dapatkan satu.",
@@ -7549,7 +7549,7 @@ const id: ForgeTranslations = {
     ctaDashboard: "Dasbor Saya"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Dapatkan poin di setiap pertukaran",
     giveOne: "Beri satu, dapatkan satu",
     giveOneDesc: "Kamu memberi backlink, kamu mendapatkan kembali satu",
@@ -7557,12 +7557,12 @@ const id: ForgeTranslations = {
     alfredFiltersDesc: "Nol spam, nol konten generik"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Setiap situs mendapatkan skor dari 100 berdasarkan 6 sinyal kualitas"
   },
   directory: {
     kicker: "Direktori",
-    title: "Situs Forge Terverifikasi",
+    title: "Situs FORGE Terverifikasi",
     empty: "Direktori masih kosong untuk saat ini",
     emptyDesc: "Jadilah yang pertama mengirimkan situs Anda.",
     loading: "Memuat direktori...",
@@ -7579,11 +7579,11 @@ const id: ForgeTranslations = {
     descLabel: "Deskripsi singkat",
     contentLabel: "Konten utama",
     contentHint: "opsional, membantu Alfred menganalisis lebih baik",
-    submitBtn: "Kirim ke NOXEL Forge",
+    submitBtn: "Kirim ke NOXEL FORGE",
     analyzing: "Menganalisis..."
   },
   pricing: {
-    kicker: "Harga NOXEL Forge",
+    kicker: "Harga NOXEL FORGE",
     title: "Bangun",
     titleAccent: "jaringan otoritasmu",
     subtitle: "Tampilkan lencana NOXEL di situs Anda dan buka diskon eksklusif untuk setiap paket.",
@@ -7599,7 +7599,7 @@ const id: ForgeTranslations = {
   },
   badge: {
     kicker: "Tampilkan di situs Anda",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Lencana",
     subtitle: "Salin dan tempel lencana apa pun di footer situs Anda.",
     copy: "Salin kode",
@@ -7609,7 +7609,7 @@ const id: ForgeTranslations = {
   },
   cta: {
     kicker: "Siap untuk menempa?",
-    title: "Bergabung dengan NOXEL Forge",
+    title: "Bergabung dengan NOXEL FORGE",
     subtitle: "Mulai bangun jaringan backlink terverifikasi Anda hari ini."
   }
 };
@@ -7622,7 +7622,7 @@ const mn: ForgeTranslations = {
     badges: "Тэмдэгүүд"
   },
   hero: {
-    kicker: "NOXEL Forge - Буцах холбоос солилцооны экосистем",
+    kicker: "NOXEL FORGE - Буцах холбоос солилцооны экосистем",
     title: "Өөрийн",
     titleAccent: "эрх мэдлээ",
     subtitle: "Alfred-ийн шүүлтүүрээр баталгаажсан сайтуудтай буцах холбоос солил. Чанар баталгаатай, спам боломжгүй. Нэг өг, нэг ав.",
@@ -7630,7 +7630,7 @@ const mn: ForgeTranslations = {
     ctaDashboard: "Миний хяналтын самбар"
   },
   stats: {
-    forgePoints: "Forge оноо",
+    forgePoints: "FORGE оноо",
     forgePointsDesc: "Солилцол бүрт оноо цуглуул",
     giveOne: "Нэг өг, нэг ав",
     giveOneDesc: "Та буцах холбоос өгвөл нэгийг буцааж авна",
@@ -7638,12 +7638,12 @@ const mn: ForgeTranslations = {
     alfredFiltersDesc: "Спам тэг, ерөнхий контент тэг"
   },
   trust: {
-    kicker: "Итгэлцлийн оноо Forge",
+    kicker: "Итгэлцлийн оноо FORGE",
     subtitle: "Сайт бүр 6 чанарын үзүүлэлт дээр үндэслэн 100-аас оноо авдаг"
   },
   directory: {
     kicker: "Лавлах",
-    title: "Баталгаажсан Forge сайтууд",
+    title: "Баталгаажсан FORGE сайтууд",
     empty: "Лавлах одоохондоо хоосон байна",
     emptyDesc: "Сайтаа хамгийн түрүүнд илгээгч болоорой.",
     loading: "Лавлах ачаалж байна...",
@@ -7660,11 +7660,11 @@ const mn: ForgeTranslations = {
     descLabel: "Товч тайлбар",
     contentLabel: "Үндсэн контент",
     contentHint: "заавал биш, Alfred-д илүү сайн шинжлэхэд тусалдаг",
-    submitBtn: "NOXEL Forge-д илгээх",
+    submitBtn: "NOXEL FORGE-д илгээх",
     analyzing: "Шинжилж байна..."
   },
   pricing: {
-    kicker: "NOXEL Forge үнэ",
+    kicker: "NOXEL FORGE үнэ",
     title: "Өөрийн",
     titleAccent: "эрх мэдлийн сүлжээгээ",
     subtitle: "Сайтдаа NOXEL тэмдэг харуулж, бүх түвшинд онцгой хөнгөлөлт авна уу.",
@@ -7680,7 +7680,7 @@ const mn: ForgeTranslations = {
   },
   badge: {
     kicker: "Сайтдаа харуул",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Тэмдгүүд",
     subtitle: "Сайтынхаа footer-т дурын тэмдгийг хуулж буулгана уу.",
     copy: "Кодыг хуулах",
@@ -7689,8 +7689,8 @@ const mn: ForgeTranslations = {
     infoDesc: "Аль нэг тэмдгийг сайтынхаа бүх хуудсанд footer-т байрлуул. Alfred илгээлт бүрт таны footer-ийг сканнердана. Мөнгөн 10%, Алтан 15%, Платин 20%, Алмааз 25%."
   },
   cta: {
-    kicker: "Forge хийхэд бэлэн үү?",
-    title: "NOXEL Forge-д нэгдэх",
+    kicker: "FORGE хийхэд бэлэн үү?",
+    title: "NOXEL FORGE-д нэгдэх",
     subtitle: "Өнөөдөр баталгаажсан буцах холбоосны сүлжээгээ бүтээж эхлээрэй."
   }
 };
@@ -7703,7 +7703,7 @@ const fj: ForgeTranslations = {
     badges: "Mata ni Cakacaka"
   },
   hero: {
-    kicker: "NOXEL Forge - Backlink Exchange Ecosystem",
+    kicker: "NOXEL FORGE - Backlink Exchange Ecosystem",
     title: "Vakatorocaketaka na nomu",
     titleAccent: "mana",
     subtitle: "Veitauri backlink kei na veivakatorocaketaki filtered mai Alfred. Kalougata cecere, spam e sega ni rawa. Solia e dua, rawata e dua.",
@@ -7711,7 +7711,7 @@ const fj: ForgeTranslations = {
     ctaDashboard: "Na nomu Dasibodi"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Rawata na points ena veivolitaki",
     giveOne: "Solia e dua, rawata e dua",
     giveOneDesc: "O solia e dua na backlink, o rawata tale e dua",
@@ -7719,12 +7719,12 @@ const fj: ForgeTranslations = {
     alfredFiltersDesc: "Sega ni spam, sega ni kenacova na inaki"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "Ena saiti ivalivaliti e rawata e dua na isau mai 100 e vakatakila mai na 6 na isiga ni kalougata"
   },
   directory: {
     kicker: "Lisi",
-    title: "Na Saiti Forge Vakatorocaki",
+    title: "Na Saiti FORGE Vakatorocaki",
     empty: "Na lisi e cava tiko nikua",
     emptyDesc: "Iko na matai ira ena solomani na nomu saiti.",
     loading: "Toso tiko na lisi...",
@@ -7741,11 +7741,11 @@ const fj: ForgeTranslations = {
     descLabel: "Isausaumi lailai",
     contentLabel: "Kenacova na inaki",
     contentHint: "sega ni gadrevi, e vukei Alfred me vakacavacavataka vinaka cake",
-    submitBtn: "Solomani ki NOXEL Forge",
+    submitBtn: "Solomani ki NOXEL FORGE",
     analyzing: "Vakacavacavataka..."
   },
   pricing: {
-    kicker: "NOXEL Forge Isau",
+    kicker: "NOXEL FORGE Isau",
     title: "Tara na nomu",
     titleAccent: "network ni mana",
     subtitle: "Vakacaqe na mata ni NOXEL ena nomu saiti ka dolava na isau vakavinaka ena tier kece.",
@@ -7761,7 +7761,7 @@ const fj: ForgeTranslations = {
   },
   badge: {
     kicker: "Vakacaqe ena nomu saiti",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Mata ni Cakacaka",
     subtitle: "Kopi ka peisti e dua na mata ena koto ni nomu saiti.",
     copy: "Kopi na snippet",
@@ -7771,7 +7771,7 @@ const fj: ForgeTranslations = {
   },
   cta: {
     kicker: "Dua na gauna me tara?",
-    title: "Vakauqeti NOXEL Forge",
+    title: "Vakauqeti NOXEL FORGE",
     subtitle: "Vakatikina tiko na tara ni nomu network backlink vakatorocaki nikua."
   }
 };
@@ -7784,7 +7784,7 @@ const ky: ForgeTranslations = {
     badges: "Белгилер"
   },
   hero: {
-    kicker: "NOXEL Forge - Шилтеме алмашуу экосистемасы",
+    kicker: "NOXEL FORGE - Шилтеме алмашуу экосистемасы",
     title: "Өзүңүздүн",
     titleAccent: "авторитетиңизди",
     subtitle: "Alfred тарабынан чыпкаланган текшерилген сайттар менен шилтемелер алмашыңыз. Сапат кепилденген, спам мүмкүн эмес. Бирөөнү бер, бирөөнү ал.",
@@ -7792,7 +7792,7 @@ const ky: ForgeTranslations = {
     ctaDashboard: "Менин башкаруу панелим"
   },
   stats: {
-    forgePoints: "Forge Упайлары",
+    forgePoints: "FORGE Упайлары",
     forgePointsDesc: "Ар бир алмашуудан упай казаныңыз",
     giveOne: "Бирөөнү бер, бирөөнү ал",
     giveOneDesc: "Сиз шилтеме бересиз, шилтеме аласыз",
@@ -7805,7 +7805,7 @@ const ky: ForgeTranslations = {
   },
   directory: {
     kicker: "Каталог",
-    title: "Текшерилген Forge Сайттары",
+    title: "Текшерилген FORGE Сайттары",
     empty: "Каталог азырынча бош",
     emptyDesc: "Сайтыңызды биринчи болуп жөнөтүңүз.",
     loading: "Каталог жүктөлүүдө...",
@@ -7822,11 +7822,11 @@ const ky: ForgeTranslations = {
     descLabel: "Кыскача сүрөттөмө",
     contentLabel: "Негизги мазмун",
     contentHint: "милдеттүү эмес, Alfred үчүн талдоону жакшыртат",
-    submitBtn: "NOXEL Forge жөнөтүү",
+    submitBtn: "NOXEL FORGE жөнөтүү",
     analyzing: "Талдоо жүрүүдө..."
   },
   pricing: {
-    kicker: "NOXEL Forge Баалары",
+    kicker: "NOXEL FORGE Баалары",
     title: "Өзүңүздүн",
     titleAccent: "авторитет тармагыңызды",
     subtitle: "Сайтыңызда NOXEL белгисин көрсөтүп, ар бир деңгээлде өзгөчө арзандатууларды ачыңыз.",
@@ -7842,7 +7842,7 @@ const ky: ForgeTranslations = {
   },
   badge: {
     kicker: "Сайтыңызда көрсөтүңүз",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Белгилери",
     subtitle: "Каалаган белгини сайтыңыздын футерине көчүрүп чаптаңыз.",
     copy: "Кодду көчүрүү",
@@ -7852,7 +7852,7 @@ const ky: ForgeTranslations = {
   },
   cta: {
     kicker: "Баштоого даярсызбы?",
-    title: "NOXEL Forge кошулуңуз",
+    title: "NOXEL FORGE кошулуңуз",
     subtitle: "Бүгүн текшерилген шилтеме тармагыңызды куруп баштаңыз."
   }
 };
@@ -7865,7 +7865,7 @@ const tg: ForgeTranslations = {
     badges: "Нишонҳо"
   },
   hero: {
-    kicker: "NOXEL Forge - Экосистемаи мубодилаи беклинкҳо",
+    kicker: "NOXEL FORGE - Экосистемаи мубодилаи беклинкҳо",
     title: "Эътибори худро",
     titleAccent: "устувор созед",
     subtitle: "Беклинкҳоро бо сайтҳои тасдиқшудае, ки Alfred филтр кардааст, мубодила кунед. Сифат кафолатдор аст, спам имконнопазир аст. Як медиҳед, як мегиред.",
@@ -7873,7 +7873,7 @@ const tg: ForgeTranslations = {
     ctaDashboard: "Панели ман"
   },
   stats: {
-    forgePoints: "Холҳои Forge",
+    forgePoints: "Холҳои FORGE",
     forgePointsDesc: "Дар ҳар мубодила хол ба даст оред",
     giveOne: "Як медиҳед, як мегиред",
     giveOneDesc: "Шумо як беклинк медиҳед, як беклинк мегиред",
@@ -7881,12 +7881,12 @@ const tg: ForgeTranslations = {
     alfredFiltersDesc: "Сифр спам, сифр мундариҷаи умумӣ"
   },
   trust: {
-    kicker: "Холи эътимод Forge",
+    kicker: "Холи эътимод FORGE",
     subtitle: "Ҳар сайт дар асоси 6 нишонаи сифатӣ аз 100 хол мегирад"
   },
   directory: {
     kicker: "Феҳрист",
-    title: "Сайтҳои тасдиқшудаи Forge",
+    title: "Сайтҳои тасдиқшудаи FORGE",
     empty: "Феҳрист ҳозир холӣ аст",
     emptyDesc: "Аввалин касе бошед, ки сайти худро ирсол мекунад.",
     loading: "Феҳрист бор карда мешавад...",
@@ -7903,11 +7903,11 @@ const tg: ForgeTranslations = {
     descLabel: "Тавсифи кӯтоҳ",
     contentLabel: "Мундариҷаи асосӣ",
     contentHint: "ихтиёрӣ, ба Alfred кӯмак мекунад беҳтар таҳлил кунад",
-    submitBtn: "Ба NOXEL Forge ирсол кунед",
+    submitBtn: "Ба NOXEL FORGE ирсол кунед",
     analyzing: "Таҳлил карда мешавад..."
   },
   pricing: {
-    kicker: "Нархгузории NOXEL Forge",
+    kicker: "Нархгузории NOXEL FORGE",
     title: "Шабакаи",
     titleAccent: "эътибори худро бисозед",
     subtitle: "Нишони NOXEL-ро дар сайти худ намоиш диҳед ва дар ҳар сатҳ тахфифҳои эксклюзивӣ ба даст оред.",
@@ -7923,7 +7923,7 @@ const tg: ForgeTranslations = {
   },
   badge: {
     kicker: "Дар сайти худ намоиш диҳед",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Нишонҳо",
     subtitle: "Ҳар нишонеро нусхабардорӣ карда дар поёни сайти худ гузоред.",
     copy: "Қисматро нусхабардорӣ кунед",
@@ -7933,7 +7933,7 @@ const tg: ForgeTranslations = {
   },
   cta: {
     kicker: "Омода ба оғоз ҳастед?",
-    title: "Ба NOXEL Forge шомил шавед",
+    title: "Ба NOXEL FORGE шомил шавед",
     subtitle: "Имрӯз сохтани шабакаи беклинкҳои тасдиқшудаи худро оғоз кунед."
   }
 };
@@ -7946,7 +7946,7 @@ const ms: ForgeTranslations = {
     badges: "Lencana"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosistem Pertukaran Pautan Balik",
+    kicker: "NOXEL FORGE - Ekosistem Pertukaran Pautan Balik",
     title: "Tempa",
     titleAccent: "autoriti",
     subtitle: "Tukar pautan balik dengan laman yang disahkan dan ditapis oleh Alfred. Kualiti terjamin, spam mustahil. Beri satu, dapat satu.",
@@ -7954,7 +7954,7 @@ const ms: ForgeTranslations = {
     ctaDashboard: "Papan Pemuka Saya"
   },
   stats: {
-    forgePoints: "Mata Forge",
+    forgePoints: "Mata FORGE",
     forgePointsDesc: "Kumpul mata pada setiap pertukaran",
     giveOne: "Beri satu, dapat satu",
     giveOneDesc: "Anda beri pautan balik, anda dapat satu balik",
@@ -7962,12 +7962,12 @@ const ms: ForgeTranslations = {
     alfredFiltersDesc: "Sifar spam, sifar kandungan generik"
   },
   trust: {
-    kicker: "Skor Kepercayaan Forge",
+    kicker: "Skor Kepercayaan FORGE",
     subtitle: "Setiap laman menerima skor daripada 100 berdasarkan 6 isyarat kualiti"
   },
   directory: {
     kicker: "Direktori",
-    title: "Laman Forge Yang Disahkan",
+    title: "Laman FORGE Yang Disahkan",
     empty: "Direktori masih kosong buat masa ini",
     emptyDesc: "Jadilah yang pertama menghantar laman anda.",
     loading: "Memuatkan direktori...",
@@ -7984,11 +7984,11 @@ const ms: ForgeTranslations = {
     descLabel: "Penerangan ringkas",
     contentLabel: "Kandungan utama",
     contentHint: "pilihan, membantu Alfred menganalisis dengan lebih baik",
-    submitBtn: "Hantar ke NOXEL Forge",
+    submitBtn: "Hantar ke NOXEL FORGE",
     analyzing: "Menganalisis..."
   },
   pricing: {
-    kicker: "Harga NOXEL Forge",
+    kicker: "Harga NOXEL FORGE",
     title: "Bina",
     titleAccent: "rangkaian autoriti anda",
     subtitle: "Paparkan lencana NOXEL di laman anda dan buka kunci diskaun eksklusif pada setiap peringkat.",
@@ -8004,7 +8004,7 @@ const ms: ForgeTranslations = {
   },
   badge: {
     kicker: "Papar di laman anda",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Lencana",
     subtitle: "Salin dan tampal mana-mana lencana di footer laman anda.",
     copy: "Salin kod",
@@ -8014,7 +8014,7 @@ const ms: ForgeTranslations = {
   },
   cta: {
     kicker: "Bersedia untuk bertempa?",
-    title: "Sertai NOXEL Forge",
+    title: "Sertai NOXEL FORGE",
     subtitle: "Mula membina rangkaian pautan balik yang disahkan anda hari ini."
   }
 };
@@ -8027,7 +8027,7 @@ const ve: ForgeTranslations = {
     badges: "Zwitanda"
   },
   hero: {
-    kicker: "NOXEL Forge - Ekosisitema ya Kubvhangana kwa Backlink",
+    kicker: "NOXEL FORGE - Ekosisitema ya Kubvhangana kwa Backlink",
     title: "Bumba",
     titleAccent: "maanda",
     subtitle: "Bvhangana na zwivhanda zwo khwinifhadzwaho nga Alfred. Khwine yo tikedza, spamu a yo koni. Ipa ṱhanu, wana ṱhanu.",
@@ -8035,7 +8035,7 @@ const ve: ForgeTranslations = {
     ctaDashboard: "Dashibodi yanga"
   },
   stats: {
-    forgePoints: "Poḓo dza Forge",
+    forgePoints: "Poḓo dza FORGE",
     forgePointsDesc: "Wana poḓo kha kubvhangana nga kunwe na kunwe",
     giveOne: "Ipa ṱhanu, wana ṱhanu",
     giveOneDesc: "U ipa backlink, u wana yone fhedzi",
@@ -8048,7 +8048,7 @@ const ve: ForgeTranslations = {
   },
   directory: {
     kicker: "Rejisite",
-    title: "Zwivhanda zwa Forge Zwo Khwinifhadzwaho",
+    title: "Zwivhanda zwa FORGE Zwo Khwinifhadzwaho",
     empty: "Rejisite a i na nḓivho zwino",
     emptyDesc: "Vha wo ṱangana u tumiša saiti yavho.",
     loading: "Hu khou lodwa rejisite...",
@@ -8065,11 +8065,11 @@ const ve: ForgeTranslations = {
     descLabel: "Ṱalusedzo pfufhi",
     contentLabel: "Zwine zwa vha tshikolo",
     contentHint: "si ya lazima, zwi thusa Alfred u ṱalutshedzea zwavhuḓi",
-    submitBtn: "Tumiša kha NOXEL Forge",
+    submitBtn: "Tumiša kha NOXEL FORGE",
     analyzing: "Hu khou sedzuluswa..."
   },
   pricing: {
-    kicker: "Mitengo ya NOXEL Forge",
+    kicker: "Mitengo ya NOXEL FORGE",
     title: "Vaka",
     titleAccent: "netweke ya maanda",
     subtitle: "Shumisa tshitanda tsha NOXEL kha saiti yavho u pfuke tsireledzo dzo khetheaho kha nyimele nngwe na nngwe.",
@@ -8085,7 +8085,7 @@ const ve: ForgeTranslations = {
   },
   badge: {
     kicker: "Shumisa kha saiti yavho",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Zwitanda",
     subtitle: "Kopa u bvela u isa tshitanda tshine na tshine kha tsinde ya saiti yavho.",
     copy: "Kopa snipit",
@@ -8095,7 +8095,7 @@ const ve: ForgeTranslations = {
   },
   cta: {
     kicker: "Vho lugela u bumba?",
-    title: "Dzhena NOXEL Forge",
+    title: "Dzhena NOXEL FORGE",
     subtitle: "Thoma u vaka netweke yavho ya backlink yo khwinifhadzwaho namusi."
   }
 };
@@ -8108,7 +8108,7 @@ const la: ForgeTranslations = {
     badges: "Insignia"
   },
   hero: {
-    kicker: "NOXEL Forge - Oecosystema Permutationis Nexuum",
+    kicker: "NOXEL FORGE - Oecosystema Permutationis Nexuum",
     title: "Fabricare tuam",
     titleAccent: "auctoritatem",
     subtitle: "Permuta nexus cum sitibus verificatis ab Alfred selectis. Qualitas garantita, gravamen impossibile. Da unum, accipe unum.",
@@ -8146,11 +8146,11 @@ const la: ForgeTranslations = {
     descLabel: "Brevis descriptio",
     contentLabel: "Tenor principalis",
     contentHint: "facultativum, adiuvat Alfred melius analysi",
-    submitBtn: "Submitte ad NOXEL Forge",
+    submitBtn: "Submitte ad NOXEL FORGE",
     analyzing: "Analysans..."
   },
   pricing: {
-    kicker: "NOXEL Forge Pretium",
+    kicker: "NOXEL FORGE Pretium",
     title: "Aedifica tuam",
     titleAccent: "reticulam auctoritatis",
     subtitle: "Ostende insigne NOXEL in situ tuo et reclude concessiones exclusivas in omni gradu.",
@@ -8166,7 +8166,7 @@ const la: ForgeTranslations = {
   },
   badge: {
     kicker: "Ostende in situ tuo",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "Insignia",
     subtitle: "Copia et insere quodlibet insigne in pede paginae situs tui.",
     copy: "Copia fragmentum",
@@ -8176,7 +8176,7 @@ const la: ForgeTranslations = {
   },
   cta: {
     kicker: "Paratus es fabricare?",
-    title: "Adiunge NOXEL Forge",
+    title: "Adiunge NOXEL FORGE",
     subtitle: "Incipe hodie aedificare reticulam tuam verificatam nexuum."
   }
 };
@@ -8194,7 +8194,7 @@ const am: ForgeTranslations = {
     badges: "ባጆች"
   },
   hero: {
-    kicker: "NOXEL Forge - የጀርባ አገናኝ ልውውጥ ስነ-ምህዳር",
+    kicker: "NOXEL FORGE - የጀርባ አገናኝ ልውውጥ ስነ-ምህዳር",
     title: "ስልጣንህን",
     titleAccent: "አቅም",
     subtitle: "በ Alfred በተጣሩ የተረጋገጡ ጣቢያዎች ጋር የጀርባ አገናኞችን ተለዋወጥ። ጥራት የተረጋገጠ፣ ስፓም የማይቻል። አንድ ስጥ፣ አንድ ተቀበል።",
@@ -8232,11 +8232,11 @@ const am: ForgeTranslations = {
     descLabel: "አጭር መግለጫ",
     contentLabel: "ዋና ይዘት",
     contentHint: "አማራጭ ነው፣ Alfred በተሻለ እንዲተነትን ይረዳል",
-    submitBtn: "ወደ NOXEL Forge አስገባ",
+    submitBtn: "ወደ NOXEL FORGE አስገባ",
     analyzing: "በመተንተን ላይ..."
   },
   pricing: {
-    kicker: "NOXEL Forge ዋጋ",
+    kicker: "NOXEL FORGE ዋጋ",
     title: "የስልጣን",
     titleAccent: "አውታረ መረብህን ገንባ",
     subtitle: "የ NOXEL ባጅ በጣቢያህ ላይ አሳይ እና በእያንዳንዱ እርከን ልዩ ቅናሾችን ክፈት።",
@@ -8252,7 +8252,7 @@ const am: ForgeTranslations = {
   },
   badge: {
     kicker: "በጣቢያህ ላይ አሳይ",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "ባጆች",
     subtitle: "ማንኛውንም ባጅ ወደ ጣቢያህ ግርጌ ቅዳ እና ለጥፍ።",
     copy: "ቅንጥብ ቅዳ",
@@ -8262,7 +8262,7 @@ const am: ForgeTranslations = {
   },
   cta: {
     kicker: "ለመቅረጽ ዝግጁ ነህ?",
-    title: "NOXEL Forge ይቀላቀሉ",
+    title: "NOXEL FORGE ይቀላቀሉ",
     subtitle: "ዛሬ የተረጋገጠ የጀርባ አገናኝ አውታረ መረብህን መገንባት ጀምር።"
   }
 };
@@ -8275,7 +8275,7 @@ const ti: ForgeTranslations = {
     badges: "ባጅታት"
   },
   hero: {
-    kicker: "NOXEL Forge - ናይ ባክሊንክ ምልውዋጥ ኢኮሲስተም",
+    kicker: "NOXEL FORGE - ናይ ባክሊንክ ምልውዋጥ ኢኮሲስተም",
     title: "ስልጣንካ",
     titleAccent: "ፍጠር",
     subtitle: "ምስ ብ Alfred ዝተረጋገጹ ሳይታት ባክሊንክ ተለዋወጥ። ጥራይነት ዋስትና ዘለዎ፣ ስፓም ዘይከኣል። ሓደ ሃብ፣ ሓደ ውሰድ።",
@@ -8313,11 +8313,11 @@ const ti: ForgeTranslations = {
     descLabel: "ሓጺር መግለጺ",
     contentLabel: "ዋና ትሕዝቶ",
     contentHint: "ወሃቢ፣ Alfred ንምሕጋዝ ዝበለጸ ክምርምር ይሕግዝ",
-    submitBtn: "ናብ NOXEL Forge ኣቕርብ",
+    submitBtn: "ናብ NOXEL FORGE ኣቕርብ",
     analyzing: "ይምርምር ኣሎ..."
   },
   pricing: {
-    kicker: "NOXEL Forge ዋጋ",
+    kicker: "NOXEL FORGE ዋጋ",
     title: "ናይ",
     titleAccent: "ስልጣን ኔትወርክካ ስራሕ",
     subtitle: "ኣብ ሳይትካ ናይ NOXEL ባጅ ኣርኢ ናይ ነፍሲ ወከፍ ደረጃ ልሉይ ቅናሽ ኣልቅስ።",
@@ -8333,7 +8333,7 @@ const ti: ForgeTranslations = {
   },
   badge: {
     kicker: "ኣብ ሳይትካ ኣርኢ",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "ባጅታት",
     subtitle: "ዝኾነ ባጅ ኣብ ፉተር ሳይትካ ቅዳሕ ለጥፍ።",
     copy: "ስኒፐት ቅዳሕ",
@@ -8343,7 +8343,7 @@ const ti: ForgeTranslations = {
   },
   cta: {
     kicker: "ንምፍጣር ድሉው ዲኻ?",
-    title: "NOXEL Forge ተጸምበር",
+    title: "NOXEL FORGE ተጸምበር",
     subtitle: "ሎሚ ዝተረጋገጸ ናይ ባክሊንክ ኔትወርክካ ምህናጽ ጀምር።"
   }
 };
@@ -8356,7 +8356,7 @@ const my: ForgeTranslations = {
     badges: "ဘတ်ဂျ်များ"
   },
   hero: {
-    kicker: "NOXEL Forge - ဘက်လင့်ခ်လဲလှယ်ရေး စနစ်",
+    kicker: "NOXEL FORGE - ဘက်လင့်ခ်လဲလှယ်ရေး စနစ်",
     title: "သင်၏",
     titleAccent: "အာဏာသိကျ္ခာ",
     subtitle: "Alfred စစ်ထုတ်ပြီးသော အတည်ပြုထားသောဆိုဒ်များနှင့် ဘက်လင့်ခ်များ လဲလှယ်ပါ။ အရည်အသွေး အာမခံ၊ spam မဖြစ်နိုင်ပါ။ တစ်ခုပေး၊ တစ်ခုရ။",
@@ -8364,7 +8364,7 @@ const my: ForgeTranslations = {
     ctaDashboard: "ကျွန်ုပ်၏ ဒက်ရှ်ဘုတ်"
   },
   stats: {
-    forgePoints: "Forge အမှတ်များ",
+    forgePoints: "FORGE အမှတ်များ",
     forgePointsDesc: "လဲလှယ်မှုတိုင်းတွင် အမှတ်များ ရရှိပါ",
     giveOne: "တစ်ခုပေး၊ တစ်ခုရ",
     giveOneDesc: "ဘက်လင့်ခ်တစ်ခု ပေးလိုက်သည်နှင့် တစ်ခု ပြန်ရမည်",
@@ -8372,12 +8372,12 @@ const my: ForgeTranslations = {
     alfredFiltersDesc: "spam သုညနှင့် အများသုံးအကြောင်းအရာ သုည"
   },
   trust: {
-    kicker: "ယုံကြည်မှု ရမှတ် Forge",
+    kicker: "ယုံကြည်မှု ရမှတ် FORGE",
     subtitle: "ဆိုဒ်တိုင်းသည် အရည်အသွေး အချက် ၆ ချက်အပေါ်အခြေခံ၍ ၁၀၀ အနက် ရမှတ်တစ်ခု ရရှိသည်"
   },
   directory: {
     kicker: "လမ်းညွှန်",
-    title: "အတည်ပြုထားသော Forge ဆိုဒ်များ",
+    title: "အတည်ပြုထားသော FORGE ဆိုဒ်များ",
     empty: "လမ်းညွှန်သည် ယခုအခါ ဗလာဖြစ်နေသည်",
     emptyDesc: "သင်၏ဆိုဒ်ကို ပထမဆုံး တင်သွင်းသူ ဖြစ်လိုက်ပါ။",
     loading: "လမ်းညွှန် ဖွင့်နေသည်...",
@@ -8394,11 +8394,11 @@ const my: ForgeTranslations = {
     descLabel: "အကျဉ်းချုပ် ဖော်ပြချက်",
     contentLabel: "အဓိက အကြောင်းအရာ",
     contentHint: "ရွေးချယ်နိုင်သည်၊ Alfred ပိုမိုကောင်းမွန်စွာ ခွဲခြမ်းစိတ်ဖြာနိုင်ရန် ကူညီသည်",
-    submitBtn: "NOXEL Forge သို့ တင်သွင်းရန်",
+    submitBtn: "NOXEL FORGE သို့ တင်သွင်းရန်",
     analyzing: "ခွဲခြမ်းစိတ်ဖြာနေသည်..."
   },
   pricing: {
-    kicker: "NOXEL Forge စျေးနှုန်း",
+    kicker: "NOXEL FORGE စျေးနှုန်း",
     title: "သင်၏",
     titleAccent: "အာဏာသိကျ္ခာ ကွန်ရက်",
     subtitle: "သင်၏ဆိုဒ်တွင် NOXEL ဘတ်ဂျ် ပြသပြီး အဆင့်တိုင်းတွင် အထူးလျှော့စျေးများ ရယူပါ။",
@@ -8414,7 +8414,7 @@ const my: ForgeTranslations = {
   },
   badge: {
     kicker: "သင်၏ဆိုဒ်တွင် ပြသရန်",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "ဘတ်ဂျ်များ",
     subtitle: "ဘတ်ဂျ်တစ်ခုခုကို သင်၏ဆိုဒ် footer တွင် ကူးယူ၍ ကပ်ထည့်ပါ။",
     copy: "ကုဒ် ကူးယူရန်",
@@ -8424,7 +8424,7 @@ const my: ForgeTranslations = {
   },
   cta: {
     kicker: "forge လုပ်ရန် အသင့်ဖြစ်ပြီလား?",
-    title: "NOXEL Forge တွင် ပါဝင်ပါ",
+    title: "NOXEL FORGE တွင် ပါဝင်ပါ",
     subtitle: "ယနေ့ပင် သင်၏ အတည်ပြုထားသော ဘက်လင့်ခ်ကွန်ရက်ကို တည်ဆောက်စတင်ပါ။"
   }
 };
@@ -8437,7 +8437,7 @@ const lo: ForgeTranslations = {
     badges: "ແບດຈ໌"
   },
   hero: {
-    kicker: "NOXEL Forge - ລະບົບນິເວດການແລກປ່ຽນແບັກລິງ",
+    kicker: "NOXEL FORGE - ລະບົບນິເວດການແລກປ່ຽນແບັກລິງ",
     title: "ສ້າງ",
     titleAccent: "ອຳນາດ",
     subtitle: "ແລກປ່ຽນແບັກລິງກັບເວັບໄຊທ໌ທີ່ຜ່ານການກວດສອບໂດຍ Alfred. ຮັບປະກັນຄຸນນະພາບ, ສະແປມເປັນໄປບໍ່ໄດ້. ໃຫ້ໜຶ່ງ, ໄດ້ຮັບໜຶ່ງ.",
@@ -8445,7 +8445,7 @@ const lo: ForgeTranslations = {
     ctaDashboard: "ແດຊບອດຂອງຂ້ອຍ"
   },
   stats: {
-    forgePoints: "ຄະແນນ Forge",
+    forgePoints: "ຄະແນນ FORGE",
     forgePointsDesc: "ສະສົມຄະແນນໃນທຸກການແລກປ່ຽນ",
     giveOne: "ໃຫ້ໜຶ່ງ, ໄດ້ຮັບໜຶ່ງ",
     giveOneDesc: "ທ່ານໃຫ້ແບັກລິງ, ທ່ານໄດ້ຮັບຄືນ",
@@ -8453,12 +8453,12 @@ const lo: ForgeTranslations = {
     alfredFiltersDesc: "ສູນສະແປມ, ສູນເນື້ອຫາທົ່ວໄປ"
   },
   trust: {
-    kicker: "ຄະແນນຄວາມໜ້າເຊື່ອຖື Forge",
+    kicker: "ຄະແນນຄວາມໜ້າເຊື່ອຖື FORGE",
     subtitle: "ທຸກເວັບໄຊທ໌ໄດ້ຮັບຄະແນນຈາກ 100 ໂດຍອີງໃສ່ 6 ສັນຍານຄຸນນະພາບ"
   },
   directory: {
     kicker: "ໄດເຣັກທໍຣີ",
-    title: "ເວັບໄຊທ໌ Forge ທີ່ຜ່ານການກວດສອບ",
+    title: "ເວັບໄຊທ໌ FORGE ທີ່ຜ່ານການກວດສອບ",
     empty: "ໄດເຣັກທໍຣີຍັງຫວ່າງຢູ່ໃນຕອນນີ້",
     emptyDesc: "ເປັນຄົນທຳອິດທີ່ສົ່ງເວັບໄຊທ໌ຂອງທ່ານ.",
     loading: "ກຳລັງໂຫຼດໄດເຣັກທໍຣີ...",
@@ -8475,11 +8475,11 @@ const lo: ForgeTranslations = {
     descLabel: "ຄຳອະທິບາຍສັ້ນ",
     contentLabel: "ເນື້ອຫາຫຼັກ",
     contentHint: "ທາງເລືອກ, ຊ່ວຍໃຫ້ Alfred ວິເຄາະໄດ້ດີຂຶ້ນ",
-    submitBtn: "ສົ່ງໃຫ້ NOXEL Forge",
+    submitBtn: "ສົ່ງໃຫ້ NOXEL FORGE",
     analyzing: "ກຳລັງວິເຄາະ..."
   },
   pricing: {
-    kicker: "ລາຄາ NOXEL Forge",
+    kicker: "ລາຄາ NOXEL FORGE",
     title: "ສ້າງ",
     titleAccent: "ເຄືອຂ່າຍອຳນາດ",
     subtitle: "ສະແດງແບດຈ໌ NOXEL ໃນເວັບໄຊທ໌ຂອງທ່ານແລະປົດລັອກສ່ວນຫຼຸດສະເພາະໃນທຸກລະດັບ.",
@@ -8495,7 +8495,7 @@ const lo: ForgeTranslations = {
   },
   badge: {
     kicker: "ສະແດງໃນເວັບໄຊທ໌ຂອງທ່ານ",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "ແບດຈ໌",
     subtitle: "ຄັດລອກແລະວາງແບດຈ໌ໃດໆໃນສ່ວນທ້າຍຂອງເວັບໄຊທ໌ຂອງທ່ານ.",
     copy: "ຄັດລອກໂຄດ",
@@ -8505,7 +8505,7 @@ const lo: ForgeTranslations = {
   },
   cta: {
     kicker: "ພ້ອມທີ່ຈະສ້າງແລ້ວບໍ?",
-    title: "ເຂົ້າຮ່ວມ NOXEL Forge",
+    title: "ເຂົ້າຮ່ວມ NOXEL FORGE",
     subtitle: "ເລີ່ມສ້າງເຄືອຂ່າຍແບັກລິງທີ່ຜ່ານການກວດສອບຂອງທ່ານໃນມື້ນີ້."
   }
 };
@@ -8518,7 +8518,7 @@ const dv: ForgeTranslations = {
     badges: "ބެޖްތައް"
   },
   hero: {
-    kicker: "NOXEL Forge - ބެކްލިންކް އެކްސްޗޭންޖް އިކޯސިސްޓަމް",
+    kicker: "NOXEL FORGE - ބެކްލިންކް އެކްސްޗޭންޖް އިކޯސިސްޓަމް",
     title: "ތިބާގެ",
     titleAccent: "އޮތޯރިޓީ",
     subtitle: "Alfred ފިލްޓަރ ކޮށްފައިވާ ވެރިފައިޑް ސައިޓްތަކާ އެކު ބެކްލިންކް ބަދަލުކޮށްލާ. ކޮލިޓީ ގެރެންޓީ، ސްޕޭމް ނުވާނެ. އެއް ދީ، އެއް ލިބޭ.",
@@ -8556,11 +8556,11 @@ const dv: ForgeTranslations = {
     descLabel: "ކުރު ތަފްސީލު",
     contentLabel: "މައި ކޮންޓެންޓް",
     contentHint: "އިހްތިޔާރީ، Alfred ބަލާ ރަނގަޅުވޭ",
-    submitBtn: "NOXEL Forge އަށް ހުށަހަޅާ",
+    submitBtn: "NOXEL FORGE އަށް ހުށަހަޅާ",
     analyzing: "ވިލަންޓެ ވަނީ..."
   },
   pricing: {
-    kicker: "NOXEL Forge އަގުތައް",
+    kicker: "NOXEL FORGE އަގުތައް",
     title: "ތިބާގެ",
     titleAccent: "އޮތޯރިޓީ ނެޓްވޯކް",
     subtitle: "ތިބާގެ ސައިޓްގައި NOXEL ބެޖް ދައްކާ، ކޮންމެ ޓިއަރއަކުން އެކްސްކްލޫސިވް ޑިސްކައުންޓް ހޯދާ.",
@@ -8576,7 +8576,7 @@ const dv: ForgeTranslations = {
   },
   badge: {
     kicker: "ތިބާގެ ސައިޓްގައި ދައްކާ",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "ބެޖްތައް",
     subtitle: "ތިބާގެ ސައިޓް ފޫޓަރގައި ބެޖެއް ކޮޕީ ކޮށް ޕޭސްޓް ކޮށްލާ.",
     copy: "ސްނިޕެޓް ކޮޕީ ކޮށްލާ",
@@ -8586,7 +8586,7 @@ const dv: ForgeTranslations = {
   },
   cta: {
     kicker: "ފޯޖް ކުރަން ތައްޔާރުތަ؟",
-    title: "NOXEL Forge އާ ގުޅޭ",
+    title: "NOXEL FORGE އާ ގުޅޭ",
     subtitle: "މިއަދު ތިބާގެ ވެރިފައިޑް ބެކްލިންކް ނެޓްވޯކް ބިނާ ކުުރަން ފަށާ."
   }
 };
@@ -8599,7 +8599,7 @@ const ne: ForgeTranslations = {
     badges: "ब्याजहरू"
   },
   hero: {
-    kicker: "NOXEL Forge - ब्याकलिङ्क एक्सचेन्ज इकोसिस्टम",
+    kicker: "NOXEL FORGE - ब्याकलिङ्क एक्सचेन्ज इकोसिस्टम",
     title: "आफ्नो",
     titleAccent: "अधिकार",
     subtitle: "Alfred द्वारा फिल्टर गरिएका प्रमाणित साइटहरूसँग ब्याकलिङ्क आदानप्रदान गर्नुहोस्। गुणस्तर ग्यारेन्टी, स्प्याम असम्भव। एउटा दिनुहोस्, एउटा पाउनुहोस्।",
@@ -8637,11 +8637,11 @@ const ne: ForgeTranslations = {
     descLabel: "छोटो विवरण",
     contentLabel: "मुख्य सामग्री",
     contentHint: "वैकल्पिक, Alfred लाई राम्रोसँग विश्लेषण गर्न मद्दत गर्छ",
-    submitBtn: "NOXEL Forge मा पेश गर्नुहोस्",
+    submitBtn: "NOXEL FORGE मा पेश गर्नुहोस्",
     analyzing: "विश्लेषण हुँदैछ..."
   },
   pricing: {
-    kicker: "NOXEL Forge मूल्य निर्धारण",
+    kicker: "NOXEL FORGE मूल्य निर्धारण",
     title: "आफ्नो",
     titleAccent: "अधिकार नेटवर्क",
     subtitle: "आफ्नो साइटमा NOXEL ब्याज प्रदर्शन गर्नुहोस् र हरेक तहमा विशेष छुट अनलक गर्नुहोस्।",
@@ -8657,7 +8657,7 @@ const ne: ForgeTranslations = {
   },
   badge: {
     kicker: "आफ्नो साइटमा प्रदर्शन गर्नुहोस्",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "ब्याजहरू",
     subtitle: "आफ्नो साइट फुटरमा कुनै पनि ब्याज कपी र पेस्ट गर्नुहोस्।",
     copy: "स्निपेट कपी गर्नुहोस्",
@@ -8667,7 +8667,7 @@ const ne: ForgeTranslations = {
   },
   cta: {
     kicker: "फोर्ज गर्न तयार हुनुहुन्छ?",
-    title: "NOXEL Forge मा सामेल हुनुहोस्",
+    title: "NOXEL FORGE मा सामेल हुनुहोस्",
     subtitle: "आज आफ्नो प्रमाणित ब्याकलिङ्क नेटवर्क निर्माण सुरु गर्नुहोस्।"
   }
 };
@@ -8680,7 +8680,7 @@ const km: ForgeTranslations = {
     badges: "បាដហ្ស"
   },
   hero: {
-    kicker: "NOXEL Forge - ប្រព័ន្ធផ្លាស់ប្តូរ Backlink",
+    kicker: "NOXEL FORGE - ប្រព័ន្ធផ្លាស់ប្តូរ Backlink",
     title: "បង្កើត",
     titleAccent: "សិទ្ធិអំណាច",
     subtitle: "ផ្លាស់ប្តូរ backlink ជាមួយគេហទំព័រដែលបានផ្ទៀងផ្ទាត់ដោយ Alfred ។ ធានាគុណភាព មិនអាចមានសារឥតបានការ។ ផ្តល់មួយ ទទួលមួយ។",
@@ -8688,7 +8688,7 @@ const km: ForgeTranslations = {
     ctaDashboard: "ផ្ទាំងគ្រប់គ្រងរបស់ខ្ញុំ"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "រកពិន្ទុលើការផ្លាស់ប្តូររាល់លើក",
     giveOne: "ផ្តល់មួយ ទទួលមួយ",
     giveOneDesc: "អ្នកផ្តល់ backlink មួយ អ្នកទទួលបានមួយវិញ",
@@ -8696,12 +8696,12 @@ const km: ForgeTranslations = {
     alfredFiltersDesc: "គ្មានសារឥតបានការ គ្មានខ្លឹមសារទូទៅ"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "គេហទំព័រគ្រប់ទីទទួលបានពិន្ទុចេញពី 100 ដោយផ្អែកលើសញ្ញាណគុណភាព 6"
   },
   directory: {
     kicker: "ឯកសារបញ្ជី",
-    title: "គេហទំព័រ Forge ដែលបានផ្ទៀងផ្ទាត់",
+    title: "គេហទំព័រ FORGE ដែលបានផ្ទៀងផ្ទាត់",
     empty: "ឯកសារបញ្ជីនៅទទេនៅឡើយ",
     emptyDesc: "សូមក្លាយជាអ្នកដំបូងដាក់ស្នើគេហទំព័ររបស់អ្នក។",
     loading: "កំពុងផ្ទុកឯកសារបញ្ជី...",
@@ -8718,11 +8718,11 @@ const km: ForgeTranslations = {
     descLabel: "ការពិពណ៌នាខ្លី",
     contentLabel: "ខ្លឹមសារចម្បង",
     contentHint: "ស្រេចចិត្ត ជួយ Alfred វិភាគបានល្អជាងមុន",
-    submitBtn: "ដាក់ស្នើទៅ NOXEL Forge",
+    submitBtn: "ដាក់ស្នើទៅ NOXEL FORGE",
     analyzing: "កំពុងវិភាគ..."
   },
   pricing: {
-    kicker: "តម្លៃ NOXEL Forge",
+    kicker: "តម្លៃ NOXEL FORGE",
     title: "បង្កើត",
     titleAccent: "បណ្តាញសិទ្ធិអំណាច",
     subtitle: "បង្ហាញបាដហ្ស NOXEL នៅលើគេហទំព័ររបស់អ្នក និងដោះសោការបញ្ចុះតម្លៃផ្តាច់មុខលើគ្រប់កម្រិត។",
@@ -8738,7 +8738,7 @@ const km: ForgeTranslations = {
   },
   badge: {
     kicker: "បង្ហាញនៅលើគេហទំព័ររបស់អ្នក",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "បាដហ្ស",
     subtitle: "ចម្លង និងបិទភ្ជាប់បាដហ្សណាមួយនៅក្នុង footer គេហទំព័ររបស់អ្នក។",
     copy: "ចម្លង snippet",
@@ -8748,7 +8748,7 @@ const km: ForgeTranslations = {
   },
   cta: {
     kicker: "រួចរាល់ក្នុងការបង្កើតហើយឬ?",
-    title: "ចូលរួម NOXEL Forge",
+    title: "ចូលរួម NOXEL FORGE",
     subtitle: "ចាប់ផ្តើមបង្កើតបណ្តាញ backlink ដែលបានផ្ទៀងផ្ទាត់របស់អ្នកថ្ងៃនេះ។"
   }
 };
@@ -8761,7 +8761,7 @@ const si: ForgeTranslations = {
     badges: "බැජ්"
   },
   hero: {
-    kicker: "NOXEL Forge - බැක්ලිංක් හුවමාරු පරිසර පද්ධතිය",
+    kicker: "NOXEL FORGE - බැක්ලිංක් හුවමාරු පරිසර පද්ධතිය",
     title: "ඔබේ",
     titleAccent: "අධිකාරිය",
     subtitle: "Alfred විසින් පෙරන ලද සත්යාපිත අඩවි සමඟ බැක්ලිංක් හුවමාරු කරන්න. ගුණත්වය සහතිකයි, ස්පෑම් කළ නොහැක. එකක් දෙන්න, එකක් ගන්න.",
@@ -8769,7 +8769,7 @@ const si: ForgeTranslations = {
     ctaDashboard: "මගේ උපකරණ පුවරුව"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "සෑම හුවමාරුවකින්ම ලකුණු උපයන්න",
     giveOne: "එකක් දෙන්න, එකක් ගන්න",
     giveOneDesc: "ඔබ බැක්ලිංකයක් දෙන්න, ඔබට එකක් ලැබේ",
@@ -8777,12 +8777,12 @@ const si: ForgeTranslations = {
     alfredFiltersDesc: "ස්පෑම් නැත, සාමාන්ය අන්තර්ගතය නැත"
   },
   trust: {
-    kicker: "විශ්වාස ලකුණු Forge",
+    kicker: "විශ්වාස ලකුණු FORGE",
     subtitle: "සෑම අඩවියක්ම ගුණාත්මක සංඥා 6ක් මත පදනම්ව 100න් ලකුණු ලබා ගනී"
   },
   directory: {
     kicker: "නාමාවලිය",
-    title: "සත්යාපිත Forge අඩවි",
+    title: "සත්යාපිත FORGE අඩවි",
     empty: "නාමාවලිය දැනට හිස්ය",
     emptyDesc: "ඔබේ අඩවිය ඉදිරිපත් කළ පළමු අය වන්න.",
     loading: "නාමාවලිය පූරණය වෙමින් පවතී...",
@@ -8799,11 +8799,11 @@ const si: ForgeTranslations = {
     descLabel: "කෙටි විස්තරය",
     contentLabel: "ප්රධාන අන්තර්ගතය",
     contentHint: "විකල්පය, Alfred ට වඩා හොඳින් විශ්ලේෂණය කිරීමට උපකාරී වේ",
-    submitBtn: "NOXEL Forge වෙත ඉදිරිපත් කරන්න",
+    submitBtn: "NOXEL FORGE වෙත ඉදිරිපත් කරන්න",
     analyzing: "විශ්ලේෂණය වෙමින්..."
   },
   pricing: {
-    kicker: "NOXEL Forge මිල නිර්ණය",
+    kicker: "NOXEL FORGE මිල නිර්ණය",
     title: "ඔබේ",
     titleAccent: "අධිකාරි ජාලය",
     subtitle: "ඔබේ අඩවියේ NOXEL බැජ් දර්ශනය කර සෑම මට්ටමකම සුවිශේෂ වට්ටම් අගුළු අරින්න.",
@@ -8819,7 +8819,7 @@ const si: ForgeTranslations = {
   },
   badge: {
     kicker: "ඔබේ අඩවියේ දර්ශනය කරන්න",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "බැජ්",
     subtitle: "ඔබේ අඩවි පාදකයේ ඕනෑම බැජ් එකක් පිටපත් කර අලවන්න.",
     copy: "කේතය පිටපත් කරන්න",
@@ -8828,8 +8828,8 @@ const si: ForgeTranslations = {
     infoDesc: "ඔබේ අඩවියේ පාදකයේ, අඩවිය පුරා, ඕනෑම බැජ් එකක් තබන්න. Alfred සෑම ඉදිරිපත් කිරීමකදීම ඔබේ පාදකය පරිලෝකනය කරයි. රිදී 10%, රන් 15%, ප්ලැටිනම් 20%, දියමන්ති 25%."
   },
   cta: {
-    kicker: "Forge කිරීමට සූදානම්ද?",
-    title: "NOXEL Forge හා එක් වන්න",
+    kicker: "FORGE කිරීමට සූදානම්ද?",
+    title: "NOXEL FORGE හා එක් වන්න",
     subtitle: "අද ඔබේ සත්යාපිත බැක්ලිංක් ජාලය ගොඩනැගීම ආරම්භ කරන්න."
   }
 };
@@ -8842,7 +8842,7 @@ const ta: ForgeTranslations = {
     badges: "பதக்கங்கள்"
   },
   hero: {
-    kicker: "NOXEL Forge - பின்னிணைப்பு பரிமாற்ற சுற்றுச்சூழல்",
+    kicker: "NOXEL FORGE - பின்னிணைப்பு பரிமாற்ற சுற்றுச்சூழல்",
     title: "உங்கள்",
     titleAccent: "அதிகாரத்தை உருவாக்குங்கள்",
     subtitle: "Alfred வடிகட்டிய சரிபார்க்கப்பட்ட தளங்களுடன் பின்னிணைப்புகளை பரிமாறிக்கொள்ளுங்கள். தரம் உறுதி, ஸ்பேம் இல்லை. ஒன்று கொடு, ஒன்று பெறு.",
@@ -8850,7 +8850,7 @@ const ta: ForgeTranslations = {
     ctaDashboard: "என் டாஷ்போர்டு"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "ஒவ்வொரு பரிமாற்றத்திலும் புள்ளிகள் சம்பாதியுங்கள்",
     giveOne: "ஒன்று கொடு, ஒன்று பெறு",
     giveOneDesc: "நீங்கள் ஒரு பின்னிணைப்பு கொடுக்கிறீர்கள், ஒன்று திரும்பப் பெறுகிறீர்கள்",
@@ -8858,12 +8858,12 @@ const ta: ForgeTranslations = {
     alfredFiltersDesc: "பூஜ்ஜிய ஸ்பேம், பூஜ்ஜிய பொதுவான உள்ளடக்கம்"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "ஒவ்வொரு தளமும் 6 தர சமிக்ஞைகளின் அடிப்படையில் 100 இல் மதிப்பெண் பெறுகிறது"
   },
   directory: {
     kicker: "அடைவு",
-    title: "சரிபார்க்கப்பட்ட Forge தளங்கள்",
+    title: "சரிபார்க்கப்பட்ட FORGE தளங்கள்",
     empty: "அடைவு இப்போது காலியாக உள்ளது",
     emptyDesc: "உங்கள் தளத்தை முதலில் சமர்ப்பிக்கவும்.",
     loading: "அடைவு ஏற்றுகிறது...",
@@ -8880,11 +8880,11 @@ const ta: ForgeTranslations = {
     descLabel: "சுருக்கமான விளக்கம்",
     contentLabel: "முக்கிய உள்ளடக்கம்",
     contentHint: "விருப்பமானது, Alfred சிறப்பாக பகுப்பாய்வு செய்ய உதவுகிறது",
-    submitBtn: "NOXEL Forge க்கு சமர்ப்பி",
+    submitBtn: "NOXEL FORGE க்கு சமர்ப்பி",
     analyzing: "பகுப்பாய்வு செய்கிறது..."
   },
   pricing: {
-    kicker: "NOXEL Forge விலை நிர்ணயம்",
+    kicker: "NOXEL FORGE விலை நிர்ணயம்",
     title: "உங்கள்",
     titleAccent: "அதிகார நெட்வொர்க்கை உருவாக்குங்கள்",
     subtitle: "உங்கள் தளத்தில் NOXEL பதக்கத்தை காட்டி ஒவ்வொரு நிலையிலும் பிரத்யேக தள்ளுபடிகளை அணைக்கலாம்.",
@@ -8900,7 +8900,7 @@ const ta: ForgeTranslations = {
   },
   badge: {
     kicker: "உங்கள் தளத்தில் காட்டுங்கள்",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "பதக்கங்கள்",
     subtitle: "உங்கள் தள அடிக்குறிப்பில் எந்த பதக்கத்தையும் நகலெடுத்து ஒட்டுங்கள்.",
     copy: "குறியீட்டை நகலெடு",
@@ -8910,7 +8910,7 @@ const ta: ForgeTranslations = {
   },
   cta: {
     kicker: "உருவாக்க தயாரா?",
-    title: "NOXEL Forge இல் சேருங்கள்",
+    title: "NOXEL FORGE இல் சேருங்கள்",
     subtitle: "இன்றே உங்கள் சரிபார்க்கப்பட்ட பின்னிணைப்பு நெட்வொர்க்கை உருவாக்கத் தொடங்குங்கள்."
   }
 };
@@ -8926,7 +8926,7 @@ const dz: ForgeTranslations = {
     badges: "ལག་ཁྱེར།"
   },
   hero: {
-    kicker: "NOXEL Forge - བེག་ལིང་ལེན་སྤྲོད་མི་དམངས།",
+    kicker: "NOXEL FORGE - བེག་ལིང་ལེན་སྤྲོད་མི་དམངས།",
     title: "ཁྱེད་ཀྱི་",
     titleAccent: "དབང་ཤུགས",
     subtitle: "Alfred གིས་ཞིབ་བཤེར་བྱས་པའི་ས་ཚིགས་ཚུ་དང་བེག་ལིང་ལེན་སྤྲོད་འབད། རྩ་ཚད་ངེས་འདུག སྤམ་འབད་མི་ཚུགས། གཅིག་སྤྲོད་གཅིག་ལེན།",
@@ -8934,7 +8934,7 @@ const dz: ForgeTranslations = {
     ctaDashboard: "ངའི་ཚད་འཛིན་པང་།"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "ལེན་སྤྲོད་རེ་རེར་ངག་ཐོབ་འབད།",
     giveOne: "གཅིག་སྤྲོད་གཅིག་ལེན།",
     giveOneDesc: "ཁྱེད་ཀྱིས་བེག་ལིང་གཅིག་སྤྲོད་ན་གཅིག་ལོག་ལེན་འབད་འོང་།",
@@ -8942,12 +8942,12 @@ const dz: ForgeTranslations = {
     alfredFiltersDesc: "སྤམ་མེད། སྤྱིར་བཏང་ནང་དོན་མེད།"
   },
   trust: {
-    kicker: "Trust Score Forge",
+    kicker: "Trust Score FORGE",
     subtitle: "ས་ཚིགས་རེ་རེར་རྩ་ཚད་ཀྱི་ངོས་ཚད་ ༦ ལས་གྲུབ་པའི་༡༠༠ ཚུན་གྱི་ཐོབ་ཚད་ཡོད།"
   },
   directory: {
     kicker: "ཐོ་ཡིག",
-    title: "ངེས་བདེན་གྱི་Forge ས་ཚིགས་ཚུ།",
+    title: "ངེས་བདེན་གྱི་FORGE ས་ཚིགས་ཚུ།",
     empty: "ཐོ་ཡིག་ད་ལྟོ་སྟོང་པ་ཡོད།",
     emptyDesc: "ཁྱེད་རང་གིས་ཐོག་མར་ས་ཚིགས་སྤར་བཏང་།",
     loading: "ཐོ་ཡིག་ཁ་ཕྱེ་བཞིན་འདུག...",
@@ -8964,11 +8964,11 @@ const dz: ForgeTranslations = {
     descLabel: "ལོ་རྒྱུས་ཐུང་ཐུང་།",
     contentLabel: "གཙོ་བོའི་ནང་དོན།",
     contentHint: "གདམ་ཁ་ཅན། Alfred གིས་ལེགས་ཤོམ་སྦེ་དབྱེ་ཞིབ་འབད་ལུ་རོགས་རམ་འབད།",
-    submitBtn: "NOXEL Forge ལུ་སྤར་བཏང་།",
+    submitBtn: "NOXEL FORGE ལུ་སྤར་བཏང་།",
     analyzing: "དབྱེ་ཞིབ་འབད་བཞིན་འདུག..."
   },
   pricing: {
-    kicker: "NOXEL Forge རིན་གོང་།",
+    kicker: "NOXEL FORGE རིན་གོང་།",
     title: "ཁྱེད་ཀྱི་",
     titleAccent: "དབང་ཤུགས་དྲ་རྒྱ",
     subtitle: "ཁྱེད་ཀྱི་ས་ཚིགས་ལུ་NOXEL ལག་ཁྱེར་འཆར་སྟོན་འབད་ཞིནམ་ལས་རིམ་རིམ་གྱི་རིན་གོང་ཐམས་ཅད་ལུ་གཞན་ལས་ལྷག་པའི་ཛལ་ཤེད་ཐོབ་གྲུབ།",
@@ -8984,7 +8984,7 @@ const dz: ForgeTranslations = {
   },
   badge: {
     kicker: "ཁྱེད་ཀྱི་ས་ཚིགས་ལུ་འཆར་སྟོན།",
-    title: "NOXEL Forge",
+    title: "NOXEL FORGE",
     titleAccent: "ལག་ཁྱེར་ཚུ།",
     subtitle: "ཁྱེད་ཀྱི་ས་ཚིགས་མཇུག་གཞི་ལུ་ལག་ཁྱེར་གང་རུང་བཀལ་ལུས།",
     copy: "སྣི་མིག་འདྲ་བཤུས།",
@@ -8994,7 +8994,7 @@ const dz: ForgeTranslations = {
   },
   cta: {
     kicker: "ཕྱིར་མི་ལྡོག་པར་འགོ་བཙུགས་རེདཔ།",
-    title: "NOXEL Forge ལུ་མཉམ་འབྲེལ་འབད།",
+    title: "NOXEL FORGE ལུ་མཉམ་འབྲེལ་འབད།",
     subtitle: "ད་རིས་ཉིད་ངེས་བདེན་གྱི་བེག་ལིང་དྲ་རྒྱ་བཟོ་བ་འགོ་བཙུགས།"
   }
 };

@@ -16,7 +16,7 @@ const kl: ForgePartialTranslations = {
     ctaDashboard: "Nalunaarsuiffiit"
   },
   stats: {
-    forgePoints: "Forge Points",
+    forgePoints: "FORGE Points",
     forgePointsDesc: "Points-it amerlaneqassapput allanotinneqarumaarnerani",
     giveOne: "Ataqqinninneqassasoq ataqqinneqassasoq",
     giveOneDesc: "Backlink ataaseq tunnissavatit, ataaseqlu tigummissavarpit",
@@ -24,12 +24,12 @@ const kl: ForgePartialTranslations = {
     alfredFiltersDesc: "Spam naleqqinngilaq, nalunngitsumik atugarissaatit naleqqinngillat"
   },
   trust: {
-    kicker: "Nalilersorneq Kisitsisit Forge",
+    kicker: "Nalilersorneq Kisitsisit FORGE",
     subtitle: "Nassatarisassaq ataatsimiittarfimmut 100-imut naapertoqqissaarneqassasoq kissaatissarsiorfigineqartariaqarpoq 6-nik kvaliteti nalunaarsorpassuinni"
   },
   directory: {
     kicker: "Nalunaarsuiffiit",
-    title: "Nalilersorneqarsinnaasumik Forge Sitertitsisoqarsinnaasumit",
+    title: "Nalilersorneqarsinnaasumik FORGE Sitertitsisoqarsinnaasumit",
     empty: "Nalunaarsuiffiit sumiiffillu sumiiffillu",
     emptyDesc: "Siorniortitsissapput nassatarisassaq inatsikkit.",
     loading: "Nalunaarsuiffiit nalinginnaasumik...",
