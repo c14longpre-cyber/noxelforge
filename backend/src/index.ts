@@ -1,4 +1,5 @@
 import "dotenv/config";
+import { Sentry } from "./instrument";
 import express from "express";
 import cors from "cors";
 import cookieParser from "cookie-parser";
@@ -56,6 +57,9 @@ app.use("/api/auth", authMicrosoftRoutes);
 app.use("/api/auth/passkey", authPasskeyRoutes);
 app.use("/api/auth", authLinkedInRoutes);
 app.use("/api/auth", authGithubRoutes);
+
+// Sentry note l'erreur (réglage sans renseignement personnel, src/instrument.ts) avant notre propre réponse.
+Sentry.setupExpressErrorHandler(app);
 
 // Last: any error thrown by a route (e.g. a Supabase { error } through must()) becomes a JSON 500
 app.use((err: any, _req: express.Request, res: express.Response, _next: express.NextFunction) => {
