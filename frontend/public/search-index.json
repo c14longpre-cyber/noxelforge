@@ -1,5 +1,5 @@
 [
-{"k":"app","t":{"fr":"Accueil NOXEL FORGE","en":"NOXEL FORGE home"},"d":{"fr":"Échanges de liens vérifiés entre vrais sites","en":"Verified link exchanges between real sites"},"u":"/forge"},
+{"k":"app","t":{"fr":"Accueil NOXEL FORGE","en":"NOXEL FORGE home"},"d":{"fr":"Partenariats de liens vérifiés entre vrais sites","en":"Verified link partnerships between real sites"},"u":"/forge"},
 {"k":"app","t":{"fr":"Tableau de bord","en":"Dashboard"},"d":{"fr":"Votre Trust Score, vos échanges et vos rappels","en":"Your Trust Score, exchanges and reminders"},"u":"/forge/dashboard"},
 {"k":"app","t":{"fr":"Partenaires","en":"Partners"},"d":{"fr":"Répertoire des membres et suggestions de partenaires","en":"Member directory and partner suggestions"},"u":"/forge/partners"},
 {"k":"app","t":{"fr":"Soumettre une page","en":"Submit a page"},"d":{"fr":"Proposer une page de votre domaine vérifié","en":"Submit a page from your verified domain"},"u":"/forge/submit"},

@@ -11,13 +11,13 @@ export const ROUTE_PAGES_FR = [
   {
     route: "fr/forge",
     en: "forge",
-    title: "NOXEL FORGE — échanges de liens vérifiés entre vrais sites",
+    title: "NOXEL FORGE — partenariats de liens vérifiés entre vrais sites",
     description:
-      "NOXEL FORGE : échangez des liens avec des sites au domaine prouvé, relus par Alfred et vérifiés par le serveur des deux côtés. Sans pourriel ni fermes de liens.",
+      "Trouvez des partenaires de liens parmi de vrais sites de votre créneau. Alfred relit chaque site et le serveur vérifie chaque lien sur les deux sites.",
     crumb: null,
     body: `
-        <h1>NOXEL FORGE : des échanges de liens vérifiés entre vrais sites</h1>
-        <p>NOXEL FORGE est un réseau d'échange de liens pour les propriétaires de sites qui veulent bâtir leur autorité proprement. Chaque membre prouve qu'il possède son domaine, chaque page soumise est relue par Alfred, le réviseur de NOXEL FORGE, et chaque lien échangé est vérifié par le serveur sur les deux sites avant de compter.</p>
+        <h1>NOXEL FORGE : des partenariats de liens vérifiés entre vrais sites</h1>
+        <p>NOXEL FORGE réunit des propriétaires de sites qui veulent des collaborations éditoriales vérifiées avec de vrais sites de leur créneau, choisis pour leur pertinence et non pour le volume. Chaque membre prouve qu'il possède son domaine, chaque page soumise est relue par Alfred, le réviseur de NOXEL FORGE, et chaque lien échangé est vérifié par le serveur sur les deux sites avant de compter.</p>
         <p>Chaque membre reçoit un Trust Score sur 100, calculé par le serveur à partir de six signaux : santé technique (analyse NOXEL SEO), autorité, risque de pourriel, qualité du contenu (Alfred), âge du domaine et fréquence de publication. Le membre n'envoie jamais lui-même une valeur. Tant que les signaux ne sont pas tous vérifiés, le score est affiché « en attente de vérification », jamais 0.</p>
         <h2>Comment ça fonctionne</h2>
         <p>Vous prouvez votre domaine une fois, par une balise meta, un fichier dans /.well-known/ ou un enregistrement DNS TXT. Vous soumettez une page de ce domaine : Alfred vérifie la qualité, la pertinence pour votre niche et les lignes directrices du réseau, et explique sa décision. Votre site apparaît ensuite dans le répertoire des partenaires, et le moteur de jumelage vous propose des membres proches de votre sujet.</p>
@@ -56,7 +56,7 @@ export const ROUTE_PAGES_FR = [
     en: "forge/partners",
     title: "Partenaires NOXEL FORGE — répertoire de liens vérifiés",
     description:
-      "Parcourez les partenaires NOXEL FORGE : des sites au domaine prouvé et à la soumission relue, classés par niche, prêts pour des échanges de liens vérifiés.",
+      "Parcourez les partenaires NOXEL FORGE : des sites au domaine prouvé et à la soumission relue, classés par niche, prêts pour des partenariats de liens vérifiés.",
     crumb: "Partenaires",
     body: `
         <h1>Partenaires NOXEL FORGE : le répertoire des partenaires d'échange vérifiés</h1>
@@ -115,7 +115,7 @@ export const ROUTE_PAGES_FR = [
     crumb: "Lignes directrices",
     body: `
         <h1>Lignes directrices du réseau NOXEL FORGE : sites acceptés et sites refusés</h1>
-        <p>NOXEL FORGE relie de vrais sites utiles par des échanges de liens vérifiés. Pour que chaque lien échangé reste une recommandation qu'un membre peut défendre, certains types de sites sont refusés, quelle que soit leur niche. Alfred, le réviseur de NOXEL FORGE, applique ces lignes directrices à chaque soumission et explique sa décision.</p>
+        <p>NOXEL FORGE relie de vrais sites utiles par des partenariats de liens vérifiés. Pour que chaque lien échangé reste une recommandation qu'un membre peut défendre, certains types de sites sont refusés, quelle que soit leur niche. Alfred, le réviseur de NOXEL FORGE, applique ces lignes directrices à chaque soumission et explique sa décision.</p>
         <h2>Sites refusés</h2>
         <ul>
           <li>Contenu sexuel et nudité : pornographie, nudité, services sexuels, rencontres pour adultes, contenu suggestif.</li>

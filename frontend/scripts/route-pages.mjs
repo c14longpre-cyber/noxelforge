@@ -49,7 +49,7 @@ const ROUTE_PAGES_EN = [
     route: "forge/partners",
     title: "NOXEL FORGE Partners — verified backlink directory",
     description:
-      "Browse NOXEL FORGE partners: sites with a proven domain and a reviewed submission, filtered by niche, ready for verified backlink exchanges.",
+      "Browse NOXEL FORGE partners: sites with a proven domain and a reviewed submission, filtered by niche, ready for verified link partnerships.",
     crumb: "Partners",
     body: `
         <h1>NOXEL FORGE partners: the directory of verified backlink partners</h1>
@@ -108,7 +108,7 @@ const ROUTE_PAGES_EN = [
     crumb: "Guidelines",
     body: `
         <h1>NOXEL FORGE network guidelines: which sites are accepted and which are refused</h1>
-        <p>NOXEL FORGE connects real, useful sites through verified backlink exchanges. So that every exchanged link stays a recommendation a member can defend, some kinds of sites are refused whatever their niche. Alfred, the NOXEL FORGE reviewer, applies these guidelines to every submission and explains his decision.</p>
+        <p>NOXEL FORGE connects real, useful sites through verified link partnerships. So that every exchanged link stays a recommendation a member can defend, some kinds of sites are refused whatever their niche. Alfred, the NOXEL FORGE reviewer, applies these guidelines to every submission and explains his decision.</p>
         <h2>Refused sites</h2>
         <ul>
           <li>Sexual content and nudity: pornography, nudity, sexual services, adult dating, suggestive content.</li>
